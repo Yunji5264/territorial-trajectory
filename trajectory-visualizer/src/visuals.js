@@ -1,0 +1,12 @@
+import {RacingBarChart as RacingOriginal} from '../legacy/racingbar/src/components/RacingBarChart.ts';
+import {RacingBarChart as Racing11} from '../legacy/racingbarv1-1/src/components/RacingBarChart.ts';
+import {RacingBarChart as Racing12} from '../legacy/racingbarv1-2/src/components/RacingBarChart.ts';
+import {RacingBarChart as Racing21} from '../legacy/racingbarv2-1/src/components/RacingBarChart.ts';
+import {RacingBarChart as Racing22} from '../legacy/racingbarv2-2/src/components/RacingBarChart.ts';
+import {DualBarChart as Dual31} from '../legacy/racingbarv3-1/src/components/DualBarChart.ts';
+import {DualBarChart as Dual32} from '../legacy/racingbarv3-2/src/components/DualBarChart.ts';
+import {AnneauChart} from '../legacy/anneau/src/components/AnneauChart.ts';
+import {FranceMap} from '../legacy/franceGeo/src/components/FranceMap.ts';
+import {CommuneMap} from '../legacy/communeGeo/src/components/CommuneMap.ts';
+import {KpiCards} from '../legacy/territorialvisual/src/components/KpiCards.ts';
+export const visuals={racingbar:RacingOriginal,'racingbarv1-1':Racing11,'racingbarv1-2':Racing12,'racingbarv2-1':Racing21,'racingbarv2-2':Racing22,'racingbarv3-1':Dual31,'racingbarv3-2':Dual32,anneau:AnneauChart,franceGeo:FranceMap,communeGeo:CommuneMap,territorialvisual:KpiCards};

@@ -1,0 +1,44 @@
+﻿# Ignore everything at repository root
+/*
+
+# Keep this file
+!/.gitignore
+
+# Keep source folders
+!/metadata-capture/
+!/trajectory construction/
+!/trajectory-visualizer/
+
+# Keep metadata-usage-datalake folder itself
+!/metadata-usage-datalake/
+
+# Ignore everything inside metadata-usage-datalake
+/metadata-usage-datalake/*
+
+# But keep this one file
+!/metadata-usage-datalake/metadata_usage.py
+# Python cache
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+
+# Jupyter checkpoints
+**/.ipynb_checkpoints/
+
+# IDE
+**/.idea/
+**/.vscode/
+
+# Python environments
+**/.venv/
+**/venv/
+
+# OS / temporary files
+**/desktop.ini
+**/Thumbs.db
+**/~$*
+
+/metadata-capture/Test1.ipynb
+/metadata-capture/Untitled-1.ipynb
+/metadata-capture/metadata_output.old.py
+/metadata-capture/get_geometry.ipynb

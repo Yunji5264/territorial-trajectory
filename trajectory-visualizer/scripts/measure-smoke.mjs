@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import {fileURLToPath} from 'node:url';
+import {DataRepository} from '../lib/data.mjs';
+import {CalculatedIndicatorService} from '../lib/calculated-service.mjs';
+
+const root=fileURLToPath(new URL('../../',import.meta.url)),repository=new DataRepository(root);
+const service=new CalculatedIndicatorService(root,repository);
+const loaded=await repository.load('TRAJ1'),source=loaded.metadata.indicators.find(i=>i.name==='NB');
+const definition=await service.create('TRAJ1',{name:'Age 11-14 preview',formula:'CALCULATE(SUM(population_par_age_sexe[NB]), population_par_age_sexe[AGED100] >= 11, population_par_age_sexe[AGED100] < 15)',sourceIndicatorIds:[source.indicatorID]});
+assert.equal(definition.finestReachableSpatialLevel,'commune');assert.deepEqual(definition.sourceIndicatorIds,[source.indicatorID]);
+const department=await service.evaluate('TRAJ1',definition.indicatorID,{state:0,spatialLevel:'departement'});
+const commune=await service.evaluate('TRAJ1',definition.indicatorID,{state:0,spatialLevel:'commune'});
+assert.equal(department.groups.length,1);assert.equal(commune.groups.length,327);
+assert.ok(Math.abs(department.value-19446.238425258336)<1e-6);
+assert.ok(Math.abs(commune.groups.reduce((sum,g)=>sum+g.value,0)-department.value)<1e-6);
+const selected=await service.evaluate('TRAJ1',definition.indicatorID,{state:0,spatialLevel:'commune',selectedCodes:[commune.groups[0].code]});
+assert.equal(selected.groups.length,1);assert.ok(Math.abs(selected.value-commune.groups[0].value)<1e-8);
+const selectedDepartment=await service.evaluate('TRAJ1',definition.indicatorID,{state:0,spatialLevel:'departement',selectedCodes:[commune.groups[0].code],selectionLevel:'commune'});
+assert.equal(selectedDepartment.groups.length,1);assert.ok(Math.abs(selectedDepartment.value-selected.value)<1e-8);
+console.log('Real TRAJ1 contextual preview passed:',department.value,'department value,',commune.groups.length,'communes, selection filtered.');

@@ -1,0 +1,129 @@
+.rb-controls {
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    right: 4px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 0 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    box-sizing: border-box;
+    z-index: 10;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    font-family: sans-serif;
+}
+
+.rb-chart-area {
+    position: absolute;
+    top: 46px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.rb-btn {
+    background: #4e79a7;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 2px 12px;
+    font-size: 14px;
+    cursor: pointer;
+    line-height: 1.6;
+    flex-shrink: 0;
+
+    &:hover {
+        background: #3a5f8a;
+    }
+}
+
+.rb-slider {
+    flex: 1;
+    min-width: 40px;
+    cursor: pointer;
+    accent-color: #4e79a7;
+}
+
+.rb-select {
+    font-size: 12px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    padding: 2px 4px;
+    cursor: pointer;
+    background: white;
+}
+
+.rb-year-label {
+    font-weight: bold;
+    font-size: 13px;
+    color: #333;
+    min-width: 44px;
+    text-align: right;
+    flex-shrink: 0;
+}
+
+.rb-timeline-label {
+    font-size: 11px;
+    color: #888;
+    font-style: italic;
+    margin-left: 4px;
+}
+
+// ── Out-of-view highlighted panel ────────────────────────────────────────────
+.rb-out-panel {
+    position: absolute;
+    right: 10px;
+    background: rgba(255, 255, 255, 0.95);
+    border: 1.5px solid #4e79a7;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-family: sans-serif;
+    font-size: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    max-width: 200px;
+    overflow-y: auto;
+    z-index: 20;
+
+    .rb-out-title {
+        font-weight: 600;
+        color: #4e79a7;
+        margin-bottom: 4px;
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+    }
+
+    .rb-out-row {
+        display: flex;
+        align-items: baseline;
+        gap: 5px;
+        margin-bottom: 2px;
+
+        &:last-child { margin-bottom: 0; }
+    }
+
+    .rb-out-rank {
+        color: #888;
+        font-size: 11px;
+        min-width: 22px;
+        flex-shrink: 0;
+    }
+
+    .rb-out-name {
+        color: #333;
+        flex: 1;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .rb-out-val {
+        color: #222;
+        font-weight: 600;
+        flex-shrink: 0;
+    }
+}

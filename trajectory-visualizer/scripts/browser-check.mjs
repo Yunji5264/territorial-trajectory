@@ -1,0 +1,51 @@
+import {chromium,expect} from '@playwright/test';
+import fs from 'node:fs/promises';
+const browser=await chromium.launch({channel:'msedge',headless:true});
+const page=await browser.newPage({viewport:{width:1440,height:1100}});
+const errors=[];page.on('pageerror',e=>errors.push(e.message));
+try{
+ await page.goto(process.env.TRAJECTORY_TEST_URL||'http://127.0.0.1:4173');
+ await page.getByText('TRAJ1 loaded',{exact:false}).waitFor({timeout:30000});
+ await page.locator('#scope-map path').first().waitFor({timeout:60000});
+ console.log('INITIAL',await page.locator('#status').innerText(),await page.locator('#scope-label').innerText(),await page.locator('#scope-map-status').innerText());
+ await page.screenshot({path:'test-results/natural-initial.png',fullPage:true});
+ await page.getByRole('button',{name:'Next state',exact:true}).click();
+ await expect(page.locator('.temporal-current')).toHaveText('2019');
+ console.log('KPI',await page.locator('#kpis').innerText());
+ await page.getByLabel('Primary indicator',{exact:true}).selectOption({label:'nombre_eleves_total'});
+ await page.getByRole('button',{name:'Dual bars visualization'}).click();
+ await page.getByLabel('Secondary indicator',{exact:true}).selectOption({label:'6èmes total'});
+ await page.locator('#main-chart svg').waitFor();
+ await page.waitForTimeout(650);
+ await page.screenshot({path:'test-results/dual-indicators.png',fullPage:true});
+ await page.getByRole('button',{name:'Ring visualization'}).click();
+ try{await page.locator('#main-chart path.slice').first().waitFor();}catch(error){console.log('RING DEBUG',await page.locator('#status').innerText(),await page.locator('#chart-message').innerText(),await page.locator('#main-chart').innerText(),errors);throw error;}
+ console.log('RING SLICES',await page.locator('#main-chart path.slice').count());
+ await page.getByRole('button',{name:'Map visualization'}).click();
+ await page.locator('#main-chart path.scope-feature').first().waitFor({timeout:60000});
+ await page.locator('#main-chart path.scope-feature').first().click({force:true});
+ console.log('MAP',await page.locator('#main-chart path').count(),await page.locator('#selection-summary').innerText());
+ await page.screenshot({path:'test-results/indicator-map.png',fullPage:true});
+ for(const name of ['Ranking','Dual bars','Ring','Map','Trend']){await page.getByRole('button',{name:`${name} visualization`}).click();await expect(page.locator('#main-chart')).not.toContainText('No comparable observations');}
+ await page.getByRole('button',{name:'Ranking visualization'}).click();
+ await page.getByRole('button',{name:'Clear selection',exact:true}).click();
+ await page.waitForTimeout(650);
+ await page.locator('#main-chart rect.bar').first().click();
+ await expect(page.locator('#selection-summary')).toContainText('1 spatial units selected');
+ await page.getByLabel('Selection mode').selectOption('filter');
+ await page.waitForTimeout(650);
+ await expect(page.locator('#main-chart rect.bar')).toHaveCount(1);
+ await page.getByRole('button',{name:'Clear selection',exact:true}).click();
+ await page.getByLabel('Selection mode').selectOption('highlight');
+ await page.getByLabel('Playback speed').selectOption('2000');
+ await page.getByRole('button',{name:'Play trajectory',exact:true}).click();
+ await expect(page.locator('.temporal-current')).toHaveText('2020',{timeout:6000});
+ await page.getByRole('button',{name:'Pause trajectory',exact:true}).click();
+ const downloadPromise=page.waitForEvent('download',{timeout:8000});await page.locator('#export').click();
+ let download;try{download=await downloadPromise;}catch(error){console.log('EXPORT DEBUG',await page.locator('#status').innerText(),await page.locator('#synthetic-indicator').inputValue(),errors);throw error;}expect(download.suggestedFilename()).toBe('TRAJ1-comparison.csv');
+ await page.setViewportSize({width:700,height:1000});
+ await page.screenshot({path:'test-results/narrow.png',fullPage:true});
+ await expect(page.locator('#status')).not.toHaveClass(/error/);
+ console.log('ERRORS',errors);if(errors.length)throw new Error(errors.join('; '));
+ console.log('Natural browser checks passed: in-place visual tools, dual indicators, ring, map selection/filtering, playback, export and narrow viewport.');
+}finally{await browser.close();}

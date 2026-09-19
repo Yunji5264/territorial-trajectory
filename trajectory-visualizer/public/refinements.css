@@ -1,0 +1,7 @@
+.scope-map { position: relative; }
+.legacy-territorialvisual { display: flex; align-items: center; gap: 16px; padding: 20px; }
+.legacy-territorialvisual .kpi-card { flex: 1; min-width: 0; }
+.legacy-territorialvisual .kpi-label { overflow-wrap: anywhere; }
+.metric-card .small-note { font-size: 9px; margin-top: 6px; }
+.main-chart path:focus-visible { outline: none; stroke: #143d2d; stroke-width: 2; }
+.main-chart .map-legend { paint-order: stroke; stroke: white; stroke-width: 4px; }

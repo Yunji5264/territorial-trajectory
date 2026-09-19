@@ -1,0 +1,67 @@
+.tl-container {
+    padding: 10px 16px 6px;
+    border-bottom: 1px solid #e9ecef;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.tl-top-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.tl-year-label {
+    font-size: 18px;
+    font-weight: 600;
+    color: #4f6ef7;
+    letter-spacing: 0.04em;
+}
+
+.tl-play-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1.5px solid #4f6ef7;
+    background: #fff;
+    color: #4f6ef7;
+    font-size: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+
+    &:hover {
+        background: #4f6ef7;
+        color: #fff;
+    }
+
+    &--playing {
+        background: #4f6ef7;
+        color: #fff;
+    }
+}
+
+.tl-slider {
+    width: 100%;
+    accent-color: #4f6ef7;
+    cursor: pointer;
+    height: 4px;
+}
+
+.tl-labels-row {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.tl-edge-label {
+    font-size: 11px;
+    color: #6c757d;
+}

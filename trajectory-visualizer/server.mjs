@@ -86,7 +86,7 @@ export function createServer(repo=repository,measures=calculatedIndicators){retu
       return json({type:'FeatureCollection',level:body.level,features});
     }
     if(req.method!=='GET')return json({error:'Unsupported method'},405);
-    if(url.pathname==='/api/health')return json({service:'territorial-trajectory-visualizer',pid:process.pid,startedAt,serverFile:fileURLToPath(import.meta.url),dataRoot:repo.root||root,capabilities:['scope-context'],topologyRoot:repo.spatial?await repo.spatial.topology.resolvedRoot():null});
+    if(url.pathname==='/api/health')return json({service:'territorial-trajectory-visualizer',pid:process.pid,startedAt,serverFile:fileURLToPath(import.meta.url),dataRoot:repo.root||root,capabilities:['scope-context','prepared-scope-context','queued-measures'],topologyRoot:repo.spatial?await repo.spatial.topology.resolvedRoot():null});
     if(url.pathname==='/api/catalog')return json({trajectories:await repo.catalog(),levels:LEVELS});
     const match=url.pathname.match(/^\/api\/trajectory\/(TRAJ\d+)(?:\/(scope|scope-context|metric-map))?$/);
     if(match){const [,id,action]=match;if(!action)return json((await repo.load(id)).payload);

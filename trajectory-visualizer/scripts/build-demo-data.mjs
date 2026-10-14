@@ -3,6 +3,9 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {gunzipSync,gzipSync} from 'node:zlib';
 import {readThematicFramework} from '../lib/themes.mjs';
+import {SpatialRepository} from '../lib/spatial.mjs';
+import {scopeContextKey} from '../lib/topology-store.mjs';
+import {array} from '../lib/model.mjs';
 
 const visualizerRoot=fileURLToPath(new URL('../',import.meta.url));
 const repositoryRoot=path.resolve(visualizerRoot,'..');
@@ -86,6 +89,26 @@ await writeJson(path.join(topologyTarget,'manifest.json'),{
   updatedAt:manifest.updatedAt,
   hierarchy:{path:'hierarchy.json.gz',compressedBytes:hierarchyBuffer.length,units:Object.keys(reducedHierarchy).length},
 });
+
+// Resolve the static scope locator once during packaging. Serving these exact
+// already-simplified boundaries avoids expanding France's full topology on a
+// small web instance. Detailed indicator-map shards above remain unchanged.
+const spatial=new SpatialRepository(path.join(targetRoot,'ref')),scopeContexts={};
+await fs.mkdir(path.join(topologyTarget,'contexts'),{recursive:true});
+for(const state of metadata.states){
+ const scope=state.stateScope.spatialScope;
+ const ids=await spatial.canonicalIds(scope.spatialScopeLevel,array(scope.spatialValue));
+ for(const display of ['country','region','departement']){
+  const key=scopeContextKey(scope.spatialScopeLevel,ids,display);
+  if(scopeContexts[key])continue;
+  const context=await spatial.context(scope,display);
+  const relative=`contexts/${Object.keys(scopeContexts).length}.json.gz`;
+  await fs.writeFile(path.join(topologyTarget,relative),gzipSync(Buffer.from(JSON.stringify(context)),{level:9}));
+  scopeContexts[key]=relative;
+ }
+}
+const finalManifest=await readJson(path.join(topologyTarget,'manifest.json'));
+await writeJson(path.join(topologyTarget,'manifest.json'),{...finalManifest,scopeContexts});
 
 const files=[];
 async function inventory(folder){

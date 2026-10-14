@@ -13,11 +13,12 @@ COPY trajectory-visualizer/ ./
 COPY ["trajectory construction", "/app/trajectory construction"]
 COPY demo-data/ /app/demo-data/
 
-RUN npm run build
-
 ENV NODE_ENV=production \
     HOST=0.0.0.0 \
     TRAJECTORY_DATA_ROOT=../demo-data \
     TRAJECTORY_PYTHON=python3
+
+# Verify the actual Linux/Python image and bundled data before deployment.
+RUN npm run build && node --test tests/deployment-data.test.mjs
 EXPOSE 10000
 CMD ["npm", "start"]

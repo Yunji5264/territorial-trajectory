@@ -1969,5 +1969,10 @@
     "path": "hierarchy.json.gz",
     "compressedBytes": 17459,
     "units": 430
+  },
+  "scopeContexts": {
+    "[\"departement\",[\"40\"],\"country\"]": "contexts/0.json.gz",
+    "[\"departement\",[\"40\"],\"region\"]": "contexts/1.json.gz",
+    "[\"departement\",[\"40\"],\"departement\"]": "contexts/2.json.gz"
   }
 }

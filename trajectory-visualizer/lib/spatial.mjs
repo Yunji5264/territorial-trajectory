@@ -142,6 +142,10 @@ export class SpatialRepository {
   }
   async context(scope,displayScopeLevel){
     const actualScopeLevel=scope.spatialScopeLevel,actualScopeMemberIds=await this.canonicalIds(actualScopeLevel,array(scope.spatialValue));
+    // Optional deployment boundary cache contains the exact renderer geometry,
+    // never observations. Full local references retain the existing resolver.
+    const prepared=await this.topology.context(actualScopeLevel,actualScopeMemberIds,displayScopeLevel);
+    if(prepared)return prepared;
     const actual=await this.scope({...scope,spatialValue:actualScopeMemberIds}),parentRegionIds=actualScopeLevel==='country'?[]:await this.relatedIds(actualScopeLevel,actualScopeMemberIds,'region');
     const parentDepartementIds=['country','region'].includes(actualScopeLevel)?[]:await this.relatedIds(actualScopeLevel,actualScopeMemberIds,'departement');
     const regionNames=await this.names('region'),regionIds=[...regionNames.keys()];for(const id of parentRegionIds)if(!regionIds.includes(id))regionIds.push(id);

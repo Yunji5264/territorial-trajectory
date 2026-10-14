@@ -7,7 +7,7 @@
     ],
     "spatialCoverage": "France region/departement context and Landes communes"
   },
-  "totalBytesBeforeInventory": 7854347,
-  "files": 33,
+  "totalBytesBeforeInventory": 11648566,
+  "files": 36,
   "regenerate": "cd trajectory-visualizer && npm run build:demo-data"
 }

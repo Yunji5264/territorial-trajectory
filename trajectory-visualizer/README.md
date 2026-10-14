@@ -233,3 +233,18 @@ npm.cmd start
 ```
 
 Render uses the repository-root `Dockerfile` and `render.yaml`; the browser never downloads data from GitHub Raw. Render clones the repository, the container reads `/app/demo-data`, and all data access still passes through the application API. The Docker context excludes the full local `TRAJ1`, `analytical` and `ref` directories.
+
+The demo package also includes prepared scope-context geometry for France,
+Nouvelle-Aquitaine and Landes. These boundaries are exactly the existing scope
+resolver's output, generated during packaging to avoid expanding detailed
+France topology at runtime. Indicator-map detail and analytical observations
+are unchanged. Unprepared scopes retain the normal hierarchy/topology resolver.
+
+Calculated-indicator requests share one Python worker queue, with at most one
+subprocess running at a time. A bounded per-loaded-trajectory cache coalesces
+identical requests across Dynamic and Synthetic views, keyed by definition,
+state, spatial/temporal grain and selected members. Failures are not cached;
+metadata reloads invalidate results. Formulas are still evaluated in context.
+The Docker build runs the bundled-data/API tests (including school coverage for
+2019–2022) in the actual Linux/Python environment before publishing the image.
+School coverage is unavailable in 2018 because its student source is absent.

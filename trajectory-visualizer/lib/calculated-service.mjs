@@ -13,8 +13,16 @@ export class CalculatedIndicatorService {
   // The data root may be the bundled demo package; the local Python runtime is
   // a workspace tool and deliberately stays outside that public data package.
   this.root=root;this.repository=repository;this.python=python||path.join(workspaceRoot,'.test-runtime','python','python.exe');this.temporary=new Map();this.saving=new Map();
+  this.workerTail=Promise.resolve();this.evaluationCaches=new WeakMap();
  }
- async execute(request){
+ execute(request){
+  // One Python/pandas process at a time, shared by all dashboard requests.
+  // Serialize input only when its turn starts, not while it waits in the queue.
+  const job=this.workerTail.then(()=>this.executeWorker(request));
+  this.workerTail=job.then(()=>undefined,()=>undefined);
+  return job;
+ }
+ async executeWorker(request){
   try{await fs.access(this.python);}catch{if(!process.env.TRAJECTORY_PYTHON)this.python=process.platform==='win32'?'python':'python3';}
   const input=encode(request);
   return new Promise((resolve,reject)=>{
@@ -26,7 +34,7 @@ export class CalculatedIndicatorService {
    child.stdout.setEncoding('utf8').on('data',chunk=>output+=chunk);
    child.stderr.setEncoding('utf8').on('data',chunk=>error+=chunk);
    child.stdout.on('error',reject);child.stderr.on('error',reject);
-   child.on('error',reject);child.on('close',status=>{if(status){let detail=error;try{detail=JSON.parse(error).error||error;}catch{}reject(new Error(detail||`Measure service exited ${status}`));}
+   child.on('error',reject);child.on('close',(status,signal)=>{if(status!==0){let detail=error;try{detail=JSON.parse(error).error||error;}catch{}reject(new Error(detail||`Measure service exited ${status??signal}; check server memory and runtime logs`));}
     else if(inputError)reject(new Error(`Measure input stream closed: ${inputError.code||inputError.message}`));
     else try{resolve(JSON.parse(output));}catch(e){reject(e);}});
    child.stdin.end(input);
@@ -83,16 +91,28 @@ export class CalculatedIndicatorService {
  async evaluate(id,indicatorId,{state=0,spatialLevel,temporalLevel,selectedCodes=[],selectionLevel}={}){
   const {loaded}=await this.context(id,state),definition=this.find(loaded,id,indicatorId);
   if(!definition)throw new Error('Unknown calculated indicator');
-  if(definition.applicableStateIds?.length&&!definition.applicableStateIds.includes(loaded.metadata.states[state].stateID))throw new Error('Calculated indicator is unavailable in this state');
+  if(definition.applicableStateIds?.length&&!definition.applicableStateIds.includes(loaded.metadata.states[state].stateID))throw new Error('Unsupported indicator context: calculated indicator is unavailable in this state');
   const scope=loaded.metadata.states[state].stateScope;
   spatialLevel ||= scope.spatialScope.spatialScopeLevel;temporalLevel ||= scope.temporalScope.temporalScopeLevel;
   if(!Array.isArray(selectedCodes)||selectedCodes.length>100000)throw new Error('Invalid spatial selection');
-  const result=await this.execute({action:'evaluate',definition,spatialLevel,temporalLevel,
-   selectedCodes:selectedCodes.map(c=>code(c,selectionLevel||spatialLevel)),selectionLevel,
-   sources:await this.enrichSources(loaded,state,true)});
-  const names=await (this.repository.dimensionNames?.(loaded,spatialLevel)||this.repository.spatial.names(spatialLevel));
-  result.groups=result.groups.filter(g=>g.value!==null).map(g=>({...g,name:names.get(g.code)||g.code}));
-  return result;
+  const codes=[...new Set(selectedCodes.map(c=>code(c,selectionLevel||spatialLevel)))].sort();
+  const key=encode([definition,state,spatialLevel,temporalLevel,codes,codes.length?selectionLevel||spatialLevel:null]);
+  // Loading new metadata (including after save) creates a fresh cache. Results
+  // never cross trajectory versions, states, formulas, grains or selections.
+  if(!this.evaluationCaches.has(loaded))this.evaluationCaches.set(loaded,new Map());
+  const cache=this.evaluationCaches.get(loaded);
+  if(!cache.has(key)){
+   const pending=(async()=>{
+    const result=await this.execute({action:'evaluate',definition,spatialLevel,temporalLevel,
+     selectedCodes:codes,selectionLevel,sources:await this.enrichSources(loaded,state,true)});
+    const names=await (this.repository.dimensionNames?.(loaded,spatialLevel)||this.repository.spatial.names(spatialLevel));
+    result.groups=result.groups.filter(g=>g.value!==null).map(g=>({...g,name:names.get(g.code)||g.code}));
+    return result;
+   })();
+   cache.set(key,pending);
+   pending.then(()=>{while(cache.size>64)cache.delete(cache.keys().next().value);},()=>{if(cache.get(key)===pending)cache.delete(key);});
+  }
+  return structuredClone(await cache.get(key));
  }
  async save(id,indicatorId){const previous=this.saving.get(id)||Promise.resolve();const current=previous.catch(()=>{}).then(()=>this.persist(id,indicatorId));this.saving.set(id,current);
   try{return await current;}finally{if(this.saving.get(id)===current)this.saving.delete(id);}}

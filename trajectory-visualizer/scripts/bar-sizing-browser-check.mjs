@@ -14,6 +14,7 @@ const dimensions=async canvas=>canvas.evaluate(node=>{
 try{
  await page.goto(base);await expect(page.locator('#status')).toContainText('TRAJ1 loaded',{timeout:30000});
  await expect(page.locator('#main-chart')).toHaveAttribute('data-renderer','ranking-bars',{timeout:30000});
+ expect(Number(await page.locator('#main-chart rect.bar').first().getAttribute('height'))).toBeLessThanOrEqual(34);
 
  await add('Dual bars');
  const dualId=await page.locator('#visual-gallery .visual-instance').last().getAttribute('data-visual-id');
@@ -26,6 +27,7 @@ try{
  const spatialValues=await page.getByLabel('Spatial view').locator('option').evaluateAll(options=>options.map(option=>option.value));
  if(spatialValues.includes('commune'))await page.getByLabel('Spatial view').selectOption('commune');
  await expect(dualCanvas.locator('.secondary-bar').first()).toBeVisible({timeout:30000});
+ expect(Number(await dualCanvas.locator('.primary-bar').first().getAttribute('height'))).toBeLessThanOrEqual(18);expect(Number(await dualCanvas.locator('.secondary-bar').first().getAttribute('height'))).toBeLessThanOrEqual(18);
  const twoVisuals=await dimensions(dualCanvas);
  expect(Math.abs(twoVisuals.canvasHeight-twoVisuals.svgHeight)).toBeLessThanOrEqual(2);
  expect(Math.abs(twoVisuals.canvasWidth-twoVisuals.svgWidth)).toBeLessThanOrEqual(2);

@@ -5,8 +5,8 @@ import DataView = powerbi.DataView;
 
 export interface DualBarData {
     category: string;
-    value1: number;
-    value2: number;
+    value1: number | null;
+    value2: number | null;
 }
 
 export interface DualFrame {

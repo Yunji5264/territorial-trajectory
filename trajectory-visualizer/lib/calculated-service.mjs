@@ -13,13 +13,20 @@ export class CalculatedIndicatorService {
  }
  async execute(request){
   try{await fs.access(this.python);}catch{if(!process.env.TRAJECTORY_PYTHON)this.python='python';}
+  const input=encode(request);
   return new Promise((resolve,reject)=>{
-   const child=spawn(this.python,['-s',cli],{windowsHide:true,cwd:path.dirname(cli)});let output='',error='';
+   const child=spawn(this.python,['-s',cli],{windowsHide:true,cwd:path.dirname(cli)});let output='',error='',inputError=null;
+   // An early Python exit closes stdin while a large context may still be writing.
+   // The pipe emits its own error, independently of the ChildProcess error event.
+   // Wait for close so the Python diagnostic remains available to this request.
+   child.stdin.on('error',cause=>{inputError=cause;});
    child.stdout.setEncoding('utf8').on('data',chunk=>output+=chunk);
    child.stderr.setEncoding('utf8').on('data',chunk=>error+=chunk);
+   child.stdout.on('error',reject);child.stderr.on('error',reject);
    child.on('error',reject);child.on('close',status=>{if(status){let detail=error;try{detail=JSON.parse(error).error||error;}catch{}reject(new Error(detail||`Measure service exited ${status}`));}
+    else if(inputError)reject(new Error(`Measure input stream closed: ${inputError.code||inputError.message}`));
     else try{resolve(JSON.parse(output));}catch(e){reject(e);}});
-   child.stdin.end(encode(request));
+   child.stdin.end(input);
   });
  }
  async context(id,index){const loaded=await this.repository.load(id),state=loaded.metadata.states[index];if(!state)throw new Error('Unknown state');return {loaded,state};}

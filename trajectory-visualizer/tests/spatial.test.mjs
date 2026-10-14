@@ -5,6 +5,11 @@ import path from 'node:path';
 import os from 'node:os';
 import {fileURLToPath} from 'node:url';
 import {LEVELS,SpatialRepository} from '../lib/spatial.mjs';
+import {TopologyStore} from '../lib/topology-store.mjs';
+test('TopoJSON resolver accepts either the project root or ref root',async()=>{
+ const projectRoot=fileURLToPath(new URL('../../',import.meta.url)),refRoot=path.join(projectRoot,'ref');
+ for(const root of [projectRoot,refRoot]){const features=await new TopologyStore(root).features('departement',new Set(['40']));assert.equal(features[0].properties.code,'40');assert.equal(features[0].properties.name,'Landes');}
+});
 test('every populated local administrative geometry level resolves a real boundary',async()=>{
  const root=fileURLToPath(new URL('../../ref',import.meta.url)),repo=new SpatialRepository(root);
  for(const [level,def] of Object.entries(LEVELS)){

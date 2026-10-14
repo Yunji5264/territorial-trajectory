@@ -17,8 +17,8 @@ try{
  await page.locator('.data-field').dragTo(page.locator('.field-well[data-role="secondary"]'));
  await expect(page.getByLabel('Secondary indicator',{exact:true})).toHaveValue('TRAJ1-I62');
  await expect(page.getByLabel('Secondary indicator',{exact:true})).toHaveValue('TRAJ1-I62');await expect(page.getByLabel('Axis mode')).toBeVisible();
- await page.getByLabel('Axis mode').selectOption('independent');await expect(dual.locator('.secondary-value-axis')).toHaveCount(1);
- await page.getByLabel('Axis mode').selectOption('shared');await expect(dual.locator('.secondary-value-axis')).toHaveCount(1);
+ await page.getByLabel('Axis mode').selectOption('independent');await expect(dual.locator('.value-axis')).toHaveCount(1);await expect(dual.locator('.secondary-value-axis')).toHaveCount(0);await expect(dual.locator('.dual-series-legend [data-series=secondary]')).toContainText('own scale');
+ await page.getByLabel('Axis mode').selectOption('shared');await expect(dual.locator('.value-axis')).toHaveCount(1);await expect(dual.locator('.secondary-value-axis')).toHaveCount(0);
  await page.getByLabel('Search data fields').fill('');await page.screenshot({path:'test-results/workbench.png',fullPage:true});
  const dualId=await dual.getAttribute('data-visual-id');await page.getByRole('button',{name:'Trend visualization'}).click();await expect(dual).toHaveAttribute('data-visual-id',dualId);await expect(page.getByLabel('Secondary indicator',{exact:true}).locator('..')).toBeHidden();
  // Separate synthetic fixture to reproduce the reported exact maxima in the browser.

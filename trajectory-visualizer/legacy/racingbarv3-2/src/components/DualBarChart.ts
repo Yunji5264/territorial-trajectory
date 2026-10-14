@@ -2,12 +2,12 @@
 
 import * as d3 from "d3";
 import { endTicks } from "../../../../lib/axis.mjs";
-import { dualBarLayout, measureChartContainer } from "../../../../lib/bar-layout.mjs";
+import { dualBarLayout, dualBarRow, measureChartContainer, measureSvgLabelWidth } from "../../../../lib/bar-layout.mjs";
 import { DualFrame, DualBarData } from "../models/dualBarParser";
 
 /** Fixed color for each indicator — independent of category */
-const COLOR1 = "#9467bd";   // Indicateur 1  →  top axis  (purple)
-const COLOR2 = "#17becf";   // Indicateur 2  →  bottom axis (teal)
+const COLOR1 = "#9467bd";
+const COLOR2 = "#17becf";
 
 // 未被高亮时的透明度
 const DIM_OPACITY = 0.2;
@@ -58,18 +58,22 @@ export class DualBarChart {
         max2: number,
         duration = 50
     ): void {
-        const { year } = frame;
+        const finite = (value: number | null): value is number => Number.isFinite(value);
+        const requested = this.sortBy === "v1" ? "value1" : "value2";
+        const fallback = requested === "value1" ? "value2" : "value1";
+        const sortKey = frame.bars.some(bar => finite(bar[requested])) ? requested : fallback;
         const bars = [...frame.bars].sort((a, b) =>
-            this.sortBy === "v1" ? b.value1 - a.value1 : b.value2 - a.value2
+            (finite(b[sortKey]) ? b[sortKey] : -Infinity) - (finite(a[sortKey]) ? a[sortKey] : -Infinity)
         );
         const { width: totalW, height: totalH } = measureChartContainer(this.container, { fallbackWidth: 400, fallbackHeight: 300 });
-        const layout = dualBarLayout(totalW, totalH, bars.length);
-        const { margin, plotWidth: W, plotHeight: H, rowStep: rowH, subHeight: subH, pairGap: gapY, rowOffset } = layout;
+        const svg = d3.select(this.container).select<SVGSVGElement>("svg");
+        const labelWidth = measureSvgLabelWidth(svg.node(), bars.map(bar => bar.category), "cat-label");
+        const layout = dualBarLayout(totalW, totalH, bars.length, labelWidth);
+        const { margin, plotWidth: W, plotHeight: H, rowStep: rowH, subHeight: subH } = layout;
         this.container.dataset.renderer = "dual-bars";
         this.container.dataset.plotHeight = String(Math.round(H));
         this.container.dataset.rowStep = String(rowH);
 
-        const svg = d3.select(this.container).select<SVGSVGElement>("svg");
         svg.attr("viewBox", `0 0 ${totalW} ${totalH}`);
         svg.select("text.rb-hint").remove();
 
@@ -79,7 +83,9 @@ export class DualBarChart {
 
         if (bars.length === 0) return;
 
-        const n = bars.length;
+        const series1 = bars.filter(bar => finite(bar.value1));
+        const series2 = bars.filter(bar => finite(bar.value2));
+        const has1 = series1.length > 0, has2 = series2.length > 0;
 
         const xScale1 = d3.scaleLinear().domain([0, max1 > 0 ? max1 : 1]).range([0, W]);
         const xScale2 = d3.scaleLinear().domain([0, max2 > 0 ? max2 : 1]).range([0, W]);
@@ -87,8 +93,8 @@ export class DualBarChart {
         const tr = d3.transition().duration(duration).ease(d3.easeLinear);
 
         // Datum-based rank lookup — avoids index/position mismatch in D3 enter+update joins
-        const rankMap = new Map<string, number>(bars.map((d, i) => [d.category, i]));
-        const rankOf  = (d: DualBarData): number => rankMap.get(d.category) ?? 0;
+        const rowLayouts = new Map<string, ReturnType<typeof dualBarRow>>(bars.map((bar, index) => [bar.category,
+            dualBarRow(layout, index, {primary:finite(bar.value1),secondary:finite(bar.value2),secondaryFirst:this.sortBy === "v2"})]));
 
         // 计算 opacity：未选中时变灰，选中或无选择时正常
         const getOpacity = (d: DualBarData): number => {
@@ -96,23 +102,24 @@ export class DualBarChart {
             return this.highlightedCategories.has(d.category) ? 1 : DIM_OPACITY;
         };
 
-        // The sorting indicator always renders in the top slot; the other goes to the bottom slot.
-        const s2 = this.sortBy === "v2";
-        const y1 = (i: number) => i * rowH + rowOffset + (s2 ? subH + gapY : 0);
-        const y2 = (i: number) => i * rowH + rowOffset + (s2 ? 0 : subH + gapY);
-        const vc1 = (i: number) => y1(i) + subH / 2;
-        const vc2 = (i: number) => y2(i) + subH / 2;
+        const row = (d: DualBarData) => rowLayouts.get(d.category)!;
+        const y1 = (d: DualBarData) => row(d).primaryY!;
+        const y2 = (d: DualBarData) => row(d).secondaryY!;
+        const h1 = (d: DualBarData) => row(d).primaryHeight;
+        const h2 = (d: DualBarData) => row(d).secondaryHeight;
+        const vc1 = (d: DualBarData) => y1(d) + h1(d) / 2;
+        const vc2 = (d: DualBarData) => y2(d) + h2(d) / 2;
 
         // ── Bars: indicateur 1 ────────────────────────────────────────────
         const b1Upd = g.selectAll<SVGRectElement, DualBarData>("rect.bar1")
-            .data(bars, d => d.category);
+            .data(series1, d => d.category);
 
-        b1Upd.exit().remove();
+        b1Upd.exit().transition(tr).attr("width",0).attr("opacity",0).remove();
 
         b1Upd.enter().append("rect")
             .attr("class", "bar1")
             .attr("x", 0)
-            .attr("y", d => y1(rankOf(d)))
+            .attr("y", d => y1(d))
             .attr("width", 0)
             .attr("height", subH)
             .attr("rx", 2)
@@ -120,21 +127,21 @@ export class DualBarChart {
             .attr("opacity", d => getOpacity(d) * 0.85)
             .merge(b1Upd)
             .transition(tr)
-            .attr("y", d => y1(rankOf(d)))
-            .attr("height", subH)
-            .attr("width", d => Math.max(0, xScale1(d.value1)))
+            .attr("y", d => y1(d))
+            .attr("height", d => h1(d))
+            .attr("width", d => Math.max(0, xScale1(d.value1!)))
             .attr("opacity", d => getOpacity(d) * 0.85);
 
         // ── Bars: indicateur 2 ────────────────────────────────────────────
         const b2Upd = g.selectAll<SVGRectElement, DualBarData>("rect.bar2")
-            .data(bars, d => d.category);
+            .data(series2, d => d.category);
 
-        b2Upd.exit().remove();
+        b2Upd.exit().transition(tr).attr("width",0).attr("opacity",0).remove();
 
         b2Upd.enter().append("rect")
             .attr("class", "bar2")
             .attr("x", 0)
-            .attr("y", d => y2(rankOf(d)))
+            .attr("y", d => y2(d))
             .attr("width", 0)
             .attr("height", subH)
             .attr("rx", 2)
@@ -142,9 +149,9 @@ export class DualBarChart {
             .attr("opacity", d => getOpacity(d) * 0.85)
             .merge(b2Upd)
             .transition(tr)
-            .attr("y", d => y2(rankOf(d)))
-            .attr("height", subH)
-            .attr("width", d => Math.max(0, xScale2(d.value2)))
+            .attr("y", d => y2(d))
+            .attr("height", d => h2(d))
+            .attr("width", d => Math.max(0, xScale2(d.value2!)))
             .attr("opacity", d => getOpacity(d) * 0.85);
 
         // ── Category labels ────────────────────────────────────────────────
@@ -157,58 +164,58 @@ export class DualBarChart {
             .attr("class", "cat-label")
             .attr("x", -6)
             .attr("text-anchor", "end")
-            .attr("dominant-baseline", "middle")
+            .attr("dominant-baseline", "central")
             .attr("font-size", "11px")
             .attr("fill", "#333")
           .merge(lblUpd)
             .text(d => d.category)
             .style("opacity", d => getOpacity(d))
             .transition(tr)
-            .attr("y", d => rankOf(d) * rowH + rowH / 2);
+            .attr("y", d => row(d).center);
 
         // ── Value labels: indicateur 1 ────────────────────────────────────
         const v1Upd = g.selectAll<SVGTextElement, DualBarData>("text.val1")
-            .data(bars, d => d.category);
+            .data(series1, d => d.category);
 
         v1Upd.exit().remove();
 
         v1Upd.enter().append("text")
             .attr("class", "val1")
             .attr("text-anchor", "start")
-            .attr("dominant-baseline", "middle")
+            .attr("dominant-baseline", "central")
             .attr("font-size", "10px")
             .attr("fill", COLOR1)
             .style("opacity", d => getOpacity(d))
             .merge(v1Upd)
             .transition(tr)
-            .attr("x", d => xScale1(d.value1) + 4)
-            .attr("y", d => vc1(rankOf(d)))
+            .attr("x", d => xScale1(d.value1!) + 4)
+            .attr("y", d => vc1(d))
             .text(d => fmtVal(d.value1))
             .style("opacity", d => getOpacity(d));
 
         // ── Value labels: indicateur 2 ────────────────────────────────────
         const v2Upd = g.selectAll<SVGTextElement, DualBarData>("text.val2")
-            .data(bars, d => d.category);
+            .data(series2, d => d.category);
 
         v2Upd.exit().remove();
 
         v2Upd.enter().append("text")
             .attr("class", "val2")
             .attr("text-anchor", "start")
-            .attr("dominant-baseline", "middle")
+            .attr("dominant-baseline", "central")
             .attr("font-size", "10px")
             .attr("fill", COLOR2)
             .style("opacity", d => getOpacity(d))
             .merge(v2Upd)
             .transition(tr)
-            .attr("x", d => xScale2(d.value2) + 4)
-            .attr("y", d => vc2(rankOf(d)))
+            .attr("x", d => xScale2(d.value2!) + 4)
+            .attr("y", d => vc2(d))
             .text(d => fmtVal(d.value2))
             .style("opacity", d => getOpacity(d));
 
         // ── Trend arrows: indicateur 1 ────────────────────────────────────
         const ar1Upd = g.selectAll<SVGTextElement, DualBarData>("text.arr1")
-            .data(bars, d => d.category);
+            .data(series1, d => d.category);
         ar1Upd.exit().remove();
         const ar1All = ar1Upd.enter().append("text")
             .attr("class", "arr1")
@@ -217,7 +224,7 @@ export class DualBarChart {
             .attr("font-size", "9px")
             .attr("pointer-events", "none")
             .attr("x", W + 6)
-            .attr("y", d => vc1(rankOf(d)))
+            .attr("y", d => vc1(d))
           .merge(ar1Upd);
         // fill/text set immediately (not animated) to avoid color interpolation artifacts
         ar1All
@@ -226,12 +233,12 @@ export class DualBarChart {
             .style("opacity", d => getOpacity(d));
         ar1All.transition(tr)
             .attr("x", W + 6)
-            .attr("y", d => vc1(rankOf(d)))
+            .attr("y", d => vc1(d))
             .style("opacity", d => getOpacity(d));
 
         // ── Trend arrows: indicateur 2 ────────────────────────────────────
         const ar2Upd = g.selectAll<SVGTextElement, DualBarData>("text.arr2")
-            .data(bars, d => d.category);
+            .data(series2, d => d.category);
         ar2Upd.exit().remove();
         const ar2All = ar2Upd.enter().append("text")
             .attr("class", "arr2")
@@ -240,7 +247,7 @@ export class DualBarChart {
             .attr("font-size", "9px")
             .attr("pointer-events", "none")
             .attr("x", W + 20)
-            .attr("y", d => vc2(rankOf(d)))
+            .attr("y", d => vc2(d))
           .merge(ar2Upd);
         ar2All
             .attr("fill", d => { const t = frame.trend?.get(d.category)?.[1] ?? 0; return t > 0 ? "#5ca85c" : t < 0 ? "#d45c5c" : "transparent"; })
@@ -248,15 +255,13 @@ export class DualBarChart {
             .style("opacity", d => getOpacity(d));
         ar2All.transition(tr)
             .attr("x", W + 20)
-            .attr("y", d => vc2(rankOf(d)))
+            .attr("y", d => vc2(d))
             .style("opacity", d => getOpacity(d));
 
-        // ── Axes — sorting indicator always on top ────────────────────────
-        const axBotY = H;
-        const topScale = s2 ? xScale2 : xScale1;
-        const topColor = s2 ? COLOR2  : COLOR1;
-        const botScale = s2 ? xScale1 : xScale2;
-        const botColor = s2 ? COLOR1  : COLOR2;
+        // A single primary (or available secondary) value axis stays at the top.
+        const topIs2 = has2 && !has1;
+        const topScale = topIs2 ? xScale2 : xScale1;
+        const topColor = topIs2 ? COLOR2  : COLOR1;
 
         let axTop = g.select<SVGGElement>("g.axis-top");
         if (axTop.empty()) axTop = g.append("g").attr("class", "axis-top");
@@ -268,50 +273,7 @@ export class DualBarChart {
         axTop.selectAll<SVGLineElement, unknown>("line").attr("stroke", topColor);
         axTop.selectAll<SVGTextElement, unknown>("text").attr("fill", topColor).attr("font-size", "10px");
 
-        let axBot = g.select<SVGGElement>("g.axis-bot");
-        if (axBot.empty()) axBot = g.append("g").attr("class", "axis-bot");
-        axBot.attr("transform", `translate(0,${axBotY})`);
-        axBot.transition(tr).call(
-            d3.axisBottom(botScale).tickValues(endTicks(botScale.ticks(5), botScale.domain()[1])).tickFormat(d => d3.format(".4~s")(+d)) as never
-        );
-        axBot.select("path").attr("stroke", botColor);
-        axBot.selectAll<SVGLineElement, unknown>("line").attr("stroke", botColor);
-        axBot.selectAll<SVGTextElement, unknown>("text").attr("fill", botColor).attr("font-size", "10px");
-
-        // ── Measure name headers ───────────────────────────────────────────
-        let hdr1 = g.select<SVGTextElement>("text.hdr1");
-        if (hdr1.empty()) {
-            hdr1 = g.append("text").attr("class", "hdr1")
-                .attr("text-anchor", "end")
-                .attr("font-size", "11px").attr("font-weight", "bold")
-                .attr("fill", COLOR1);
-        }
-        hdr1.attr("x", W)
-            .attr("y", s2 ? axBotY + margin.bottom - 8 : -margin.top + 14)
-            .text(measure1Name);
-
-        let hdr2 = g.select<SVGTextElement>("text.hdr2");
-        if (hdr2.empty()) {
-            hdr2 = g.append("text").attr("class", "hdr2")
-                .attr("text-anchor", "end")
-                .attr("font-size", "11px").attr("font-weight", "bold")
-                .attr("fill", COLOR2);
-        }
-        hdr2.attr("x", W)
-            .attr("y", s2 ? -margin.top + 14 : axBotY + margin.bottom - 8)
-            .text(measure2Name);
-
-        // ── Year watermark ─────────────────────────────────────────────────
-        let wm = g.select<SVGTextElement>("text.year-wm");
-        if (wm.empty()) {
-            wm = g.append("text").attr("class", "year-wm")
-                .attr("text-anchor", "end")
-                .attr("fill", "#ebebeb")
-                .attr("font-weight", "bold")
-                .attr("font-size", "80px")
-                .attr("pointer-events", "none");
-        }
-        wm.attr("x", W).attr("y", axBotY - 2).text(year);
+        g.selectAll("g.axis-bot,text.hdr1,text.hdr2").interrupt().remove();
 
         this.outPanel.style.top = `${margin.top + 5}px`;
         this.outPanel.style.maxHeight = `${H - 10}px`;
@@ -324,7 +286,7 @@ export class DualBarChart {
             return;
         }
         const sortedAll = [...allBars].sort((a, b) =>
-            this.sortBy === "v1" ? b.value1 - a.value1 : b.value2 - a.value2
+            this.sortBy === "v1" ? (b.value1 ?? -Infinity) - (a.value1 ?? -Infinity) : (b.value2 ?? -Infinity) - (a.value2 ?? -Infinity)
         );
         const visibleSet = new Set(visibleBars.map(b => b.category));
         const outOfView = sortedAll
@@ -345,7 +307,9 @@ export class DualBarChart {
     }
 }
 
-function fmtVal(v: number): string {
+function fmtVal(v: number | null): string {
+    if (!Number.isFinite(v)) return "â€”";
+    v = v as number;
     const abs = Math.abs(v);
     if (abs >= 1e9) return d3.format(".2s")(v);
     if (abs >= 1e6) return d3.format(".3s")(v);

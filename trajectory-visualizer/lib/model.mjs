@@ -3,7 +3,7 @@ export const normalize = value => String(value ?? '').normalize('NFD').replace(/
 export function code(value, level = '') {
   const s = String(value ?? '').trim().replace(/\.0$/, '');
   const widths = {region:2, departement:2, commune:5, iris:9, academie:2};
-  return /^\d+$/.test(s) && widths[level] ? s.padStart(widths[level], '0') : s;
+  return /^\d+$/.test(s) && widths[level] ? s.replace(/^0+(?=\d)/,'').padStart(widths[level], '0') : s;
 }
 export function normalizeTrajectory(raw) {
   if (!raw?.trajID || !Array.isArray(raw.states) || !raw.states.length) throw new Error('Trajectory requires trajID and states.');
@@ -64,6 +64,14 @@ export function scopeSignature(state) {
 export function comparisonKey(state, indicator) {
   return JSON.stringify([scopeSignature(state),indicator.name,indicator.formula,indicator.aggregation,
     indicator.granularity,indicator.sourceCandidateId,indicator.unit ?? indicator.format ?? null]);
+}
+export function metricFromIndicatorView(base,view,stateScope,spatialScope){
+  const metric={...base,...view,
+    aggregation:base.evaluationMode==='contextual'?'contextual':view.aggregation??base.aggregation,
+    granularity:{spatialGranularity:view.spatialLevel,temporalGranularity:view.temporalLevel},
+    warning:view.warning||null};
+  metric.comparisonKey=comparisonKey({stateScope:{...stateScope,spatialScope}},metric);
+  return metric;
 }
 export function pruneThemes(framework, themes) {
   const paths=[]; const unresolved=[];

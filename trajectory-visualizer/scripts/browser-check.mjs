@@ -28,15 +28,14 @@ try{
  await page.screenshot({path:'test-results/indicator-map.png',fullPage:true});
  for(const name of ['Ranking','Dual bars','Ring','Map','Trend']){await page.getByRole('button',{name:`${name} visualization`}).click();await expect(page.locator('#main-chart')).not.toContainText('No comparable observations');}
  await page.getByRole('button',{name:'Ranking visualization'}).click();
- await page.getByRole('button',{name:'Clear selection',exact:true}).click();
+ await page.locator('#clear-selection').click();
  await page.waitForTimeout(650);
+ const rankCount=await page.locator('#main-chart rect.bar').count();
  await page.locator('#main-chart rect.bar').first().click();
  await expect(page.locator('#selection-summary')).toContainText('1 spatial units selected');
- await page.getByLabel('Selection mode').selectOption('filter');
  await page.waitForTimeout(650);
- await expect(page.locator('#main-chart rect.bar')).toHaveCount(1);
- await page.getByRole('button',{name:'Clear selection',exact:true}).click();
- await page.getByLabel('Selection mode').selectOption('highlight');
+ await expect(page.locator('#main-chart rect.bar')).toHaveCount(rankCount);
+ await page.locator('#clear-selection').click();
  await page.getByLabel('Playback speed').selectOption('2000');
  await page.getByRole('button',{name:'Play trajectory',exact:true}).click();
  await expect(page.locator('.temporal-current')).toHaveText('2020',{timeout:6000});
@@ -47,5 +46,5 @@ try{
  await page.screenshot({path:'test-results/narrow.png',fullPage:true});
  await expect(page.locator('#status')).not.toHaveClass(/error/);
  console.log('ERRORS',errors);if(errors.length)throw new Error(errors.join('; '));
- console.log('Natural browser checks passed: in-place visual tools, dual indicators, ring, map selection/filtering, playback, export and narrow viewport.');
+ console.log('Natural browser checks passed: in-place visual tools, dual indicators, ring, map cross-highlighting, playback, export and narrow viewport.');
 }finally{await browser.close();}

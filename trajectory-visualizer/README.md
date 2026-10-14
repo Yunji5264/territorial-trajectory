@@ -1,5 +1,30 @@
 # Territorial Trajectory Visualizer
 
+## Checking the running server
+
+`GET /api/health` identifies the running process (PID, start time, server file,
+data root, topology root, and supported capabilities). After editing backend code,
+stop the existing server with Ctrl+C and run `npm.cmd start` again. A frontend build
+does not reload an already running Node server. `EADDRINUSE` means the old process
+still owns the port; starting another server on a different port does not fix that
+existing URL.
+
+Check the actual URL used by your browser:
+
+```powershell
+Invoke-RestMethod 'http://127.0.0.1:4173/api/health'
+Invoke-RestMethod 'http://127.0.0.1:4173/api/trajectory/TRAJ1/scope-context?state=0&display=country'
+```
+
+The second response uses `displayScopeLevel = country`, Region context geometry,
+and a Département overlay for scope 40. It reads the shard paths from
+`ref/ref_spatial_topojson/manifest.json`; no France topology file is needed.
+`country`, `COUNTRY`, `france`, and `FRANCE` resolve to the same display level.
+Default paths and relative `TRAJECTORY_DATA_ROOT` overrides resolve from the server
+directory, regardless of the shell's working directory. Unknown API paths return
+`API_ROUTE_NOT_FOUND`; missing files return `LOCAL_RESOURCE_NOT_FOUND` with their
+resolved path. An old server returning only `Local file not found` must be restarted.
+
 独立的 JavaScript / D3 可视化工具。Node.js 在本地读取 metadata、Parquet 和空间参考，浏览器呈现两个互补区域。不需要 Power BI，也不连接原服务器。
 
 ## 启动
@@ -12,7 +37,7 @@ npm.cmd run build
 npm.cmd start
 ```
 
-打开 http://127.0.0.1:4173 。当前工作区已经安装依赖并完成构建，后续直接 `npm.cmd start` 即可。不要直接双击 HTML；数据接口需要本地服务。
+打开 http://127.0.0.1:4173 。服务默认监听 `0.0.0.0`，因此同一局域网或容器代理也可以通过主机 IP 和端口访问完整 TRAJ1 页面。`0.0.0.0` 是监听地址，不是浏览器访问地址；本机仍使用 `127.0.0.1`。当前工作区已经安装依赖并完成构建，后续直接 `npm.cmd start` 即可。不要直接双击 HTML；数据接口需要本地服务。
 
 默认数据根目录为本项目的父目录，布局：
 
@@ -34,8 +59,11 @@ metadata-capture-datalake/
 ```powershell
 $env:TRAJECTORY_DATA_ROOT = 'D:\trajectory-data'
 $env:PORT = '4174'
+$env:HOST = '0.0.0.0'
 npm.cmd start
 ```
+
+如需恢复为仅本机访问，可在启动前设置 `$env:HOST = '127.0.0.1'`。部署到 Render 等平台时保持 `HOST=0.0.0.0`，并使用平台提供的 `PORT`。
 
 ## 两个区域
 
@@ -151,3 +179,44 @@ node scripts/verify-spatial.mjs
 关键代码：`lib/data.mjs` 数据适配；`lib/spatial.mjs` 空间参考；`lib/model.mjs` 比较语义；`src/scope-map.js` 新 D3 地图；`src/app.js` 页面交互。`scripts/import-visuals.mjs` 可从原 SPAM 重新复制源码，会覆盖 `legacy/`，日常构建无需执行。
 
 实现参考：[D3 zoom](https://d3js.org/d3-zoom)、[D3 geographic projections](https://d3js.org/d3-geo/projection)、[hyparquet](https://github.com/hyparam/hyparquet)。原组件作者及来源保留在 `legacy/` 源文件中。
+
+
+### Indicator display aliases and Synthetic KPIs
+
+Select a Dynamic visual and edit Primary display name (or Secondary display name for Dual bars) next to its indicator binding. The optional primaryLabelOverride/secondaryLabelOverride belongs to the visual instance. Clearing it restores the canonical name; changing the indicator clears the corresponding old alias. Compatible chart-type, playback, spatial, filter and layout changes retain the alias. These presentation edits never write analytical metadata, formulas or catalog entries.
+
+Synthetic coverage uses dashboard.dynamicIndicators, deduplicated by stable indicator ID across full Dynamic visuals and Dynamic KPI bindings. An unambiguous explicit Dynamic alias is reused for Synthetic headings and KPI labels. Conflicting aliases use the canonical indicator name; selecting a different visual never changes that policy.
+
+Trajectory overview contains structural counts. Indicator KPI Summary is a separate bounded, vertically scrollable card grid. Each indicator uses the last finite value in the same full-trajectory series as its Synthetic line. The range identifies the first and last available observations. Changes require at least two observations with compatible comparison keys and units; missing values are never zero-filled. A zero baseline permits absolute change but no percentage. Colors/arrows encode mathematical direction only. Customized ranges show ordered state positions, without assuming regular time. Min/max require comparable contexts; temporal averages and annual growth are not inferred without explicit semantics. Calculated series use the shared contextual evaluation service at each state's scope, independently of a visual's local grain or playback position.
+
+Browser verification: node scripts/synthetic-kpi-alias-browser-check.mjs (application running on port 4173). Fixtures test Natural/Customized trajectories and contextual evaluation without writing analytical data.
+
+### Calculated KPI comparison and visualization creation modes
+
+Dynamic KPI comparison calls the same contextual calculated-indicator endpoint for the current ordered state and its immediately preceding state. Both requests retain the visual's supported spatial/temporal level and filter selection. Their evaluated metrics receive comparison keys derived from the actual state scope, formula, aggregation, granularity and unit. Only compatible keys produce a delta. Missing dependencies remain unavailable. A zero preceding value shows the absolute direction and reports the percentage as unavailable.
+
+The visualization inspector has an explicit `edit` or `create` editor mode. `+ Add visualization` only enters Create mode; it creates no visual, clears type highlighting and hides instance-specific fields. Choosing a type creates exactly one new visual or KPI, selects it and returns to Edit mode. Cancel or selecting an existing card leaves the prior visual unchanged. Browser verification: `node scripts/calculated-kpi-create-browser-check.mjs`.
+
+### Dashboard ordering
+
+In the Dynamic zone, KPI cards and full visualization cards have separate ordered arrays in `lib/dashboard-model.mjs`. Drag the six-dot header handle in Grid mode. It is the only visible reorder control; there are no header reorder arrows. For keyboard access, focus the handle and use Left/Up to move earlier or Right/Down to move later, including across page boundaries. Pagination is recalculated from the global order. Focus and Compare keep the Grid order and disable full-visual reordering. A completed move is one Undo/Redo action. Chart marks and map pan remain independent of the drag handle. KPI value-change arrows remain part of the analytical content.
+
+Synthetic indicator order is derived from the visible Dynamic section order: Dynamic KPI cards first, then full visualizations, with a Dual bar's primary binding before its secondary binding. Stable indicator IDs are deduplicated at first occurrence. Synthetic KPI and trend cards follow this same sequence. Synthetic indicator cards cannot be independently reordered because that would conflict with the Dynamic-derived sequence. `node scripts/dashboard-reorder-browser-check.mjs` verifies pointer movement, keyboard actions on the handle, ordering, Map lifecycle and history.
+
+### Dynamic video export
+
+Use **Export video** in the Dynamic zone header. The browser records the current Dynamic layout (including timeline, context, KPI cards and visible charts) across the real ordered trajectory states and downloads `<trajectory>_dynamic_visualization.webm`. The page header, editing sidebar and Synthetic zone are excluded. Grid pagination, Focus/Compare, aliases and spatial selection are retained. Export restores the original state, configuration and map viewport on completion, cancellation or failure; its internal navigation does not enter Undo/Redo history.
+
+The exporter calls the same state/context and calculated-indicator pipeline as normal playback. A render coordinator waits for outstanding data/render work; the recorder captures the live HTML/SVG composition through an inline-styled SVG foreignObject and canvas. Canvas capture targets 24 fps with supported WebM VP9/VP8 codecs. Each state is held for at least the selected playback duration; rendering and data-loading time can extend the recording. During loading the last complete frame remains visible. Large dashboards can reduce the actual frame rate. Keep the browser tab visible during export. Capture is local and does not use an external video service.
+
+Verified with Microsoft Edge; other browsers require working SVG foreignObject rasterization, canvas.captureStream and MediaRecorder WebM support. Unsupported APIs and render failures produce a visible error. Cancel (or Escape) stops the export and restores the dashboard.
+
+Browser checks: `node scripts/video-export-browser-check.mjs` uses real TRAJ1 data, Dax selection, no-data/data maps, playback of the downloaded file and cancellation. `node scripts/video-export-customized-browser-check.mjs` uses a Customized controller fixture over real TRAJ1 observations, Compare layout and an unsupported-recorder check.
+
+### Indicator map geometry
+
+Indicator maps request geometry by trajectory state scope and visual level. The Spatial Reference hierarchy supplies all in-scope members, independently of observations and selections. Canonical codes join values afterward. Finite numeric values (including zero) enter the quantitative scale; missing values use `#d9dee2`. Shared selection changes outlines/emphasis without removing geometry. An unchanged spatial scope and level reuse topology across temporal states. The left Spatial scope locator retains its broader contextual semantics.
+
+After updating backend source, restart the Node server as well as rebuilding/reloading the frontend. The map response includes an `analytical-scope` contract marker so a stale server reports a restart instruction instead of falsely reporting missing boundaries.
+
+The Indicator Map legend now draws a vertical gradient from the same quantitative scale as the map (maximum above minimum), with a separate gray No data swatch. An all-missing state has no numeric gradient or stale extrema. The main and additional Ring visuals share outside value/percentage labels, callout lines and a complete category legend; compact cards place the legend below the donut, while wide cards place it beside the donut. Browser verification: `node scripts/map-ring-legend-browser-check.mjs`.

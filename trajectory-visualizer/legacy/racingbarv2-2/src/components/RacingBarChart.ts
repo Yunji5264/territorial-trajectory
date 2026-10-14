@@ -46,7 +46,7 @@ export class RacingBarChart {
     }
 
     render(frame: AnimationFrame, measureName: string, duration = 50): void {
-        const { bars, year } = frame;
+        const { bars } = frame;
         const { width: totalW, height: totalH } = measureChartContainer(this.container, { fallbackWidth: 400, fallbackHeight: 300 });
         const layout = rankingBarLayout(totalW, totalH, bars.length);
         const { compact, margin, plotWidth: W, plotHeight: H, rowStep: rowH, barHeight: barH, rowOffset } = layout;
@@ -154,30 +154,7 @@ export class RacingBarChart {
             d3.axisTop(xScale).ticks(compact ? 3 : 5).tickFormat(d => d3.format(".2s")(+d)) as never
         );
 
-        // --- Year watermark ---
-        let wm = g.select<SVGTextElement>("text.year-wm");
-        if (wm.empty()) {
-            wm = g.append("text")
-                .attr("class", "year-wm")
-                .attr("text-anchor", "end")
-                .attr("fill", "#ebebeb")
-                .attr("font-weight", "bold")
-                .attr("font-size", compact ? "38px" : "80px")
-                .attr("pointer-events", "none");
-        }
-        wm.attr("x", W).attr("y", H - 2).text(year);
-
-        // --- Measure name header ---
-        let hdr = g.select<SVGTextElement>("text.measure-hdr");
-        if (hdr.empty()) {
-            hdr = g.append("text")
-                .attr("class", "measure-hdr")
-                .attr("x", 0)
-                .attr("font-size", compact ? "9px" : "12px")
-                .attr("font-weight", "bold")
-                .attr("fill", "#666");
-        }
-        hdr.attr("y", -margin.top + 14).text(compact && measureName.length > 24 ? `${measureName.slice(0, 23)}...` : measureName);
+        g.selectAll("text.measure-hdr").remove();
 
         this.outPanel.style.top = `${margin.top + 5}px`;
         this.outPanel.style.maxHeight = `${H - 10}px`;

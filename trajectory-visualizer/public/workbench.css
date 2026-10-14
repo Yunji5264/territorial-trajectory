@@ -7,6 +7,7 @@ main.workspace{display:grid;grid-template-columns:minmax(0,1fr) 290px;align-item
 #add-visualization-sidebar{width:100%;margin:4px 0 2px;padding:9px;border-color:#5f9873;background:#e6f2e9;color:#215d43;font-weight:700}
 .editor-mode{font-size:9px;color:#5d7467;background:#f4f7f2;border-radius:4px;padding:6px 7px;margin-bottom:6px}.inspector.create-mode .editor-mode{background:#fff3d9;color:#805b19}
 .inspector-title em{display:block;margin-top:6px;color:#36745a;font-size:10px;font-style:normal;font-weight:650}
+.inspector input[type=text]{width:100%;font:inherit;border:1px solid #d9e1d6;padding:8px;border-radius:4px;margin:0 0 4px;background:#fff;color:#29453d}
 .visual-instance.selected-visual,.chart-panel.selected-visual{outline-color:#5f9873;box-shadow:0 0 0 3px #dcecdf}
 #view-level-label{display:block;margin:8px 0}#view-level-label[hidden]{display:none}#view-level{display:block;width:100%;margin-top:4px}
 #view-time-level-label{display:block;margin:8px 0}#view-time-level-label[hidden]{display:none}#view-time-level{display:block;width:100%;margin-top:4px}

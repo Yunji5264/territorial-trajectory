@@ -23,6 +23,7 @@ export const LEVELS = {
   zone_emploi_2010:{label:"Zone d’emploi 2010",file:'zone_emploi_2010'},
   ept:{label:'EPT',file:'ept'}, grand_quartier:{label:'Grand quartier',file:'grand_quartier'},
 };
+const normalizedName=value=>String(value??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('fr').replace(/[^a-z0-9]+/g,' ').trim();
 export function parseGeometry(input) {
   if (!input) return null;
   if (typeof input==='object') return input.type==='Feature'?input.geometry:input;
@@ -51,11 +52,11 @@ function simplifyLine(points,tolerance=0.00012) {
   }
   const result=[...kept].sort((a,b)=>a-b).map(i=>points[i]);return result.length<4?points:result;
 }
-export function simplifyGeometry(g) {
+export function simplifyGeometry(g,tolerance=0.00012) {
   if(!g)return g;
-  if(g.type==='Polygon')return {...g,coordinates:g.coordinates.map(r=>simplifyLine(r))};
-  if(g.type==='MultiPolygon')return {...g,coordinates:g.coordinates.map(p=>p.map(r=>simplifyLine(r)))};
-  if(g.type==='GeometryCollection')return {...g,geometries:g.geometries.map(simplifyGeometry)};
+  if(g.type==='Polygon')return {...g,coordinates:g.coordinates.map(r=>simplifyLine(r,tolerance))};
+  if(g.type==='MultiPolygon')return {...g,coordinates:g.coordinates.map(p=>p.map(r=>simplifyLine(r,tolerance)))};
+  if(g.type==='GeometryCollection')return {...g,geometries:g.geometries.map(item=>simplifyGeometry(item,tolerance))};
   return g;
 }
 export function expandHierarchy(index,sourceLevel,sourceCodes){
@@ -75,7 +76,7 @@ export function expandHierarchy(index,sourceLevel,sourceCodes){
   return index;
 }
 export class SpatialRepository {
-  constructor(root){this.root=root;this.topology=new TopologyStore(root);this.cache=new Map();this.namesCache=new Map();this.pending=new Map();this.hierarchyPromise=null;}
+  constructor(root){this.root=root;this.topology=new TopologyStore(root);this.cache=new Map();this.namesCache=new Map();this.pending=new Map();this.hierarchyPromise=null;this.relationCache=new Map();}
   async hierarchy(){
     if(this.hierarchyPromise)return this.hierarchyPromise;
     this.hierarchyPromise=this.readHierarchy();return this.hierarchyPromise;
@@ -102,12 +103,79 @@ export class SpatialRepository {
     if(ref){try{records=parse(await fsp.readFile(path.join(this.root,'ref_spatial',`${ref}.csv`),'utf8'),{columns:true,bom:true,skip_empty_lines:true});}catch(e){if(e.code!=='ENOENT')throw e;}}
     const result=new Map(records.map(r=>[code(r.code,level),r.nom]));this.namesCache.set(level,result);return result;
   }
+  async canonicalIds(level,values){
+    const raw=array(values).filter(value=>value!=null&&String(value).trim()),direct=raw.map(value=>code(value,level));
+    if(level==='country')return direct.map(value=>['FRA','FRANCE','250'].includes(value.toUpperCase())?'FR':value);
+    const names=await this.names(level),byName=new Map([...names].map(([id,name])=>[normalizedName(name),id]));
+    return direct.map((id,index)=>names.has(id)?id:byName.get(normalizedName(raw[index]))||id);
+  }
   async features(level,values){
     const def=LEVELS[level];if(!def) return [];
-    const wanted=new Set(values.map(v=>code(v,level)));const key=level+':'+[...wanted].sort().join(',');
+    const wanted=new Set(await this.canonicalIds(level,values));const key=level+':'+[...wanted].sort().join(',');
     if(this.pending.has(key))return this.pending.get(key);
     const promise=this.readFeatures(level,wanted,def);this.pending.set(key,promise);
     try{return await promise;}catch(e){this.pending.delete(key);throw e;}
+  }
+  async relatedIds(sourceLevel,sourceValues,targetLevel){
+    const sources=[...new Set(sourceValues.map(value=>code(value,sourceLevel)).filter(Boolean))];
+    if(sourceLevel===targetLevel)return sources;
+    const cacheKey=`${sourceLevel}:${sources.sort().join(',')}->${targetLevel}`;
+    if(this.relationCache.has(cacheKey))return this.relationCache.get(cacheKey);
+    const hierarchy=await this.hierarchy(),sourceSet=new Set(sources),result=new Set();
+    for(const source of sources){const direct=hierarchy.get(`${sourceLevel}:${source}`)?.get(targetLevel);if(direct)for(const value of direct)result.add(value);}
+    for(const parents of hierarchy.values()){
+      const represented=parents.get(sourceLevel);if(!represented||![...represented].some(value=>sourceSet.has(value)))continue;
+      for(const value of parents.get(targetLevel)||[])result.add(value);
+    }
+    const values=[...result];this.relationCache.set(cacheKey,values);return values;
+  }
+  async descendants(level,parentLevel,parentValues){
+    const normalized=parentValues.map(value=>code(value,parentLevel)).filter(Boolean),cacheKey=`${parentLevel}:${normalized.sort().join(',')}=>${level}`;
+    if(this.relationCache.has(cacheKey))return this.relationCache.get(cacheKey);
+    const parentsWanted=new Set(normalized),result=new Set(),hierarchy=await this.hierarchy();
+    if(!parentsWanted.size)return [];
+    for(const parents of hierarchy.values()){
+      const memberships=parents.get(parentLevel);if(!memberships||![...memberships].some(value=>parentsWanted.has(value)))continue;
+      for(const value of parents.get(level)||[])result.add(value);
+    }
+    const values=[...result];this.relationCache.set(cacheKey,values);return values;
+  }
+  async context(scope,displayScopeLevel){
+    const actualScopeLevel=scope.spatialScopeLevel,actualScopeMemberIds=await this.canonicalIds(actualScopeLevel,array(scope.spatialValue));
+    const actual=await this.scope({...scope,spatialValue:actualScopeMemberIds}),parentRegionIds=actualScopeLevel==='country'?[]:await this.relatedIds(actualScopeLevel,actualScopeMemberIds,'region');
+    const parentDepartementIds=['country','region'].includes(actualScopeLevel)?[]:await this.relatedIds(actualScopeLevel,actualScopeMemberIds,'departement');
+    const regionNames=await this.names('region'),regionIds=[...regionNames.keys()];for(const id of parentRegionIds)if(!regionIds.includes(id))regionIds.push(id);
+    const contextFeatures=(features,level)=>{const tolerance=level==='region' ? .05 : level==='departement' ? .02 : .003;return features.map(feature=>({...feature,geometry:simplifyGeometry(feature.geometry,tolerance)}));};
+    const load=async(level,ids,{required=false}={})=>{const features=contextFeatures(await this.features(level,ids),level);if(required&&ids.length&&!features.length)throw new Error(`Context topology returned no ${level} features for ${ids.join(', ')}`);return features;};
+    const regions=await load('region',regionIds,{required:true});
+    let departementIds=[];
+    if(displayScopeLevel==='country'&&actualScopeLevel==='departement')departementIds=await this.descendants('departement','region',regionIds);
+    else if(displayScopeLevel!=='country')departementIds=parentRegionIds.length?await this.descendants('departement','region',parentRegionIds):parentDepartementIds;
+    const departements=departementIds.length?await load('departement',departementIds,{required:actualScopeLevel==='departement'||displayScopeLevel!=='country'}):[];
+    const belowDepartement=!['country','region','academie','departement'].includes(actualScopeLevel);
+    let local=[];
+    if(belowDepartement&&parentDepartementIds.length&&!['country','region'].includes(displayScopeLevel)){
+      const localIds=await this.descendants(actualScopeLevel,'departement',parentDepartementIds);
+      if(localIds.length&&localIds.length<=1500)local=await load(actualScopeLevel,localIds);
+    }
+    let frameLayer='regions',frameCodes=regions.map(feature=>feature.properties.code),displayScopeAnchorId='FR';
+    if(displayScopeLevel==='region'){
+      frameCodes=parentRegionIds;displayScopeAnchorId=parentRegionIds[0]||actualScopeMemberIds[0]||'FR';
+    }else if(displayScopeLevel==='departement'){
+      const ids=actualScopeLevel==='departement'?actualScopeMemberIds:parentDepartementIds;
+      frameLayer='departements';frameCodes=ids;displayScopeAnchorId=ids[0]||parentRegionIds[0]||'FR';
+    }else if(!['country','region','departement'].includes(displayScopeLevel)){
+      frameLayer='scope';frameCodes=actualScopeMemberIds;displayScopeAnchorId=actualScopeMemberIds[0]||parentDepartementIds[0]||'FR';
+    }
+    let scopeFeatures=contextFeatures(actual.features,actualScopeLevel),scopeFeatureLevel=actualScopeLevel,fallbackLevel=null;
+    if(!scopeFeatures.length){const fallbackIds=parentDepartementIds.length?parentDepartementIds:parentRegionIds;fallbackLevel=parentDepartementIds.length?'departement':parentRegionIds.length?'region':null;if(fallbackLevel){scopeFeatures=await load(fallbackLevel,fallbackIds);scopeFeatureLevel=fallbackLevel;}}
+    if(frameLayer==='regions'&&!frameCodes.length&&regions.length)frameCodes=regions.map(feature=>feature.properties.code);
+    if(frameLayer==='departements'&&!departements.some(feature=>frameCodes.includes(feature.properties.code))){frameLayer=regions.length?'regions':'departements';frameCodes=regions.length?(parentRegionIds.length?parentRegionIds:regions.map(feature=>feature.properties.code)):departements.map(feature=>feature.properties.code);}
+    const labelLayer=displayScopeLevel==='country'?'regions':displayScopeLevel==='region'||actualScopeLevel==='departement'?'departements':local.length&&local.length<=40?'local':'scope';
+    const contextCount=regions.length+departements.length+local.length,notice=actual.missing.length&&contextCount?'Precise local boundary unavailable; showing broader context.':null;
+    return {type:'ScopeContext',actualScopeLevel,actualScopeMemberIds,displayScopeLevel,displayScopeAnchorId,
+      layers:[{id:'regions',level:'region',features:regions},{id:'departements',level:'departement',features:departements},{id:'local',level:actualScopeLevel,features:local},{id:'scope',level:scopeFeatureLevel,features:scopeFeatures}],
+      frame:{layer:frameLayer,codes:frameCodes,padding:displayScopeLevel==='country'?18:displayScopeLevel==='region'?48:62},labelLayer,missing:actual.missing,notice,fallbackLevel,source:'Administrative TopoJSON layers and spatial reference hierarchy'};
   }
   async readFeatures(level,wanted,def){
     const compact=await this.topology.features(level,wanted);if(compact!==null)return compact;
@@ -130,7 +198,7 @@ export class SpatialRepository {
     return result;
   }
   async scope(scope){
-    const level=scope.spatialScopeLevel;const values=array(scope.spatialValue).map(v=>code(v,level));
+    const level=scope.spatialScopeLevel;const values=await this.canonicalIds(level,array(scope.spatialValue));
     // Country geometry is assembled from the available French region reference.
     const validCountry=level==='country' && values.every(v=>['FR','FRA','FRANCE','250'].includes(v.toUpperCase()));
     const features=await this.features(level,validCountry?[]:values);

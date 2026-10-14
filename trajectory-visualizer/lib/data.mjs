@@ -188,7 +188,10 @@ export class DataRepository {
         if(value===null && !warning&&indicator.evaluationMode!=='contextual')warning='No numeric observations in this state.';
         return {...indicator,value,groups,aggregation,warning,provenance,comparisonKey:comparisonKey(state,{...indicator,aggregation})};
       });
-      const spatialScope={...state.stateScope.spatialScope};delete spatialScope.spatialScopeZone;
+      const spatialScope={...state.stateScope.spatialScope};
+      const scopeNames=new Map(array(spatialScope.spatialScopeZone).map(member=>[String(member.spatialValue),member.spatialName]).filter(([,name])=>name));
+      spatialScope.spatialNames=array(spatialScope.spatialValue).map(value=>scopeNames.get(String(value))||null);
+      delete spatialScope.spatialScopeZone;
       return {stateID:state.stateID,index:state.index,label:timeLabel(state),scope:{...state.stateScope,spatialScope},
         themeTree:pruneThemes(framework,state.stateScope.themes),metrics,warnings:[...new Set(stateWarnings)]};
     });
@@ -196,6 +199,19 @@ export class DataRepository {
       source:{metadata:`analytical/${id}.metadata.json`,data:id,catalog:'catalog.json',themes:'metadata-capture/reference.py'}}};
   }
   async geometry(id,index){const {metadata}=await this.load(id);const state=metadata.states[index];if(!state)throw new Error('Unknown state');return this.spatial.scope(state.stateScope.spatialScope);}
+  async mapGeometry(id,index,level){
+    const {metadata}=await this.load(id),state=metadata.states[index];if(!state)throw new Error('Unknown state');
+    const scope=state.stateScope.spatialScope,scopeLevel=scope.spatialScopeLevel;
+    if(!availableSpatialLevels(scopeLevel,level).includes(level))throw new Error(`Unsupported map spatial level ${level}`);
+    const geometrySource='analytical-scope';
+    if(level==='country')return {...await this.spatial.scope(scope),geometrySource};
+    const scopeCodes=await this.spatial.canonicalIds(scopeLevel,array(scope.spatialValue));
+    let codes=level===scopeLevel?scopeCodes:scopeLevel==='country'?[...(await this.spatial.names(level)).keys()]:await this.spatial.descendants(level,scopeLevel,scopeCodes);
+    if(!codes.length)return {type:'FeatureCollection',level,geometrySource,features:[],missing:[]};
+    const features=await this.spatial.features(level,codes),found=new Set(features.map(feature=>feature.properties.code));
+    return {type:'FeatureCollection',level,geometrySource,features,missing:codes.filter(value=>!found.has(value))};
+  }
+  async scopeContext(id,index,displayScopeLevel){const {metadata}=await this.load(id);const state=metadata.states[index];if(!state)throw new Error('Unknown state');return this.spatial.context(state.stateScope.spatialScope,displayScopeLevel);}
   async metricGeometry(id,index,metricId){const {payload}=await this.load(id);const metric=payload.states[index]?.metrics.find(m=>m.indicatorID===metricId);if(!metric)throw new Error('Unknown indicator');
     const levels=new Set(metric.groups.map(g=>g.level));if(levels.size!==1||levels.has('state'))return {type:'FeatureCollection',features:[],missing:[],message:'This indicator is available only for the complete state scope.'};
     const level=[...levels][0],codes=metric.groups.map(g=>g.code),features=await this.spatial.features(level,codes),found=new Set(features.map(f=>f.properties.code));return {type:'FeatureCollection',features,level,missing:codes.filter(c=>!found.has(c))};

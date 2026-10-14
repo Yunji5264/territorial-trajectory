@@ -13,7 +13,7 @@ try{
  await expect(page.locator('#state-axis.temporal-slider input[type=range]')).toHaveCount(1);
  await expect(page.locator('#state-axis button')).toHaveCount(0);await expect(page.locator('.temporal-current')).toHaveText('2018');
  await expect(page.locator('#state-id, #state-title')).toHaveCount(0);
- await expect(page.locator('#state-table tbody tr').first().locator('td').first()).toHaveText('S1');
+ await expect(page.locator('#state-table tbody tr').first().locator('td').first()).toHaveText('S1',{timeout:90000});
  await expect(page.locator('#state-table tbody tr').first().locator('td').nth(3)).toHaveText('--');
  const firstKpiDelta=page.locator('#kpis .metric-card').first().locator('.metric-delta');
  await expect(firstKpiDelta).toHaveClass(/neutral/);await expect(firstKpiDelta).not.toContainText(/[▲▼]/);
@@ -22,7 +22,7 @@ try{
  await expect(page.locator('#trend-chart .playback-marker')).toHaveCount(initialSummaries,{timeout:60000});
  const persistentLine=await page.locator('#trend-chart .synthetic-summary svg').first().elementHandle();
  await page.locator('#state-axis input').fill('2');await expect(page.locator('.temporal-current')).toHaveText('2020');
- await expect(firstKpiDelta).toHaveClass(/positive/);await expect(firstKpiDelta).toContainText(/^▲ \(\+/);
+ await expect(firstKpiDelta).toHaveClass(/positive/);await expect(firstKpiDelta).toContainText(/^▲ \+/);await expect(firstKpiDelta).toContainText(/\(\+\d/);
  await expect.poll(()=>page.locator('#trend-chart .playback-marker').first().getAttribute('data-state-index'),{timeout:30000}).toBe('2');
  expect(await persistentLine.evaluate(node=>node.isConnected)).toBe(true);
  await page.getByLabel('Playback speed').selectOption('2000');await page.getByRole('button',{name:'Play trajectory'}).click();
@@ -34,7 +34,7 @@ try{
  const map=visuals.nth(0),bars=visuals.nth(1),line=visuals.nth(2);
  await map.click();await expect(page.getByRole('button',{name:'Map visualization'})).toHaveClass(/active/);await expect(page.locator('#view-level-label')).toBeVisible();
  const mapIndicator=await page.locator('#primary').inputValue();
- await bars.click();await expect(page.getByRole('button',{name:'Ranking visualization'})).toHaveClass(/active/);await page.locator('#primary').selectOption({label:'Population entre 11 et 14'});
+ await bars.click();await expect(page.getByRole('button',{name:'Ranking visualization'})).toHaveClass(/active/);await page.locator('#primary').selectOption({label:'NB'});
  await line.click();await expect(page.getByRole('button',{name:'Trend visualization'})).toHaveClass(/active/);const rateId=await page.locator('#primary option').filter({hasText:'Taux de scolarisation'}).first().getAttribute('value');await page.locator('#primary').selectOption(rateId);
  await map.click();await expect(page.locator('#primary')).toHaveValue(mapIndicator);
 

@@ -1,5 +1,6 @@
 import http from 'node:http';
 import fs from 'node:fs/promises';
+import {existsSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {DataRepository} from './lib/data.mjs';
@@ -9,7 +10,12 @@ import {availableSpatialLevels} from './lib/dashboard-model.mjs';
 import {normalizeScopeDisplayLevel} from './lib/scope-context.mjs';
 import {normalizedSpatialSelection,projectSpatialSelection} from './lib/spatial-selection.mjs';
 const appRoot=fileURLToPath(new URL('.',import.meta.url));
-export const root=path.resolve(appRoot,process.env.TRAJECTORY_DATA_ROOT||'..');
+const bundledDataRoot=path.resolve(appRoot,'../demo-data');
+// The original full local data root remains available with
+// TRAJECTORY_DATA_ROOT=..; GitHub/Render uses the bundled reduced package.
+const localWorkspaceRoot=path.resolve(appRoot,'..');
+export const root=path.resolve(appRoot,process.env.TRAJECTORY_DATA_ROOT||
+  (existsSync(path.join(bundledDataRoot,'catalog.json'))?bundledDataRoot:localWorkspaceRoot));
 const startedAt=new Date().toISOString();
 export const repository=new DataRepository(root);
 export const calculatedIndicators=new CalculatedIndicatorService(root,repository);

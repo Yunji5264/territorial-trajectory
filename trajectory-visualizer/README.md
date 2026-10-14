@@ -220,3 +220,16 @@ Indicator maps request geometry by trajectory state scope and visual level. The 
 After updating backend source, restart the Node server as well as rebuilding/reloading the frontend. The map response includes an `analytical-scope` contract marker so a stale server reports a restart instruction instead of falsely reporting missing boundaries.
 
 The Indicator Map legend now draws a vertical gradient from the same quantitative scale as the map (maximum above minimum), with a separate gray No data swatch. An all-missing state has no numeric gradient or stale extrema. The main and additional Ring visuals share outside value/percentage labels, callout lines and a complete category legend; compact cards place the legend below the donut, while wide cards place it beside the donut. Browser verification: `node scripts/map-ring-legend-browser-check.mjs`.
+
+### GitHub / Render demo data
+
+`../demo-data` is the self-contained, Git-tracked TRAJ1 deployment package. It contains the analytical Parquet tables, geometry-free trajectory metadata, the public thematic tree, France Region/Département context boundaries, Landes commune boundaries and the reduced hierarchy required by the dashboard. Regenerate it from the unchanged full local sources with `npm run build:demo-data`.
+
+When this package is present, `server.mjs` uses it by default. The complete local workspace remains supported explicitly:
+
+```powershell
+$env:TRAJECTORY_DATA_ROOT = '..'
+npm.cmd start
+```
+
+Render uses the repository-root `Dockerfile` and `render.yaml`; the browser never downloads data from GitHub Raw. Render clones the repository, the container reads `/app/demo-data`, and all data access still passes through the application API. The Docker context excludes the full local `TRAJ1`, `analytical` and `ref` directories.

@@ -1,6 +1,8 @@
 import fs from 'node:fs/promises';
 export async function readThematicFramework(file) {
-  const source=(await fs.readFile(file,'utf8')).replace(/^\s*#.*$/gm,'');
+  const raw=await fs.readFile(file,'utf8');
+  if(file.endsWith('.json'))return JSON.parse(raw);
+  const source=raw.replace(/^\s*#.*$/gm,'');
   const marker=source.indexOf('THEME_FOLDER_STRUCTURE =');
   if(marker<0)throw new Error('THEME_FOLDER_STRUCTURE is missing from reference.py');
   const start=source.indexOf('{',marker);let depth=0,quoted=false,escaped=false,end=start;

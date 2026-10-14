@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: territorial-trajectory
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TRAJECTORY_DATA_ROOT
+        value: ../demo-data
+      - key: TRAJECTORY_PYTHON
+        value: python3

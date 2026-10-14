@@ -1,0 +1,13 @@
+{
+  "purpose": "Self-contained public TRAJ1 visualization data package",
+  "source": "Generated from the full local analytical and spatial references; source files remain unchanged.",
+  "contents": {
+    "trajectories": [
+      "TRAJ1"
+    ],
+    "spatialCoverage": "France region/departement context and Landes communes"
+  },
+  "totalBytesBeforeInventory": 7854347,
+  "files": 33,
+  "regenerate": "cd trajectory-visualizer && npm run build:demo-data"
+}

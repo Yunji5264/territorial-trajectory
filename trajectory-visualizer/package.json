@@ -6,6 +6,7 @@
   "scripts": {
     "start": "node server.mjs",
     "build": "node scripts/build.mjs",
+    "build:demo-data": "node scripts/build-demo-data.mjs",
     "convert:spatial": "node --max-old-space-size=4096 scripts/convert-spatial.mjs",
     "test": "node --test tests/*.test.mjs"
   },

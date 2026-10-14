@@ -1,0 +1,1973 @@
+{
+  "version": 1,
+  "format": "TopoJSON + gzip",
+  "deploymentProfile": "France context plus Landes commune detail",
+  "levels": {
+    "region": {
+      "signature": "1556a1c1ebccb153",
+      "source": "ref_spatial_geometry/region_geometry.csv",
+      "sourceBytes": 74226722,
+      "sourceMtime": 1777843277369.7769,
+      "minTriangleArea": 5e-9,
+      "quantization": 1000000,
+      "features": 21,
+      "compressedBytes": 1469744,
+      "shards": [
+        {
+          "path": "region/1556a1c1ebccb153/0000.topojson.gz",
+          "features": 5,
+          "bytes": 166970
+        },
+        {
+          "path": "region/1556a1c1ebccb153/0001.topojson.gz",
+          "features": 5,
+          "bytes": 195883
+        },
+        {
+          "path": "region/1556a1c1ebccb153/0002.topojson.gz",
+          "features": 2,
+          "bytes": 477854
+        },
+        {
+          "path": "region/1556a1c1ebccb153/0003.topojson.gz",
+          "features": 3,
+          "bytes": 196865
+        },
+        {
+          "path": "region/1556a1c1ebccb153/0004.topojson.gz",
+          "features": 2,
+          "bytes": 327537
+        },
+        {
+          "path": "region/1556a1c1ebccb153/0005.topojson.gz",
+          "features": 4,
+          "bytes": 104635
+        }
+      ],
+      "index": {
+        "1": {
+          "shard": "region/1556a1c1ebccb153/0000.topojson.gz",
+          "name": "Guadeloupe"
+        },
+        "2": {
+          "shard": "region/1556a1c1ebccb153/0000.topojson.gz",
+          "name": "Martinique"
+        },
+        "3": {
+          "shard": "region/1556a1c1ebccb153/0001.topojson.gz",
+          "name": "Guyane"
+        },
+        "4": {
+          "shard": "region/1556a1c1ebccb153/0001.topojson.gz",
+          "name": "La Réunion"
+        },
+        "6": {
+          "shard": "region/1556a1c1ebccb153/0003.topojson.gz",
+          "name": "Mayotte"
+        },
+        "11": {
+          "shard": "region/1556a1c1ebccb153/0000.topojson.gz",
+          "name": "Île-de-France"
+        },
+        "24": {
+          "shard": "region/1556a1c1ebccb153/0000.topojson.gz",
+          "name": "Centre-Val de Loire"
+        },
+        "27": {
+          "shard": "region/1556a1c1ebccb153/0000.topojson.gz",
+          "name": "Bourgogne-Franche-Comté"
+        },
+        "28": {
+          "shard": "region/1556a1c1ebccb153/0001.topojson.gz",
+          "name": "Normandie"
+        },
+        "32": {
+          "shard": "region/1556a1c1ebccb153/0001.topojson.gz",
+          "name": "Hauts-de-France"
+        },
+        "44": {
+          "shard": "region/1556a1c1ebccb153/0001.topojson.gz",
+          "name": "Grand Est"
+        },
+        "52": {
+          "shard": "region/1556a1c1ebccb153/0002.topojson.gz",
+          "name": "Pays de la Loire"
+        },
+        "53": {
+          "shard": "region/1556a1c1ebccb153/0002.topojson.gz",
+          "name": "Bretagne"
+        },
+        "75": {
+          "shard": "region/1556a1c1ebccb153/0003.topojson.gz",
+          "name": "Nouvelle-Aquitaine"
+        },
+        "76": {
+          "shard": "region/1556a1c1ebccb153/0003.topojson.gz",
+          "name": "Occitanie"
+        },
+        "84": {
+          "shard": "region/1556a1c1ebccb153/0004.topojson.gz",
+          "name": "Auvergne-Rhône-Alpes"
+        },
+        "93": {
+          "shard": "region/1556a1c1ebccb153/0004.topojson.gz",
+          "name": "Provence-Alpes-Côte d'Azur"
+        },
+        "94": {
+          "shard": "region/1556a1c1ebccb153/0005.topojson.gz",
+          "name": "Corse"
+        },
+        "975": {
+          "shard": "region/1556a1c1ebccb153/0005.topojson.gz",
+          "name": "Saint-Pierre-et-Miquelon"
+        },
+        "977": {
+          "shard": "region/1556a1c1ebccb153/0005.topojson.gz",
+          "name": "Saint-Barthélemy"
+        },
+        "978": {
+          "shard": "region/1556a1c1ebccb153/0005.topojson.gz",
+          "name": "Saint-Martin"
+        }
+      }
+    },
+    "departement": {
+      "signature": "cb255631931005ff",
+      "source": "ref_spatial_geometry/departement_geometry.csv",
+      "sourceBytes": 119000103,
+      "sourceMtime": 1777843594558.4314,
+      "minTriangleArea": 5e-9,
+      "quantization": 1000000,
+      "features": 104,
+      "compressedBytes": 3262871,
+      "shards": [
+        {
+          "path": "departement/cb255631931005ff/0000.topojson.gz",
+          "features": 12,
+          "bytes": 330098
+        },
+        {
+          "path": "departement/cb255631931005ff/0001.topojson.gz",
+          "features": 8,
+          "bytes": 287479
+        },
+        {
+          "path": "departement/cb255631931005ff/0002.topojson.gz",
+          "features": 8,
+          "bytes": 410418
+        },
+        {
+          "path": "departement/cb255631931005ff/0003.topojson.gz",
+          "features": 4,
+          "bytes": 227916
+        },
+        {
+          "path": "departement/cb255631931005ff/0004.topojson.gz",
+          "features": 11,
+          "bytes": 328134
+        },
+        {
+          "path": "departement/cb255631931005ff/0005.topojson.gz",
+          "features": 9,
+          "bytes": 306374
+        },
+        {
+          "path": "departement/cb255631931005ff/0006.topojson.gz",
+          "features": 6,
+          "bytes": 268328
+        },
+        {
+          "path": "departement/cb255631931005ff/0007.topojson.gz",
+          "features": 10,
+          "bytes": 293131
+        },
+        {
+          "path": "departement/cb255631931005ff/0008.topojson.gz",
+          "features": 13,
+          "bytes": 327831
+        },
+        {
+          "path": "departement/cb255631931005ff/0009.topojson.gz",
+          "features": 7,
+          "bytes": 274609
+        },
+        {
+          "path": "departement/cb255631931005ff/0010.topojson.gz",
+          "features": 11,
+          "bytes": 169369
+        },
+        {
+          "path": "departement/cb255631931005ff/0011.topojson.gz",
+          "features": 5,
+          "bytes": 39184
+        }
+      ],
+      "index": {
+        "10": {
+          "shard": "departement/cb255631931005ff/0000.topojson.gz",
+          "name": "Aube"
+        },
+        "11": {
+          "shard": "departement/cb255631931005ff/0000.topojson.gz",
+          "name": "Aude"
+        },
+        "12": {
+          "shard": "departement/cb255631931005ff/0000.topojson.gz",
+          "name": "Aveyron"
+        },
+        "13": {
+          "shard": "departement/cb255631931005ff/0001.topojson.gz",
+          "name": "Bouches-du-Rhône"
+        },
+        "14": {
+          "shard": "departement/cb255631931005ff/0001.topojson.gz",
+          "name": "Calvados"
+        },
+        "15": {
+          "shard": "departement/cb255631931005ff/0001.topojson.gz",
+          "name": "Cantal"
+        },
+        "16": {
+          "shard": "departement/cb255631931005ff/0001.topojson.gz",
+          "name": "Charente"
+        },
+        "17": {
+          "shard": "departement/cb255631931005ff/0001.topojson.gz",
+          "name": "Charente-Maritime"
+        },
+        "18": {
+          "shard": "departement/cb255631931005ff/0001.topojson.gz",
+          "name": "Cher"
+        },
+        "19": {
+          "shard": "departement/cb255631931005ff/0001.topojson.gz",
+          "name": "Corrèze"
+        },
+        "21": {
+          "shard": "departement/cb255631931005ff/0001.topojson.gz",
+          "name": "Côte-d'Or"
+        },
+        "22": {
+          "shard": "departement/cb255631931005ff/0002.topojson.gz",
+          "name": "Côtes-d'Armor"
+        },
+        "23": {
+          "shard": "departement/cb255631931005ff/0002.topojson.gz",
+          "name": "Creuse"
+        },
+        "24": {
+          "shard": "departement/cb255631931005ff/0002.topojson.gz",
+          "name": "Dordogne"
+        },
+        "25": {
+          "shard": "departement/cb255631931005ff/0002.topojson.gz",
+          "name": "Doubs"
+        },
+        "26": {
+          "shard": "departement/cb255631931005ff/0002.topojson.gz",
+          "name": "Drôme"
+        },
+        "27": {
+          "shard": "departement/cb255631931005ff/0002.topojson.gz",
+          "name": "Eure"
+        },
+        "28": {
+          "shard": "departement/cb255631931005ff/0002.topojson.gz",
+          "name": "Eure-et-Loir"
+        },
+        "29": {
+          "shard": "departement/cb255631931005ff/0002.topojson.gz",
+          "name": "Finistère"
+        },
+        "30": {
+          "shard": "departement/cb255631931005ff/0003.topojson.gz",
+          "name": "Gard"
+        },
+        "31": {
+          "shard": "departement/cb255631931005ff/0003.topojson.gz",
+          "name": "Haute-Garonne"
+        },
+        "32": {
+          "shard": "departement/cb255631931005ff/0004.topojson.gz",
+          "name": "Gers"
+        },
+        "33": {
+          "shard": "departement/cb255631931005ff/0004.topojson.gz",
+          "name": "Gironde"
+        },
+        "34": {
+          "shard": "departement/cb255631931005ff/0004.topojson.gz",
+          "name": "Hérault"
+        },
+        "35": {
+          "shard": "departement/cb255631931005ff/0004.topojson.gz",
+          "name": "Ille-et-Vilaine"
+        },
+        "36": {
+          "shard": "departement/cb255631931005ff/0004.topojson.gz",
+          "name": "Indre"
+        },
+        "37": {
+          "shard": "departement/cb255631931005ff/0004.topojson.gz",
+          "name": "Indre-et-Loire"
+        },
+        "38": {
+          "shard": "departement/cb255631931005ff/0004.topojson.gz",
+          "name": "Isère"
+        },
+        "39": {
+          "shard": "departement/cb255631931005ff/0004.topojson.gz",
+          "name": "Jura"
+        },
+        "40": {
+          "shard": "departement/cb255631931005ff/0004.topojson.gz",
+          "name": "Landes"
+        },
+        "41": {
+          "shard": "departement/cb255631931005ff/0004.topojson.gz",
+          "name": "Loir-et-Cher"
+        },
+        "42": {
+          "shard": "departement/cb255631931005ff/0004.topojson.gz",
+          "name": "Loire"
+        },
+        "43": {
+          "shard": "departement/cb255631931005ff/0005.topojson.gz",
+          "name": "Haute-Loire"
+        },
+        "44": {
+          "shard": "departement/cb255631931005ff/0005.topojson.gz",
+          "name": "Loire-Atlantique"
+        },
+        "45": {
+          "shard": "departement/cb255631931005ff/0005.topojson.gz",
+          "name": "Loiret"
+        },
+        "46": {
+          "shard": "departement/cb255631931005ff/0005.topojson.gz",
+          "name": "Lot"
+        },
+        "47": {
+          "shard": "departement/cb255631931005ff/0005.topojson.gz",
+          "name": "Lot-et-Garonne"
+        },
+        "48": {
+          "shard": "departement/cb255631931005ff/0005.topojson.gz",
+          "name": "Lozère"
+        },
+        "49": {
+          "shard": "departement/cb255631931005ff/0005.topojson.gz",
+          "name": "Maine-et-Loire"
+        },
+        "50": {
+          "shard": "departement/cb255631931005ff/0005.topojson.gz",
+          "name": "Manche"
+        },
+        "51": {
+          "shard": "departement/cb255631931005ff/0005.topojson.gz",
+          "name": "Marne"
+        },
+        "52": {
+          "shard": "departement/cb255631931005ff/0006.topojson.gz",
+          "name": "Haute-Marne"
+        },
+        "53": {
+          "shard": "departement/cb255631931005ff/0006.topojson.gz",
+          "name": "Mayenne"
+        },
+        "54": {
+          "shard": "departement/cb255631931005ff/0006.topojson.gz",
+          "name": "Meurthe-et-Moselle"
+        },
+        "55": {
+          "shard": "departement/cb255631931005ff/0006.topojson.gz",
+          "name": "Meuse"
+        },
+        "56": {
+          "shard": "departement/cb255631931005ff/0006.topojson.gz",
+          "name": "Morbihan"
+        },
+        "57": {
+          "shard": "departement/cb255631931005ff/0006.topojson.gz",
+          "name": "Moselle"
+        },
+        "58": {
+          "shard": "departement/cb255631931005ff/0007.topojson.gz",
+          "name": "Nièvre"
+        },
+        "59": {
+          "shard": "departement/cb255631931005ff/0007.topojson.gz",
+          "name": "Nord"
+        },
+        "60": {
+          "shard": "departement/cb255631931005ff/0007.topojson.gz",
+          "name": "Oise"
+        },
+        "61": {
+          "shard": "departement/cb255631931005ff/0007.topojson.gz",
+          "name": "Orne"
+        },
+        "62": {
+          "shard": "departement/cb255631931005ff/0007.topojson.gz",
+          "name": "Pas-de-Calais"
+        },
+        "63": {
+          "shard": "departement/cb255631931005ff/0007.topojson.gz",
+          "name": "Puy-de-Dôme"
+        },
+        "64": {
+          "shard": "departement/cb255631931005ff/0007.topojson.gz",
+          "name": "Pyrénées-Atlantiques"
+        },
+        "65": {
+          "shard": "departement/cb255631931005ff/0007.topojson.gz",
+          "name": "Hautes-Pyrénées"
+        },
+        "66": {
+          "shard": "departement/cb255631931005ff/0007.topojson.gz",
+          "name": "Pyrénées-Orientales"
+        },
+        "67": {
+          "shard": "departement/cb255631931005ff/0007.topojson.gz",
+          "name": "Bas-Rhin"
+        },
+        "68": {
+          "shard": "departement/cb255631931005ff/0008.topojson.gz",
+          "name": "Haut-Rhin"
+        },
+        "69": {
+          "shard": "departement/cb255631931005ff/0008.topojson.gz",
+          "name": "Rhône"
+        },
+        "70": {
+          "shard": "departement/cb255631931005ff/0008.topojson.gz",
+          "name": "Haute-Saône"
+        },
+        "71": {
+          "shard": "departement/cb255631931005ff/0008.topojson.gz",
+          "name": "Saône-et-Loire"
+        },
+        "72": {
+          "shard": "departement/cb255631931005ff/0008.topojson.gz",
+          "name": "Sarthe"
+        },
+        "73": {
+          "shard": "departement/cb255631931005ff/0008.topojson.gz",
+          "name": "Savoie"
+        },
+        "74": {
+          "shard": "departement/cb255631931005ff/0008.topojson.gz",
+          "name": "Haute-Savoie"
+        },
+        "75": {
+          "shard": "departement/cb255631931005ff/0008.topojson.gz",
+          "name": "Paris"
+        },
+        "76": {
+          "shard": "departement/cb255631931005ff/0008.topojson.gz",
+          "name": "Seine-Maritime"
+        },
+        "77": {
+          "shard": "departement/cb255631931005ff/0008.topojson.gz",
+          "name": "Seine-et-Marne"
+        },
+        "78": {
+          "shard": "departement/cb255631931005ff/0008.topojson.gz",
+          "name": "Yvelines"
+        },
+        "79": {
+          "shard": "departement/cb255631931005ff/0008.topojson.gz",
+          "name": "Deux-Sèvres"
+        },
+        "80": {
+          "shard": "departement/cb255631931005ff/0008.topojson.gz",
+          "name": "Somme"
+        },
+        "81": {
+          "shard": "departement/cb255631931005ff/0009.topojson.gz",
+          "name": "Tarn"
+        },
+        "82": {
+          "shard": "departement/cb255631931005ff/0009.topojson.gz",
+          "name": "Tarn-et-Garonne"
+        },
+        "83": {
+          "shard": "departement/cb255631931005ff/0009.topojson.gz",
+          "name": "Var"
+        },
+        "84": {
+          "shard": "departement/cb255631931005ff/0009.topojson.gz",
+          "name": "Vaucluse"
+        },
+        "85": {
+          "shard": "departement/cb255631931005ff/0009.topojson.gz",
+          "name": "Vendée"
+        },
+        "86": {
+          "shard": "departement/cb255631931005ff/0009.topojson.gz",
+          "name": "Vienne"
+        },
+        "87": {
+          "shard": "departement/cb255631931005ff/0009.topojson.gz",
+          "name": "Haute-Vienne"
+        },
+        "88": {
+          "shard": "departement/cb255631931005ff/0010.topojson.gz",
+          "name": "Vosges"
+        },
+        "89": {
+          "shard": "departement/cb255631931005ff/0010.topojson.gz",
+          "name": "Yonne"
+        },
+        "90": {
+          "shard": "departement/cb255631931005ff/0010.topojson.gz",
+          "name": "Territoire de Belfort"
+        },
+        "91": {
+          "shard": "departement/cb255631931005ff/0010.topojson.gz",
+          "name": "Essonne"
+        },
+        "92": {
+          "shard": "departement/cb255631931005ff/0010.topojson.gz",
+          "name": "Hauts-de-Seine"
+        },
+        "93": {
+          "shard": "departement/cb255631931005ff/0010.topojson.gz",
+          "name": "Seine-Saint-Denis"
+        },
+        "94": {
+          "shard": "departement/cb255631931005ff/0010.topojson.gz",
+          "name": "Val-de-Marne"
+        },
+        "95": {
+          "shard": "departement/cb255631931005ff/0010.topojson.gz",
+          "name": "Val-d'Oise"
+        },
+        "971": {
+          "shard": "departement/cb255631931005ff/0010.topojson.gz",
+          "name": "Guadeloupe"
+        },
+        "972": {
+          "shard": "departement/cb255631931005ff/0010.topojson.gz",
+          "name": "Martinique"
+        },
+        "973": {
+          "shard": "departement/cb255631931005ff/0010.topojson.gz",
+          "name": "Guyane"
+        },
+        "974": {
+          "shard": "departement/cb255631931005ff/0011.topojson.gz",
+          "name": "La Réunion"
+        },
+        "975": {
+          "shard": "departement/cb255631931005ff/0011.topojson.gz",
+          "name": "Saint-Pierre-et-Miquelon"
+        },
+        "976": {
+          "shard": "departement/cb255631931005ff/0011.topojson.gz",
+          "name": "Mayotte"
+        },
+        "977": {
+          "shard": "departement/cb255631931005ff/0011.topojson.gz",
+          "name": "Saint-Barthélemy"
+        },
+        "978": {
+          "shard": "departement/cb255631931005ff/0011.topojson.gz",
+          "name": "Saint-Martin"
+        },
+        "01": {
+          "shard": "departement/cb255631931005ff/0000.topojson.gz",
+          "name": "Ain"
+        },
+        "02": {
+          "shard": "departement/cb255631931005ff/0000.topojson.gz",
+          "name": "Aisne"
+        },
+        "03": {
+          "shard": "departement/cb255631931005ff/0000.topojson.gz",
+          "name": "Allier"
+        },
+        "04": {
+          "shard": "departement/cb255631931005ff/0000.topojson.gz",
+          "name": "Alpes-de-Haute-Provence"
+        },
+        "05": {
+          "shard": "departement/cb255631931005ff/0000.topojson.gz",
+          "name": "Hautes-Alpes"
+        },
+        "06": {
+          "shard": "departement/cb255631931005ff/0000.topojson.gz",
+          "name": "Alpes-Maritimes"
+        },
+        "07": {
+          "shard": "departement/cb255631931005ff/0000.topojson.gz",
+          "name": "Ardèche"
+        },
+        "08": {
+          "shard": "departement/cb255631931005ff/0000.topojson.gz",
+          "name": "Ardennes"
+        },
+        "09": {
+          "shard": "departement/cb255631931005ff/0000.topojson.gz",
+          "name": "Ariège"
+        },
+        "2A": {
+          "shard": "departement/cb255631931005ff/0003.topojson.gz",
+          "name": "Corse-du-Sud"
+        },
+        "2B": {
+          "shard": "departement/cb255631931005ff/0003.topojson.gz",
+          "name": "Haute-Corse"
+        }
+      }
+    },
+    "commune": {
+      "signature": "4dec564ca602189f",
+      "source": "ref_spatial_geometry/commune_geometry.csv",
+      "sourceBytes": 978912235,
+      "sourceMtime": 1777844513557.2412,
+      "minTriangleArea": 5e-9,
+      "quantization": 1000000,
+      "features": 327,
+      "compressedBytes": 568793,
+      "shards": [
+        {
+          "path": "commune/4dec564ca602189f/0117.topojson.gz",
+          "features": 128,
+          "bytes": 116559
+        },
+        {
+          "path": "commune/4dec564ca602189f/0118.topojson.gz",
+          "features": 128,
+          "bytes": 164719
+        },
+        {
+          "path": "commune/4dec564ca602189f/0119.topojson.gz",
+          "features": 128,
+          "bytes": 159740
+        },
+        {
+          "path": "commune/4dec564ca602189f/0120.topojson.gz",
+          "features": 128,
+          "bytes": 127775
+        }
+      ],
+      "index": {
+        "40001": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Aire-sur-l'Adour"
+        },
+        "40002": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Amou"
+        },
+        "40003": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Angoumé"
+        },
+        "40004": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Angresse"
+        },
+        "40005": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Arboucave"
+        },
+        "40006": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Arengosse"
+        },
+        "40007": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Argelos"
+        },
+        "40008": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Argelouse"
+        },
+        "40011": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Arsague"
+        },
+        "40012": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Artassenx"
+        },
+        "40013": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Arthez-d'Armagnac"
+        },
+        "40014": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Arue"
+        },
+        "40015": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Arx"
+        },
+        "40016": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Aubagnan"
+        },
+        "40017": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Audignon"
+        },
+        "40018": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Audon"
+        },
+        "40019": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Aureilhan"
+        },
+        "40020": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Aurice"
+        },
+        "40021": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Azur"
+        },
+        "40022": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Bahus-Soubiran"
+        },
+        "40023": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Baigts"
+        },
+        "40024": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Banos"
+        },
+        "40025": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Bascons"
+        },
+        "40026": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Bas-Mauco"
+        },
+        "40027": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Bassercles"
+        },
+        "40028": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Bastennes"
+        },
+        "40029": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Bats"
+        },
+        "40030": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Baudignan"
+        },
+        "40031": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Bégaar"
+        },
+        "40032": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Belhade"
+        },
+        "40033": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Bélis"
+        },
+        "40034": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Bélus"
+        },
+        "40035": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Bénesse-lès-Dax"
+        },
+        "40036": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Bénesse-Maremne"
+        },
+        "40037": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Benquet"
+        },
+        "40038": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Bergouey"
+        },
+        "40039": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Betbezer-d'Armagnac"
+        },
+        "40040": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Beylongue"
+        },
+        "40041": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Beyries"
+        },
+        "40042": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Biarrotte"
+        },
+        "40043": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Bias"
+        },
+        "40044": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Biaudos"
+        },
+        "40046": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Biscarrosse"
+        },
+        "40047": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Bonnegarde"
+        },
+        "40049": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Bordères-et-Lamensans"
+        },
+        "40050": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Bostens"
+        },
+        "40051": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Bougue"
+        },
+        "40052": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Bourdalat"
+        },
+        "40053": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Bourriot-Bergonce"
+        },
+        "40054": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Brassempouy"
+        },
+        "40055": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Bretagne-de-Marsan"
+        },
+        "40056": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Brocas"
+        },
+        "40057": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Buanes"
+        },
+        "40058": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Cachen"
+        },
+        "40059": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Cagnotte"
+        },
+        "40060": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Callen"
+        },
+        "40061": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Campagne"
+        },
+        "40062": {
+          "shard": "commune/4dec564ca602189f/0117.topojson.gz",
+          "name": "Campet-et-Lamolère"
+        },
+        "40063": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Candresse"
+        },
+        "40064": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Canenx-et-Réaut"
+        },
+        "40065": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Capbreton"
+        },
+        "40066": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Carcarès-Sainte-Croix"
+        },
+        "40067": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Carcen-Ponson"
+        },
+        "40068": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Cassen"
+        },
+        "40069": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Castaignos-Souslens"
+        },
+        "40070": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Castandet"
+        },
+        "40071": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Castelnau-Chalosse"
+        },
+        "40072": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Castelnau-Tursan"
+        },
+        "40073": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Castelner"
+        },
+        "40074": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Castel-Sarrazin"
+        },
+        "40075": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Castets"
+        },
+        "40076": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Cauna"
+        },
+        "40077": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Cauneille"
+        },
+        "40078": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Caupenne"
+        },
+        "40079": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Cazalis"
+        },
+        "40080": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Cazères-sur-l'Adour"
+        },
+        "40081": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Cère"
+        },
+        "40082": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Classun"
+        },
+        "40083": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Clèdes"
+        },
+        "40084": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Clermont"
+        },
+        "40085": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Commensacq"
+        },
+        "40086": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Coudures"
+        },
+        "40087": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Créon-d'Armagnac"
+        },
+        "40088": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Dax"
+        },
+        "40089": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Doazit"
+        },
+        "40090": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Donzacq"
+        },
+        "40091": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Duhort-Bachen"
+        },
+        "40092": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Dumes"
+        },
+        "40093": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Escalans"
+        },
+        "40094": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Escource"
+        },
+        "40095": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Estibeaux"
+        },
+        "40096": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Estigarde"
+        },
+        "40097": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Eugénie-les-Bains"
+        },
+        "40098": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Eyres-Moncube"
+        },
+        "40099": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Fargues"
+        },
+        "40100": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Le Frêche"
+        },
+        "40101": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Gaas"
+        },
+        "40102": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Gabarret"
+        },
+        "40103": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Gaillères"
+        },
+        "40104": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Gamarde-les-Bains"
+        },
+        "40105": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Garein"
+        },
+        "40106": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Garrey"
+        },
+        "40108": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Gastes"
+        },
+        "40109": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Gaujacq"
+        },
+        "40110": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Geaune"
+        },
+        "40111": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Geloux"
+        },
+        "40112": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Gibret"
+        },
+        "40113": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Goos"
+        },
+        "40114": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Gourbera"
+        },
+        "40115": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Gousse"
+        },
+        "40116": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Gouts"
+        },
+        "40117": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Grenade-sur-l'Adour"
+        },
+        "40118": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Habas"
+        },
+        "40119": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Hagetmau"
+        },
+        "40120": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Hastingues"
+        },
+        "40121": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Hauriet"
+        },
+        "40122": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Haut-Mauco"
+        },
+        "40123": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Herm"
+        },
+        "40124": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Herré"
+        },
+        "40125": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Heugas"
+        },
+        "40126": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Hinx"
+        },
+        "40127": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Hontanx"
+        },
+        "40128": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Horsarrieu"
+        },
+        "40129": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Josse"
+        },
+        "40130": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Labastide-Chalosse"
+        },
+        "40131": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Labastide-d'Armagnac"
+        },
+        "40132": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Labatut"
+        },
+        "40133": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Labenne"
+        },
+        "40134": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Labouheyre"
+        },
+        "40135": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Labrit"
+        },
+        "40136": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Lacajunte"
+        },
+        "40137": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Lacquy"
+        },
+        "40138": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Lacrabe"
+        },
+        "40139": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Laglorieuse"
+        },
+        "40140": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Lagrange"
+        },
+        "40141": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Lahosse"
+        },
+        "40142": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Laluque"
+        },
+        "40143": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Lamothe"
+        },
+        "40144": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Larbey"
+        },
+        "40145": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Larrivière-Saint-Savin"
+        },
+        "40146": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Latrille"
+        },
+        "40147": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Laurède"
+        },
+        "40148": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Lauret"
+        },
+        "40149": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Lencouacq"
+        },
+        "40150": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Léon"
+        },
+        "40151": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Lesgor"
+        },
+        "40152": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Lesperon"
+        },
+        "40153": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Le Leuy"
+        },
+        "40154": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Lévignacq"
+        },
+        "40155": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Linxe"
+        },
+        "40156": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Liposthey"
+        },
+        "40157": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Lit-et-Mixe"
+        },
+        "40158": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Losse"
+        },
+        "40159": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Louer"
+        },
+        "40160": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Lourquen"
+        },
+        "40161": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Lubbon"
+        },
+        "40162": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Lucbardez-et-Bargues"
+        },
+        "40163": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Lüe"
+        },
+        "40164": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Retjons"
+        },
+        "40165": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Luglon"
+        },
+        "40166": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Lussagnet"
+        },
+        "40167": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Luxey"
+        },
+        "40168": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Magescq"
+        },
+        "40169": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Maillas"
+        },
+        "40170": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Maillères"
+        },
+        "40171": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Mano"
+        },
+        "40172": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Mant"
+        },
+        "40173": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Marpaps"
+        },
+        "40174": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Mauries"
+        },
+        "40175": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Maurrin"
+        },
+        "40176": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Mauvezin-d'Armagnac"
+        },
+        "40177": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Maylis"
+        },
+        "40178": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Mazerolles"
+        },
+        "40179": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Mées"
+        },
+        "40180": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Meilhan"
+        },
+        "40181": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Messanges"
+        },
+        "40182": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Mézos"
+        },
+        "40183": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Mimbaste"
+        },
+        "40184": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Mimizan"
+        },
+        "40185": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Miramont-Sensacq"
+        },
+        "40186": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Misson"
+        },
+        "40187": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Moliets-et-Maa"
+        },
+        "40188": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Momuy"
+        },
+        "40189": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Monget"
+        },
+        "40190": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Monségur"
+        },
+        "40191": {
+          "shard": "commune/4dec564ca602189f/0118.topojson.gz",
+          "name": "Montaut"
+        },
+        "40192": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Mont-de-Marsan"
+        },
+        "40193": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Montégut"
+        },
+        "40194": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Montfort-en-Chalosse"
+        },
+        "40195": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Montgaillard"
+        },
+        "40196": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Montsoué"
+        },
+        "40197": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Morcenx-la-Nouvelle"
+        },
+        "40198": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Morganx"
+        },
+        "40199": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Mouscardès"
+        },
+        "40200": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Moustey"
+        },
+        "40201": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Mugron"
+        },
+        "40202": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Narrosse"
+        },
+        "40203": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Nassiet"
+        },
+        "40204": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Nerbis"
+        },
+        "40205": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Nousse"
+        },
+        "40206": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Oeyregave"
+        },
+        "40207": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Oeyreluy"
+        },
+        "40208": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Onard"
+        },
+        "40209": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Ondres"
+        },
+        "40210": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Onesse-Laharie"
+        },
+        "40211": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Orist"
+        },
+        "40212": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Orthevielle"
+        },
+        "40213": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Orx"
+        },
+        "40214": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Ossages"
+        },
+        "40215": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Ousse-Suzan"
+        },
+        "40216": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Ozourt"
+        },
+        "40217": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Parentis-en-Born"
+        },
+        "40218": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Parleboscq"
+        },
+        "40219": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Payros-Cazautets"
+        },
+        "40220": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Pécorade"
+        },
+        "40221": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Perquie"
+        },
+        "40222": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Pey"
+        },
+        "40223": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Peyre"
+        },
+        "40224": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Peyrehorade"
+        },
+        "40225": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Philondenx"
+        },
+        "40226": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Pimbo"
+        },
+        "40227": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Pissos"
+        },
+        "40228": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Pomarez"
+        },
+        "40229": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Pontenx-les-Forges"
+        },
+        "40230": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Pontonx-sur-l'Adour"
+        },
+        "40231": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Port-de-Lanne"
+        },
+        "40232": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Poudenx"
+        },
+        "40233": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Pouillon"
+        },
+        "40234": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Pouydesseaux"
+        },
+        "40235": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Poyanne"
+        },
+        "40236": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Poyartin"
+        },
+        "40237": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Préchacq-les-Bains"
+        },
+        "40238": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Pujo-le-Plan"
+        },
+        "40239": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Puyol-Cazalet"
+        },
+        "40240": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Renung"
+        },
+        "40242": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Rimbez-et-Baudiets"
+        },
+        "40243": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Rion-des-Landes"
+        },
+        "40244": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Rivière-Saas-et-Gourby"
+        },
+        "40245": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Roquefort"
+        },
+        "40246": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Sabres"
+        },
+        "40247": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Agnet"
+        },
+        "40248": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-André-de-Seignanx"
+        },
+        "40249": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Aubin"
+        },
+        "40250": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Avit"
+        },
+        "40251": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Barthélemy"
+        },
+        "40252": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Sainte-Colombe"
+        },
+        "40253": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Cricq-Chalosse"
+        },
+        "40254": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Cricq-du-Gave"
+        },
+        "40255": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Cricq-Villeneuve"
+        },
+        "40256": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Étienne-d'Orthe"
+        },
+        "40257": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Sainte-Eulalie-en-Born"
+        },
+        "40258": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Sainte-Foy"
+        },
+        "40259": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Gein"
+        },
+        "40260": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Geours-d'Auribat"
+        },
+        "40261": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Geours-de-Maremne"
+        },
+        "40262": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Gor"
+        },
+        "40263": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Jean-de-Lier"
+        },
+        "40264": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Jean-de-Marsacq"
+        },
+        "40265": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Julien-d'Armagnac"
+        },
+        "40266": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Julien-en-Born"
+        },
+        "40267": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Justin"
+        },
+        "40268": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Laurent-de-Gosse"
+        },
+        "40269": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Lon-les-Mines"
+        },
+        "40270": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Loubouer"
+        },
+        "40271": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Sainte-Marie-de-Gosse"
+        },
+        "40272": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Martin-de-Hinx"
+        },
+        "40273": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Martin-de-Seignanx"
+        },
+        "40274": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Martin-d'Oney"
+        },
+        "40275": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Maurice-sur-Adour"
+        },
+        "40276": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Michel-Escalus"
+        },
+        "40277": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Pandelon"
+        },
+        "40278": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Paul-en-Born"
+        },
+        "40279": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Paul-lès-Dax"
+        },
+        "40280": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Perdon"
+        },
+        "40281": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Pierre-du-Mont"
+        },
+        "40282": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Sever"
+        },
+        "40283": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Vincent-de-Paul"
+        },
+        "40284": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Vincent-de-Tyrosse"
+        },
+        "40285": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saint-Yaguen"
+        },
+        "40286": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Samadet"
+        },
+        "40287": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Sanguinet"
+        },
+        "40288": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Sarbazan"
+        },
+        "40289": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Sarraziet"
+        },
+        "40290": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Sarron"
+        },
+        "40291": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saubion"
+        },
+        "40292": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saubrigues"
+        },
+        "40293": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saubusse"
+        },
+        "40294": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saugnac-et-Cambran"
+        },
+        "40295": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Saugnac-et-Muret"
+        },
+        "40296": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Seignosse"
+        },
+        "40297": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Le Sen"
+        },
+        "40298": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Serres-Gaston"
+        },
+        "40299": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Serreslous-et-Arribans"
+        },
+        "40300": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Seyresse"
+        },
+        "40301": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Siest"
+        },
+        "40303": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Solférino"
+        },
+        "40304": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Soorts-Hossegor"
+        },
+        "40305": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Sorbets"
+        },
+        "40306": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Sorde-l'Abbaye"
+        },
+        "40307": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Sore"
+        },
+        "40308": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Sort-en-Chalosse"
+        },
+        "40309": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Souprosse"
+        },
+        "40310": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Soustons"
+        },
+        "40311": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Taller"
+        },
+        "40312": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Tarnos"
+        },
+        "40313": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Tartas"
+        },
+        "40314": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Tercis-les-Bains"
+        },
+        "40315": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Téthieu"
+        },
+        "40316": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Tilh"
+        },
+        "40317": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Tosse"
+        },
+        "40318": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Toulouzette"
+        },
+        "40319": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Trensacq"
+        },
+        "40320": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Uchacq-et-Parentis"
+        },
+        "40321": {
+          "shard": "commune/4dec564ca602189f/0119.topojson.gz",
+          "name": "Urgons"
+        },
+        "40322": {
+          "shard": "commune/4dec564ca602189f/0120.topojson.gz",
+          "name": "Uza"
+        },
+        "40323": {
+          "shard": "commune/4dec564ca602189f/0120.topojson.gz",
+          "name": "Vert"
+        },
+        "40324": {
+          "shard": "commune/4dec564ca602189f/0120.topojson.gz",
+          "name": "Vicq-d'Auribat"
+        },
+        "40325": {
+          "shard": "commune/4dec564ca602189f/0120.topojson.gz",
+          "name": "Vielle-Tursan"
+        },
+        "40326": {
+          "shard": "commune/4dec564ca602189f/0120.topojson.gz",
+          "name": "Vielle-Saint-Girons"
+        },
+        "40327": {
+          "shard": "commune/4dec564ca602189f/0120.topojson.gz",
+          "name": "Vielle-Soubiran"
+        },
+        "40328": {
+          "shard": "commune/4dec564ca602189f/0120.topojson.gz",
+          "name": "Vieux-Boucau-les-Bains"
+        },
+        "40329": {
+          "shard": "commune/4dec564ca602189f/0120.topojson.gz",
+          "name": "Le Vignau"
+        },
+        "40330": {
+          "shard": "commune/4dec564ca602189f/0120.topojson.gz",
+          "name": "Villenave"
+        },
+        "40331": {
+          "shard": "commune/4dec564ca602189f/0120.topojson.gz",
+          "name": "Villeneuve-de-Marsan"
+        },
+        "40332": {
+          "shard": "commune/4dec564ca602189f/0120.topojson.gz",
+          "name": "Ychoux"
+        },
+        "40333": {
+          "shard": "commune/4dec564ca602189f/0120.topojson.gz",
+          "name": "Ygos-Saint-Saturnin"
+        },
+        "40334": {
+          "shard": "commune/4dec564ca602189f/0120.topojson.gz",
+          "name": "Yzosse"
+        }
+      }
+    }
+  },
+  "updatedAt": "2026-09-18T17:53:02.793Z",
+  "hierarchy": {
+    "path": "hierarchy.json.gz",
+    "compressedBytes": 17459,
+    "units": 430
+  }
+}

@@ -129,7 +129,13 @@ export class DataRepository {
       if(!file){warnings.push(`Missing analytical table: ${name}`);return;}
       const rows=await parquetReadObjects({file:await asyncBufferFromFile(file),compressors});tables.set(name,rows);
     }));
-    const framework=await readThematicFramework(path.join(this.root,'metadata-capture','reference.py'));
+    let frameworkFile=path.join(this.root,'thematic-framework.json');
+    try{await fs.access(frameworkFile);}catch{
+      // Full local workspaces keep using the original reference.py. The bundled
+      // GitHub/Render data package carries only the public thematic dictionary.
+      frameworkFile=path.join(this.root,'metadata-capture','reference.py');
+    }
+    const framework=await readThematicFramework(frameworkFile);
     const sources=array(metadata.candidateSelections).map(selection=>{
       const candidateId=selection.candidate_id||selection.candidateId;
       const rows=[...tables.entries()].find(([k,v])=>k.startsWith('fact_') && v[0]?.candidate_id===candidateId)?.[1]||[];

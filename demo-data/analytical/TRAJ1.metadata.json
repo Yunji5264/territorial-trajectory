@@ -1,0 +1,5717 @@
+{
+  "trajID": "TRAJ1",
+  "type": "natural",
+  "timeInterval": {
+    "unit": "year",
+    "value": 1
+  },
+  "metadataSchemaVersion": "3.0",
+  "relationshipModel": "state_entity_id_references",
+  "states": [
+    {
+      "stateID": "TRAJ1-S1",
+      "stateScope": {
+        "spatialScope": {
+          "spatialValue": [
+            "40"
+          ],
+          "spatialScopeZone": [
+            {
+              "spatialValue": "40",
+              "spatialName": "Landes"
+            }
+          ],
+          "spatialScopeLevel": "departement"
+        },
+        "temporalScope": {
+          "timePeriods": [
+            {
+              "startTime": "2018",
+              "endTime": "2018"
+            }
+          ],
+          "temporalScopeLevel": "year",
+          "timeInterval": {
+            "unit": "year",
+            "value": 1
+          }
+        },
+        "themes": [
+          {
+            "themeName": "Education & Skills",
+            "themeDescription": "Well-being / Current Well-being / Education & Skills",
+            "subThemes": []
+          },
+          {
+            "themeName": "Human Capital",
+            "themeDescription": "Well-being / Resources for Future Well-being / Human Capital",
+            "subThemes": []
+          }
+        ]
+      },
+      "indicatorIds": [
+        "TRAJ1-I1",
+        "TRAJ1-I2"
+      ],
+      "attributeIds": [
+        "TRAJ1-A1",
+        "TRAJ1-A2",
+        "TRAJ1-A3"
+      ]
+    },
+    {
+      "stateID": "TRAJ1-S2",
+      "stateScope": {
+        "spatialScope": {
+          "spatialValue": [
+            "40"
+          ],
+          "spatialScopeZone": [
+            {
+              "spatialValue": "40",
+              "spatialName": "Landes"
+            }
+          ],
+          "spatialScopeLevel": "departement"
+        },
+        "temporalScope": {
+          "timePeriods": [
+            {
+              "startTime": "2019",
+              "endTime": "2019"
+            }
+          ],
+          "temporalScopeLevel": "year",
+          "timeInterval": {
+            "unit": "year",
+            "value": 1
+          }
+        },
+        "themes": [
+          {
+            "themeName": "Education & Skills",
+            "themeDescription": "Well-being / Current Well-being / Education & Skills",
+            "subThemes": []
+          },
+          {
+            "themeName": "Human Capital",
+            "themeDescription": "Well-being / Resources for Future Well-being / Human Capital",
+            "subThemes": []
+          }
+        ]
+      },
+      "indicatorIds": [
+        "TRAJ1-I3",
+        "TRAJ1-I4",
+        "TRAJ1-I5",
+        "TRAJ1-I6",
+        "TRAJ1-I7",
+        "TRAJ1-I8",
+        "TRAJ1-I9",
+        "TRAJ1-I10",
+        "TRAJ1-I11",
+        "TRAJ1-I12",
+        "TRAJ1-I13",
+        "TRAJ1-I14",
+        "TRAJ1-I15",
+        "TRAJ1-I16",
+        "TRAJ1-I17",
+        "TRAJ1-I18",
+        "TRAJ1-I19",
+        "TRAJ1-I20",
+        "TRAJ1-I21",
+        "TRAJ1-I22",
+        "TRAJ1-I23",
+        "TRAJ1-I24",
+        "TRAJ1-I25",
+        "TRAJ1-I26",
+        "TRAJ1-I27",
+        "TRAJ1-I28",
+        "TRAJ1-I29",
+        "TRAJ1-I30",
+        "TRAJ1-I31",
+        "TRAJ1-I32",
+        "TRAJ1-I33",
+        "TRAJ1-I34",
+        "TRAJ1-I35",
+        "TRAJ1-I36",
+        "TRAJ1-I37",
+        "TRAJ1-I38",
+        "TRAJ1-I39",
+        "TRAJ1-I40",
+        "TRAJ1-I41",
+        "TRAJ1-I42",
+        "TRAJ1-I43",
+        "TRAJ1-I44",
+        "TRAJ1-I45",
+        "TRAJ1-I46",
+        "TRAJ1-I47",
+        "TRAJ1-I48",
+        "TRAJ1-I49",
+        "TRAJ1-I50",
+        "TRAJ1-I51",
+        "TRAJ1-I52",
+        "TRAJ1-I53",
+        "TRAJ1-I54",
+        "TRAJ1-I55",
+        "TRAJ1-I56",
+        "TRAJ1-I57",
+        "TRAJ1-I58",
+        "TRAJ1-I59",
+        "TRAJ1-I60",
+        "TRAJ1-I61",
+        "TRAJ1-I62",
+        "TRAJ1-I63",
+        "TRAJ1-I64",
+        "TRAJ1-I65",
+        "TRAJ1-I66",
+        "TRAJ1-I67",
+        "TRAJ1-I68",
+        "TRAJ1-I1",
+        "TRAJ1-I2",
+        "TRAJ1-I69",
+        "TRAJ1-I70",
+        "TRAJ1-I71"
+      ],
+      "attributeIds": [
+        "TRAJ1-A4",
+        "TRAJ1-A5",
+        "TRAJ1-A6",
+        "TRAJ1-A7",
+        "TRAJ1-A8",
+        "TRAJ1-A9",
+        "TRAJ1-A10",
+        "TRAJ1-A11",
+        "TRAJ1-A12",
+        "TRAJ1-A13",
+        "TRAJ1-A14",
+        "TRAJ1-A15",
+        "TRAJ1-A16",
+        "TRAJ1-A17",
+        "TRAJ1-A18",
+        "TRAJ1-A1",
+        "TRAJ1-A2",
+        "TRAJ1-A3"
+      ]
+    },
+    {
+      "stateID": "TRAJ1-S3",
+      "stateScope": {
+        "spatialScope": {
+          "spatialValue": [
+            "40"
+          ],
+          "spatialScopeZone": [
+            {
+              "spatialValue": "40",
+              "spatialName": "Landes"
+            }
+          ],
+          "spatialScopeLevel": "departement"
+        },
+        "temporalScope": {
+          "timePeriods": [
+            {
+              "startTime": "2020",
+              "endTime": "2020"
+            }
+          ],
+          "temporalScopeLevel": "year",
+          "timeInterval": {
+            "unit": "year",
+            "value": 1
+          }
+        },
+        "themes": [
+          {
+            "themeName": "Education & Skills",
+            "themeDescription": "Well-being / Current Well-being / Education & Skills",
+            "subThemes": []
+          },
+          {
+            "themeName": "Human Capital",
+            "themeDescription": "Well-being / Resources for Future Well-being / Human Capital",
+            "subThemes": []
+          }
+        ]
+      },
+      "indicatorIds": [
+        "TRAJ1-I3",
+        "TRAJ1-I4",
+        "TRAJ1-I5",
+        "TRAJ1-I6",
+        "TRAJ1-I7",
+        "TRAJ1-I8",
+        "TRAJ1-I9",
+        "TRAJ1-I10",
+        "TRAJ1-I11",
+        "TRAJ1-I12",
+        "TRAJ1-I13",
+        "TRAJ1-I14",
+        "TRAJ1-I15",
+        "TRAJ1-I16",
+        "TRAJ1-I17",
+        "TRAJ1-I18",
+        "TRAJ1-I19",
+        "TRAJ1-I20",
+        "TRAJ1-I21",
+        "TRAJ1-I22",
+        "TRAJ1-I23",
+        "TRAJ1-I24",
+        "TRAJ1-I25",
+        "TRAJ1-I26",
+        "TRAJ1-I27",
+        "TRAJ1-I28",
+        "TRAJ1-I29",
+        "TRAJ1-I30",
+        "TRAJ1-I31",
+        "TRAJ1-I32",
+        "TRAJ1-I33",
+        "TRAJ1-I34",
+        "TRAJ1-I35",
+        "TRAJ1-I36",
+        "TRAJ1-I37",
+        "TRAJ1-I38",
+        "TRAJ1-I39",
+        "TRAJ1-I40",
+        "TRAJ1-I41",
+        "TRAJ1-I42",
+        "TRAJ1-I43",
+        "TRAJ1-I44",
+        "TRAJ1-I45",
+        "TRAJ1-I46",
+        "TRAJ1-I47",
+        "TRAJ1-I48",
+        "TRAJ1-I49",
+        "TRAJ1-I50",
+        "TRAJ1-I51",
+        "TRAJ1-I52",
+        "TRAJ1-I53",
+        "TRAJ1-I54",
+        "TRAJ1-I55",
+        "TRAJ1-I56",
+        "TRAJ1-I57",
+        "TRAJ1-I58",
+        "TRAJ1-I59",
+        "TRAJ1-I60",
+        "TRAJ1-I61",
+        "TRAJ1-I62",
+        "TRAJ1-I63",
+        "TRAJ1-I64",
+        "TRAJ1-I65",
+        "TRAJ1-I66",
+        "TRAJ1-I67",
+        "TRAJ1-I68",
+        "TRAJ1-I1",
+        "TRAJ1-I2",
+        "TRAJ1-I69",
+        "TRAJ1-I70",
+        "TRAJ1-I71"
+      ],
+      "attributeIds": [
+        "TRAJ1-A4",
+        "TRAJ1-A5",
+        "TRAJ1-A6",
+        "TRAJ1-A7",
+        "TRAJ1-A8",
+        "TRAJ1-A9",
+        "TRAJ1-A10",
+        "TRAJ1-A11",
+        "TRAJ1-A12",
+        "TRAJ1-A13",
+        "TRAJ1-A14",
+        "TRAJ1-A15",
+        "TRAJ1-A16",
+        "TRAJ1-A17",
+        "TRAJ1-A18",
+        "TRAJ1-A1",
+        "TRAJ1-A2",
+        "TRAJ1-A3"
+      ]
+    },
+    {
+      "stateID": "TRAJ1-S4",
+      "stateScope": {
+        "spatialScope": {
+          "spatialValue": [
+            "40"
+          ],
+          "spatialScopeZone": [
+            {
+              "spatialValue": "40",
+              "spatialName": "Landes"
+            }
+          ],
+          "spatialScopeLevel": "departement"
+        },
+        "temporalScope": {
+          "timePeriods": [
+            {
+              "startTime": "2021",
+              "endTime": "2021"
+            }
+          ],
+          "temporalScopeLevel": "year",
+          "timeInterval": {
+            "unit": "year",
+            "value": 1
+          }
+        },
+        "themes": [
+          {
+            "themeName": "Education & Skills",
+            "themeDescription": "Well-being / Current Well-being / Education & Skills",
+            "subThemes": []
+          },
+          {
+            "themeName": "Human Capital",
+            "themeDescription": "Well-being / Resources for Future Well-being / Human Capital",
+            "subThemes": []
+          }
+        ]
+      },
+      "indicatorIds": [
+        "TRAJ1-I3",
+        "TRAJ1-I4",
+        "TRAJ1-I5",
+        "TRAJ1-I6",
+        "TRAJ1-I7",
+        "TRAJ1-I8",
+        "TRAJ1-I9",
+        "TRAJ1-I10",
+        "TRAJ1-I11",
+        "TRAJ1-I12",
+        "TRAJ1-I13",
+        "TRAJ1-I14",
+        "TRAJ1-I15",
+        "TRAJ1-I16",
+        "TRAJ1-I17",
+        "TRAJ1-I18",
+        "TRAJ1-I19",
+        "TRAJ1-I20",
+        "TRAJ1-I21",
+        "TRAJ1-I22",
+        "TRAJ1-I23",
+        "TRAJ1-I24",
+        "TRAJ1-I25",
+        "TRAJ1-I26",
+        "TRAJ1-I27",
+        "TRAJ1-I28",
+        "TRAJ1-I29",
+        "TRAJ1-I30",
+        "TRAJ1-I31",
+        "TRAJ1-I32",
+        "TRAJ1-I33",
+        "TRAJ1-I34",
+        "TRAJ1-I35",
+        "TRAJ1-I36",
+        "TRAJ1-I37",
+        "TRAJ1-I38",
+        "TRAJ1-I39",
+        "TRAJ1-I40",
+        "TRAJ1-I41",
+        "TRAJ1-I42",
+        "TRAJ1-I43",
+        "TRAJ1-I44",
+        "TRAJ1-I45",
+        "TRAJ1-I46",
+        "TRAJ1-I47",
+        "TRAJ1-I48",
+        "TRAJ1-I49",
+        "TRAJ1-I50",
+        "TRAJ1-I51",
+        "TRAJ1-I52",
+        "TRAJ1-I53",
+        "TRAJ1-I54",
+        "TRAJ1-I55",
+        "TRAJ1-I56",
+        "TRAJ1-I57",
+        "TRAJ1-I58",
+        "TRAJ1-I59",
+        "TRAJ1-I60",
+        "TRAJ1-I61",
+        "TRAJ1-I62",
+        "TRAJ1-I63",
+        "TRAJ1-I64",
+        "TRAJ1-I65",
+        "TRAJ1-I66",
+        "TRAJ1-I67",
+        "TRAJ1-I68",
+        "TRAJ1-I1",
+        "TRAJ1-I2",
+        "TRAJ1-I69",
+        "TRAJ1-I70",
+        "TRAJ1-I71"
+      ],
+      "attributeIds": [
+        "TRAJ1-A4",
+        "TRAJ1-A5",
+        "TRAJ1-A6",
+        "TRAJ1-A7",
+        "TRAJ1-A8",
+        "TRAJ1-A9",
+        "TRAJ1-A10",
+        "TRAJ1-A11",
+        "TRAJ1-A12",
+        "TRAJ1-A13",
+        "TRAJ1-A14",
+        "TRAJ1-A15",
+        "TRAJ1-A16",
+        "TRAJ1-A17",
+        "TRAJ1-A18",
+        "TRAJ1-A1",
+        "TRAJ1-A2",
+        "TRAJ1-A3"
+      ]
+    },
+    {
+      "stateID": "TRAJ1-S5",
+      "stateScope": {
+        "spatialScope": {
+          "spatialValue": [
+            "40"
+          ],
+          "spatialScopeZone": [
+            {
+              "spatialValue": "40",
+              "spatialName": "Landes"
+            }
+          ],
+          "spatialScopeLevel": "departement"
+        },
+        "temporalScope": {
+          "timePeriods": [
+            {
+              "startTime": "2022",
+              "endTime": "2022"
+            }
+          ],
+          "temporalScopeLevel": "year",
+          "timeInterval": {
+            "unit": "year",
+            "value": 1
+          }
+        },
+        "themes": [
+          {
+            "themeName": "Education & Skills",
+            "themeDescription": "Well-being / Current Well-being / Education & Skills",
+            "subThemes": []
+          },
+          {
+            "themeName": "Human Capital",
+            "themeDescription": "Well-being / Resources for Future Well-being / Human Capital",
+            "subThemes": []
+          }
+        ]
+      },
+      "indicatorIds": [
+        "TRAJ1-I3",
+        "TRAJ1-I4",
+        "TRAJ1-I5",
+        "TRAJ1-I6",
+        "TRAJ1-I7",
+        "TRAJ1-I8",
+        "TRAJ1-I9",
+        "TRAJ1-I10",
+        "TRAJ1-I11",
+        "TRAJ1-I12",
+        "TRAJ1-I13",
+        "TRAJ1-I14",
+        "TRAJ1-I15",
+        "TRAJ1-I16",
+        "TRAJ1-I17",
+        "TRAJ1-I18",
+        "TRAJ1-I19",
+        "TRAJ1-I20",
+        "TRAJ1-I21",
+        "TRAJ1-I22",
+        "TRAJ1-I23",
+        "TRAJ1-I24",
+        "TRAJ1-I25",
+        "TRAJ1-I26",
+        "TRAJ1-I27",
+        "TRAJ1-I28",
+        "TRAJ1-I29",
+        "TRAJ1-I30",
+        "TRAJ1-I31",
+        "TRAJ1-I32",
+        "TRAJ1-I33",
+        "TRAJ1-I34",
+        "TRAJ1-I35",
+        "TRAJ1-I36",
+        "TRAJ1-I37",
+        "TRAJ1-I38",
+        "TRAJ1-I39",
+        "TRAJ1-I40",
+        "TRAJ1-I41",
+        "TRAJ1-I42",
+        "TRAJ1-I43",
+        "TRAJ1-I44",
+        "TRAJ1-I45",
+        "TRAJ1-I46",
+        "TRAJ1-I47",
+        "TRAJ1-I48",
+        "TRAJ1-I49",
+        "TRAJ1-I50",
+        "TRAJ1-I51",
+        "TRAJ1-I52",
+        "TRAJ1-I53",
+        "TRAJ1-I54",
+        "TRAJ1-I55",
+        "TRAJ1-I56",
+        "TRAJ1-I57",
+        "TRAJ1-I58",
+        "TRAJ1-I59",
+        "TRAJ1-I60",
+        "TRAJ1-I61",
+        "TRAJ1-I62",
+        "TRAJ1-I63",
+        "TRAJ1-I64",
+        "TRAJ1-I65",
+        "TRAJ1-I66",
+        "TRAJ1-I67",
+        "TRAJ1-I68",
+        "TRAJ1-I1",
+        "TRAJ1-I2",
+        "TRAJ1-I69",
+        "TRAJ1-I70",
+        "TRAJ1-I71"
+      ],
+      "attributeIds": [
+        "TRAJ1-A4",
+        "TRAJ1-A5",
+        "TRAJ1-A6",
+        "TRAJ1-A7",
+        "TRAJ1-A8",
+        "TRAJ1-A9",
+        "TRAJ1-A10",
+        "TRAJ1-A11",
+        "TRAJ1-A12",
+        "TRAJ1-A13",
+        "TRAJ1-A14",
+        "TRAJ1-A15",
+        "TRAJ1-A16",
+        "TRAJ1-A17",
+        "TRAJ1-A18",
+        "TRAJ1-A1",
+        "TRAJ1-A2",
+        "TRAJ1-A3"
+      ]
+    }
+  ],
+  "indicators": [
+    {
+      "name": "NB",
+      "formula": "sum(population_par_age_sexe[NB])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_POP1B_POPULATION_PAR_SEXE_ET_AGE_EFA4A2305BFD",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I1"
+    },
+    {
+      "name": "Population entre 11 et 14",
+      "formula": "CALCULATE(SUM(population_par_age_sexe[NB]), population_par_age_sexe[AGED100] >= 11, population_par_age_sexe[AGED100] < 15)",
+      "type": "quantitative",
+      "finestReachableSpatialLevel": "commune",
+      "finestReachableTemporalLevel": "year",
+      "evaluationMode": "contextual",
+      "derived": true,
+      "lineage": [
+        {
+          "candidateId": "CDS_POP1B_POPULATION_PAR_SEXE_ET_AGE_EFA4A2305BFD",
+          "table": "population_par_age_sexe",
+          "attribute": "NB"
+        },
+        {
+          "candidateId": "CDS_POP1B_POPULATION_PAR_SEXE_ET_AGE_EFA4A2305BFD",
+          "table": "population_par_age_sexe",
+          "attribute": "AGED100"
+        },
+        {
+          "candidateId": "CDS_POP1B_POPULATION_PAR_SEXE_ET_AGE_EFA4A2305BFD",
+          "table": "population_par_age_sexe",
+          "attribute": "AGED100"
+        }
+      ],
+      "thematicScope": [
+        "Well-being > Resources for Future Well-being > Human Capital > Health stock > Longevity",
+        "Well-being > Resources for Future Well-being > Social Capital > Inclusion & cohesion > Gender equality"
+      ],
+      "indicatorID": "TRAJ1-I2",
+      "description": "",
+      "sourceIndicatorIds": [
+        "TRAJ1-I1"
+      ],
+      "applicableStateIds": [
+        "TRAJ1-S1",
+        "TRAJ1-S2",
+        "TRAJ1-S3",
+        "TRAJ1-S4",
+        "TRAJ1-S5"
+      ],
+      "sourceFieldReferences": [
+        {
+          "table": "population_par_age_sexe",
+          "field": "NB"
+        },
+        {
+          "table": "population_par_age_sexe",
+          "field": "AGED100"
+        }
+      ],
+      "availableSpatialLevels": [
+        "academie",
+        "arrondissement_departemental",
+        "canton",
+        "commune",
+        "departement",
+        "epci",
+        "region"
+      ],
+      "availableTemporalLevels": [
+        "year"
+      ],
+      "creationSource": "window2",
+      "persistenceStatus": "saved"
+    },
+    {
+      "name": "3eme_filles",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[3eme_filles])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I3"
+    },
+    {
+      "name": "3emes_garcons",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[3emes_garcons])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I4"
+    },
+    {
+      "name": "3èmes LV1 allemand",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[3èmes LV1 allemand])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I5"
+    },
+    {
+      "name": "3èmes LV1 anglais",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[3èmes LV1 anglais])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I6"
+    },
+    {
+      "name": "3èmes LV1 autres langues",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[3èmes LV1 autres langues])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I7"
+    },
+    {
+      "name": "3èmes LV1 espagnol",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[3èmes LV1 espagnol])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I8"
+    },
+    {
+      "name": "3èmes LV2 allemand",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[3èmes LV2 allemand])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I9"
+    },
+    {
+      "name": "3èmes LV2 anglais",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[3èmes LV2 anglais])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I10"
+    },
+    {
+      "name": "3èmes LV2 autres langues",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[3èmes LV2 autres langues])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I11"
+    },
+    {
+      "name": "3èmes LV2 espagnol",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[3èmes LV2 espagnol])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I12"
+    },
+    {
+      "name": "3èmes LV2 italien",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[3èmes LV2 italien])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I13"
+    },
+    {
+      "name": "3èmes Segpa",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[3èmes Segpa])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I14"
+    },
+    {
+      "name": "3èmes ULIS",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[3èmes ULIS])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I15"
+    },
+    {
+      "name": "3èmes hors Segpa hors ULIS",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[3èmes hors Segpa hors ULIS])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I16"
+    },
+    {
+      "name": "3èmes total",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[3èmes total])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I17"
+    },
+    {
+      "name": "4eme_filles",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[4eme_filles])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I18"
+    },
+    {
+      "name": "4emes_garcons",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[4emes_garcons])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I19"
+    },
+    {
+      "name": "4èmes LV1 allemand",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[4èmes LV1 allemand])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I20"
+    },
+    {
+      "name": "4èmes LV1 anglais",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[4èmes LV1 anglais])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I21"
+    },
+    {
+      "name": "4èmes LV1 autres langues",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[4èmes LV1 autres langues])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I22"
+    },
+    {
+      "name": "4èmes LV1 espagnol",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[4èmes LV1 espagnol])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I23"
+    },
+    {
+      "name": "4èmes LV2 allemand",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[4èmes LV2 allemand])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I24"
+    },
+    {
+      "name": "4èmes LV2 anglais",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[4èmes LV2 anglais])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I25"
+    },
+    {
+      "name": "4èmes LV2 autres langues",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[4èmes LV2 autres langues])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I26"
+    },
+    {
+      "name": "4èmes LV2 espagnol",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[4èmes LV2 espagnol])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I27"
+    },
+    {
+      "name": "4èmes LV2 italien",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[4èmes LV2 italien])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I28"
+    },
+    {
+      "name": "4èmes Segpa",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[4èmes Segpa])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I29"
+    },
+    {
+      "name": "4èmes ULIS",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[4èmes ULIS])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I30"
+    },
+    {
+      "name": "4èmes hors Segpa hors ULIS",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[4èmes hors Segpa hors ULIS])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I31"
+    },
+    {
+      "name": "4èmes total",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[4èmes total])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I32"
+    },
+    {
+      "name": "5eme_filles",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[5eme_filles])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I33"
+    },
+    {
+      "name": "5emes_garcons",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[5emes_garcons])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I34"
+    },
+    {
+      "name": "5èmes LV1 allemand",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[5èmes LV1 allemand])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I35"
+    },
+    {
+      "name": "5èmes LV1 anglais",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[5èmes LV1 anglais])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I36"
+    },
+    {
+      "name": "5èmes LV1 autres langues",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[5èmes LV1 autres langues])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I37"
+    },
+    {
+      "name": "5èmes LV1 espagnol",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[5èmes LV1 espagnol])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I38"
+    },
+    {
+      "name": "5èmes LV2 allemand",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[5èmes LV2 allemand])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I39"
+    },
+    {
+      "name": "5èmes LV2 anglais",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[5èmes LV2 anglais])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I40"
+    },
+    {
+      "name": "5èmes LV2 autres langues",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[5èmes LV2 autres langues])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I41"
+    },
+    {
+      "name": "5èmes LV2 espagnol",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[5èmes LV2 espagnol])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I42"
+    },
+    {
+      "name": "5èmes LV2 italien",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[5èmes LV2 italien])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I43"
+    },
+    {
+      "name": "5èmes Segpa",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[5èmes Segpa])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I44"
+    },
+    {
+      "name": "5èmes ULIS",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[5èmes ULIS])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I45"
+    },
+    {
+      "name": "5èmes hors Segpa hors ULIS",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[5èmes hors Segpa hors ULIS])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I46"
+    },
+    {
+      "name": "5èmes total",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[5èmes total])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I47"
+    },
+    {
+      "name": "6eme_filles",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[6eme_filles])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I48"
+    },
+    {
+      "name": "6emes_garcons",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[6emes_garcons])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I49"
+    },
+    {
+      "name": "6ème LV2 autres langues",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[6ème LV2 autres langues])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I50"
+    },
+    {
+      "name": "6èmes LV1 allemand",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[6èmes LV1 allemand])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I51"
+    },
+    {
+      "name": "6èmes LV1 anglais",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[6èmes LV1 anglais])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I52"
+    },
+    {
+      "name": "6èmes LV1 autres langues",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[6èmes LV1 autres langues])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I53"
+    },
+    {
+      "name": "6èmes LV1 espagnol",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[6èmes LV1 espagnol])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I54"
+    },
+    {
+      "name": "6èmes LV2 allemand",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[6èmes LV2 allemand])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I55"
+    },
+    {
+      "name": "6èmes LV2 anglais",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[6èmes LV2 anglais])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I56"
+    },
+    {
+      "name": "6èmes LV2 espagnol",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[6èmes LV2 espagnol])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I57"
+    },
+    {
+      "name": "6èmes LV2 italien",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[6èmes LV2 italien])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I58"
+    },
+    {
+      "name": "6èmes Segpa",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[6èmes Segpa])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I59"
+    },
+    {
+      "name": "6èmes ULIS",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[6èmes ULIS])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I60"
+    },
+    {
+      "name": "6èmes hors Segpa hors ULIS",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[6èmes hors Segpa hors ULIS])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I61"
+    },
+    {
+      "name": "6èmes total",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[6èmes total])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I62"
+    },
+    {
+      "name": "Nombre d'élèves total Segpa",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[Nombre d'élèves total Segpa])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I63"
+    },
+    {
+      "name": "Nombre d'élèves total ULIS",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[Nombre d'élèves total ULIS])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I64"
+    },
+    {
+      "name": "Nombre d'élèves total hors Segpa hors ULIS",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[Nombre d'élèves total hors Segpa hors ULIS])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I65"
+    },
+    {
+      "name": "REP",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[REP])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I66"
+    },
+    {
+      "name": "REP +",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[REP +])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I67"
+    },
+    {
+      "name": "nombre_eleves_total",
+      "formula": "sum(college_effectifs_niveau_sexe_lv[nombre_eleves_total])",
+      "type": "quantitative",
+      "granularity": {
+        "spatialGranularity": "commune",
+        "temporalGranularity": "year"
+      },
+      "sourceCandidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "aggregation": "sum",
+      "indicatorID": "TRAJ1-I68"
+    },
+    {
+      "name": "Taux de scolarisation de la population en âge scolaire",
+      "formula": "DIVIDE(SUM(college_effectifs_niveau_sexe_lv[nombre_eleves_total]), CALCULATE(SUM(population_par_age_sexe[NB]), population_par_age_sexe[AGED100] >= 11, population_par_age_sexe[AGED100] < 15),0)",
+      "type": "quantitative",
+      "finestReachableSpatialLevel": "commune",
+      "finestReachableTemporalLevel": "year",
+      "evaluationMode": "contextual",
+      "derived": true,
+      "lineage": [
+        {
+          "candidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+          "table": "college_effectifs_niveau_sexe_lv",
+          "attribute": "nombre_eleves_total"
+        },
+        {
+          "candidateId": "CDS_POP1B_POPULATION_PAR_SEXE_ET_AGE_EFA4A2305BFD",
+          "table": "population_par_age_sexe",
+          "attribute": "NB"
+        },
+        {
+          "candidateId": "CDS_POP1B_POPULATION_PAR_SEXE_ET_AGE_EFA4A2305BFD",
+          "table": "population_par_age_sexe",
+          "attribute": "AGED100"
+        },
+        {
+          "candidateId": "CDS_POP1B_POPULATION_PAR_SEXE_ET_AGE_EFA4A2305BFD",
+          "table": "population_par_age_sexe",
+          "attribute": "AGED100"
+        }
+      ],
+      "thematicScope": [
+        "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+        "Well-being > Current Well-being > Education & Skills > Skills & learning",
+        "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills",
+        "Well-being > Resources for Future Well-being > Human Capital > Health stock > Longevity",
+        "Well-being > Resources for Future Well-being > Social Capital > Inclusion & cohesion > Gender equality"
+      ],
+      "indicatorID": "TRAJ1-I69",
+      "description": "",
+      "sourceIndicatorIds": [
+        "TRAJ1-I68",
+        "TRAJ1-I1"
+      ],
+      "applicableStateIds": [
+        "TRAJ1-S2",
+        "TRAJ1-S3",
+        "TRAJ1-S4",
+        "TRAJ1-S5"
+      ],
+      "sourceFieldReferences": [
+        {
+          "table": "college_effectifs_niveau_sexe_lv",
+          "field": "nombre_eleves_total"
+        },
+        {
+          "table": "population_par_age_sexe",
+          "field": "NB"
+        },
+        {
+          "table": "population_par_age_sexe",
+          "field": "AGED100"
+        }
+      ],
+      "availableSpatialLevels": [
+        "academie",
+        "arrondissement_departemental",
+        "canton",
+        "commune",
+        "departement",
+        "epci",
+        "region"
+      ],
+      "availableTemporalLevels": [
+        "year"
+      ],
+      "creationSource": "window2",
+      "persistenceStatus": "saved"
+    },
+    {
+      "name": "Nombre de filles au collège",
+      "formula": "SUM(college-effectifs-niveau-sexe-lv[6eme_filles]) + \nSUM(college-effectifs-niveau-sexe-lv[5eme_filles]) +\nSUM(college-effectifs-niveau-sexe-lv[4eme_filles]) +\nSUM(college-effectifs-niveau-sexe-lv[3eme_filles])",
+      "type": "quantitative",
+      "finestReachableSpatialLevel": "commune",
+      "finestReachableTemporalLevel": "year",
+      "evaluationMode": "contextual",
+      "derived": true,
+      "lineage": [
+        {
+          "candidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+          "table": "college_effectifs_niveau_sexe_lv",
+          "attribute": "6eme_filles"
+        },
+        {
+          "candidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+          "table": "college_effectifs_niveau_sexe_lv",
+          "attribute": "5eme_filles"
+        },
+        {
+          "candidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+          "table": "college_effectifs_niveau_sexe_lv",
+          "attribute": "4eme_filles"
+        },
+        {
+          "candidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+          "table": "college_effectifs_niveau_sexe_lv",
+          "attribute": "3eme_filles"
+        }
+      ],
+      "thematicScope": [
+        "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+        "Well-being > Current Well-being > Education & Skills > Skills & learning",
+        "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills"
+      ],
+      "indicatorID": "TRAJ1-I70",
+      "description": "",
+      "sourceIndicatorIds": [
+        "TRAJ1-I48",
+        "TRAJ1-I33",
+        "TRAJ1-I18",
+        "TRAJ1-I3"
+      ],
+      "applicableStateIds": [
+        "TRAJ1-S2",
+        "TRAJ1-S3",
+        "TRAJ1-S4",
+        "TRAJ1-S5"
+      ],
+      "sourceFieldReferences": [
+        {
+          "table": "college-effectifs-niveau-sexe-lv",
+          "field": "6eme_filles"
+        },
+        {
+          "table": "college-effectifs-niveau-sexe-lv",
+          "field": "5eme_filles"
+        },
+        {
+          "table": "college-effectifs-niveau-sexe-lv",
+          "field": "4eme_filles"
+        },
+        {
+          "table": "college-effectifs-niveau-sexe-lv",
+          "field": "3eme_filles"
+        }
+      ],
+      "availableSpatialLevels": [
+        "academie",
+        "arrondissement_departemental",
+        "canton",
+        "commune",
+        "departement",
+        "epci",
+        "region"
+      ],
+      "availableTemporalLevels": [
+        "year"
+      ],
+      "creationSource": "window2",
+      "persistenceStatus": "saved"
+    },
+    {
+      "name": "Nombre de garçons au collège",
+      "formula": "SUM(college-effectifs-niveau-sexe-lv[6emes_garcons]) +\nSUM(college-effectifs-niveau-sexe-lv[5emes_garcons]) +\nSUM(college-effectifs-niveau-sexe-lv[4emes_garcons]) +\nSUM(college-effectifs-niveau-sexe-lv[3emes_garcons])",
+      "type": "quantitative",
+      "finestReachableSpatialLevel": "commune",
+      "finestReachableTemporalLevel": "year",
+      "evaluationMode": "contextual",
+      "derived": true,
+      "lineage": [
+        {
+          "candidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+          "table": "college_effectifs_niveau_sexe_lv",
+          "attribute": "6emes_garcons"
+        },
+        {
+          "candidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+          "table": "college_effectifs_niveau_sexe_lv",
+          "attribute": "5emes_garcons"
+        },
+        {
+          "candidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+          "table": "college_effectifs_niveau_sexe_lv",
+          "attribute": "4emes_garcons"
+        },
+        {
+          "candidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+          "table": "college_effectifs_niveau_sexe_lv",
+          "attribute": "3emes_garcons"
+        }
+      ],
+      "thematicScope": [
+        "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+        "Well-being > Current Well-being > Education & Skills > Skills & learning",
+        "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills"
+      ],
+      "indicatorID": "TRAJ1-I71",
+      "description": "",
+      "sourceIndicatorIds": [
+        "TRAJ1-I49",
+        "TRAJ1-I34",
+        "TRAJ1-I19",
+        "TRAJ1-I4"
+      ],
+      "applicableStateIds": [
+        "TRAJ1-S2",
+        "TRAJ1-S3",
+        "TRAJ1-S4",
+        "TRAJ1-S5"
+      ],
+      "sourceFieldReferences": [
+        {
+          "table": "college-effectifs-niveau-sexe-lv",
+          "field": "6emes_garcons"
+        },
+        {
+          "table": "college-effectifs-niveau-sexe-lv",
+          "field": "5emes_garcons"
+        },
+        {
+          "table": "college-effectifs-niveau-sexe-lv",
+          "field": "4emes_garcons"
+        },
+        {
+          "table": "college-effectifs-niveau-sexe-lv",
+          "field": "3emes_garcons"
+        }
+      ],
+      "availableSpatialLevels": [
+        "academie",
+        "arrondissement_departemental",
+        "canton",
+        "commune",
+        "departement",
+        "epci",
+        "region"
+      ],
+      "availableTemporalLevels": [
+        "year"
+      ],
+      "creationSource": "window2",
+      "persistenceStatus": "saved"
+    }
+  ],
+  "attributes": [
+    {
+      "name": "AGED100",
+      "description": "Age of individuals in years (detailed age, with a 100+ class when applicable).",
+      "theme": {
+        "themeName": "Well-being > Resources for Future Well-being > Human Capital > Health stock > Longevity",
+        "themeDescription": "Well-being > Resources for Future Well-being > Human Capital > Health stock > Longevity"
+      },
+      "attributeID": "TRAJ1-A1"
+    },
+    {
+      "name": "CODGEO",
+      "description": "Geographic identifier code for the commune (INSEE commune code).",
+      "spatialLevel": "commune",
+      "attributeID": "TRAJ1-A2"
+    },
+    {
+      "name": "Year",
+      "description": "Reference year of the census data.",
+      "temporalLevel": "year",
+      "attributeID": "TRAJ1-A3"
+    },
+    {
+      "name": "Dénomination principale",
+      "description": "Main designation/type of the educational establishment (e.g. COLLEGE, LYCEE).",
+      "theme": {
+        "themeName": "Well-being > Current Well-being > Education & Skills > Skills & learning",
+        "themeDescription": "Well-being > Current Well-being > Education & Skills > Skills & learning"
+      },
+      "attributeID": "TRAJ1-A4"
+    },
+    {
+      "name": "Patronyme",
+      "description": "Proper name of the establishment (school name).",
+      "theme": {
+        "themeName": "Well-being > Current Well-being > Education & Skills > Skills & learning",
+        "themeDescription": "Well-being > Current Well-being > Education & Skills > Skills & learning"
+      },
+      "attributeID": "TRAJ1-A5"
+    },
+    {
+      "name": "Secteur",
+      "description": "Sector of the establishment (e.g. PUBLIC or PRIVE).",
+      "theme": {
+        "themeName": "Well-being > Current Well-being > Education & Skills > Skills & learning",
+        "themeDescription": "Well-being > Current Well-being > Education & Skills > Skills & learning"
+      },
+      "attributeID": "TRAJ1-A6"
+    },
+    {
+      "name": "UAI",
+      "description": "Unique administrative identifier (UAI) of the school establishment.",
+      "theme": {
+        "themeName": "Well-being > Current Well-being > Education & Skills > Skills & learning",
+        "themeDescription": "Well-being > Current Well-being > Education & Skills > Skills & learning"
+      },
+      "attributeID": "TRAJ1-A7"
+    },
+    {
+      "name": "num_ligne",
+      "description": "Internal row identifier (line number) for the dataset record.",
+      "theme": {
+        "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+        "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+      },
+      "attributeID": "TRAJ1-A8"
+    },
+    {
+      "name": "Académie",
+      "description": "Name of the académie (education administration area).",
+      "spatialLevel": "academie",
+      "attributeID": "TRAJ1-A9"
+    },
+    {
+      "name": "Code académie",
+      "description": "Numeric code identifying the académie (education administration area).",
+      "spatialLevel": "academie",
+      "attributeID": "TRAJ1-A10"
+    },
+    {
+      "name": "Code commune",
+      "description": "Numeric INSEE code identifying the commune (municipality).",
+      "spatialLevel": "commune",
+      "attributeID": "TRAJ1-A11"
+    },
+    {
+      "name": "Code département",
+      "description": "Numeric code identifying the department (administrative department code).",
+      "spatialLevel": "departement",
+      "attributeID": "TRAJ1-A12"
+    },
+    {
+      "name": "Code région Insee",
+      "description": "INSEE code for the region (administrative geographic code).",
+      "spatialLevel": "region",
+      "attributeID": "TRAJ1-A13"
+    },
+    {
+      "name": "Code région académique",
+      "description": "Numeric code identifying the educational region/academic region.",
+      "spatialLevel": "academie",
+      "attributeID": "TRAJ1-A14"
+    },
+    {
+      "name": "Commune",
+      "description": "Name of the commune (municipality) where the establishment is located.",
+      "spatialLevel": "commune",
+      "attributeID": "TRAJ1-A15"
+    },
+    {
+      "name": "Département",
+      "description": "Name of the department (administrative department).",
+      "spatialLevel": "departement",
+      "attributeID": "TRAJ1-A16"
+    },
+    {
+      "name": "Région académique",
+      "description": "Name of the academic/educational region.",
+      "spatialLevel": "region",
+      "attributeID": "TRAJ1-A17"
+    },
+    {
+      "name": "Rentrée scolaire",
+      "description": "School year (year of the rentrée scolaire / start of the school year).",
+      "temporalLevel": "year",
+      "attributeID": "TRAJ1-A18"
+    }
+  ],
+  "calculatedIndicators": [
+    {
+      "indicatorID": "TRAJ1-I2",
+      "name": "Population entre 11 et 14",
+      "description": "",
+      "formula": "CALCULATE(SUM(population_par_age_sexe[NB]), population_par_age_sexe[AGED100] >= 11, population_par_age_sexe[AGED100] < 15)",
+      "type": "quantitative",
+      "derived": true,
+      "sourceIndicatorIds": [
+        "TRAJ1-I1"
+      ],
+      "applicableStateIds": [
+        "TRAJ1-S1",
+        "TRAJ1-S2",
+        "TRAJ1-S3",
+        "TRAJ1-S4",
+        "TRAJ1-S5"
+      ],
+      "sourceFieldReferences": [
+        {
+          "table": "population_par_age_sexe",
+          "field": "NB"
+        },
+        {
+          "table": "population_par_age_sexe",
+          "field": "AGED100"
+        }
+      ],
+      "finestReachableSpatialLevel": "commune",
+      "finestReachableTemporalLevel": "year",
+      "availableSpatialLevels": [
+        "academie",
+        "arrondissement_departemental",
+        "canton",
+        "commune",
+        "departement",
+        "epci",
+        "region"
+      ],
+      "availableTemporalLevels": [
+        "year"
+      ],
+      "evaluationMode": "contextual",
+      "creationSource": "window2",
+      "persistenceStatus": "saved",
+      "thematicScope": [
+        "Well-being > Resources for Future Well-being > Human Capital > Health stock > Longevity",
+        "Well-being > Resources for Future Well-being > Social Capital > Inclusion & cohesion > Gender equality"
+      ],
+      "lineage": [
+        {
+          "candidateId": "CDS_POP1B_POPULATION_PAR_SEXE_ET_AGE_EFA4A2305BFD",
+          "table": "population_par_age_sexe",
+          "attribute": "NB"
+        },
+        {
+          "candidateId": "CDS_POP1B_POPULATION_PAR_SEXE_ET_AGE_EFA4A2305BFD",
+          "table": "population_par_age_sexe",
+          "attribute": "AGED100"
+        },
+        {
+          "candidateId": "CDS_POP1B_POPULATION_PAR_SEXE_ET_AGE_EFA4A2305BFD",
+          "table": "population_par_age_sexe",
+          "attribute": "AGED100"
+        }
+      ]
+    },
+    {
+      "indicatorID": "TRAJ1-I69",
+      "name": "Taux de scolarisation de la population en âge scolaire",
+      "description": "",
+      "formula": "DIVIDE(SUM(college_effectifs_niveau_sexe_lv[nombre_eleves_total]), CALCULATE(SUM(population_par_age_sexe[NB]), population_par_age_sexe[AGED100] >= 11, population_par_age_sexe[AGED100] < 15),0)",
+      "type": "quantitative",
+      "derived": true,
+      "sourceIndicatorIds": [
+        "TRAJ1-I68",
+        "TRAJ1-I1"
+      ],
+      "applicableStateIds": [
+        "TRAJ1-S2",
+        "TRAJ1-S3",
+        "TRAJ1-S4",
+        "TRAJ1-S5"
+      ],
+      "sourceFieldReferences": [
+        {
+          "table": "college_effectifs_niveau_sexe_lv",
+          "field": "nombre_eleves_total"
+        },
+        {
+          "table": "population_par_age_sexe",
+          "field": "NB"
+        },
+        {
+          "table": "population_par_age_sexe",
+          "field": "AGED100"
+        }
+      ],
+      "finestReachableSpatialLevel": "commune",
+      "finestReachableTemporalLevel": "year",
+      "availableSpatialLevels": [
+        "academie",
+        "arrondissement_departemental",
+        "canton",
+        "commune",
+        "departement",
+        "epci",
+        "region"
+      ],
+      "availableTemporalLevels": [
+        "year"
+      ],
+      "evaluationMode": "contextual",
+      "creationSource": "window2",
+      "persistenceStatus": "saved",
+      "thematicScope": [
+        "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+        "Well-being > Current Well-being > Education & Skills > Skills & learning",
+        "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills",
+        "Well-being > Resources for Future Well-being > Human Capital > Health stock > Longevity",
+        "Well-being > Resources for Future Well-being > Social Capital > Inclusion & cohesion > Gender equality"
+      ],
+      "lineage": [
+        {
+          "candidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+          "table": "college_effectifs_niveau_sexe_lv",
+          "attribute": "nombre_eleves_total"
+        },
+        {
+          "candidateId": "CDS_POP1B_POPULATION_PAR_SEXE_ET_AGE_EFA4A2305BFD",
+          "table": "population_par_age_sexe",
+          "attribute": "NB"
+        },
+        {
+          "candidateId": "CDS_POP1B_POPULATION_PAR_SEXE_ET_AGE_EFA4A2305BFD",
+          "table": "population_par_age_sexe",
+          "attribute": "AGED100"
+        },
+        {
+          "candidateId": "CDS_POP1B_POPULATION_PAR_SEXE_ET_AGE_EFA4A2305BFD",
+          "table": "population_par_age_sexe",
+          "attribute": "AGED100"
+        }
+      ]
+    },
+    {
+      "indicatorID": "TRAJ1-I70",
+      "name": "Nombre de filles au collège",
+      "description": "",
+      "formula": "SUM(college-effectifs-niveau-sexe-lv[6eme_filles]) + \nSUM(college-effectifs-niveau-sexe-lv[5eme_filles]) +\nSUM(college-effectifs-niveau-sexe-lv[4eme_filles]) +\nSUM(college-effectifs-niveau-sexe-lv[3eme_filles])",
+      "type": "quantitative",
+      "derived": true,
+      "sourceIndicatorIds": [
+        "TRAJ1-I48",
+        "TRAJ1-I33",
+        "TRAJ1-I18",
+        "TRAJ1-I3"
+      ],
+      "applicableStateIds": [
+        "TRAJ1-S2",
+        "TRAJ1-S3",
+        "TRAJ1-S4",
+        "TRAJ1-S5"
+      ],
+      "sourceFieldReferences": [
+        {
+          "table": "college-effectifs-niveau-sexe-lv",
+          "field": "6eme_filles"
+        },
+        {
+          "table": "college-effectifs-niveau-sexe-lv",
+          "field": "5eme_filles"
+        },
+        {
+          "table": "college-effectifs-niveau-sexe-lv",
+          "field": "4eme_filles"
+        },
+        {
+          "table": "college-effectifs-niveau-sexe-lv",
+          "field": "3eme_filles"
+        }
+      ],
+      "finestReachableSpatialLevel": "commune",
+      "finestReachableTemporalLevel": "year",
+      "availableSpatialLevels": [
+        "academie",
+        "arrondissement_departemental",
+        "canton",
+        "commune",
+        "departement",
+        "epci",
+        "region"
+      ],
+      "availableTemporalLevels": [
+        "year"
+      ],
+      "evaluationMode": "contextual",
+      "creationSource": "window2",
+      "persistenceStatus": "saved",
+      "thematicScope": [
+        "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+        "Well-being > Current Well-being > Education & Skills > Skills & learning",
+        "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills"
+      ],
+      "lineage": [
+        {
+          "candidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+          "table": "college_effectifs_niveau_sexe_lv",
+          "attribute": "6eme_filles"
+        },
+        {
+          "candidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+          "table": "college_effectifs_niveau_sexe_lv",
+          "attribute": "5eme_filles"
+        },
+        {
+          "candidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+          "table": "college_effectifs_niveau_sexe_lv",
+          "attribute": "4eme_filles"
+        },
+        {
+          "candidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+          "table": "college_effectifs_niveau_sexe_lv",
+          "attribute": "3eme_filles"
+        }
+      ]
+    },
+    {
+      "indicatorID": "TRAJ1-I71",
+      "name": "Nombre de garçons au collège",
+      "description": "",
+      "formula": "SUM(college-effectifs-niveau-sexe-lv[6emes_garcons]) +\nSUM(college-effectifs-niveau-sexe-lv[5emes_garcons]) +\nSUM(college-effectifs-niveau-sexe-lv[4emes_garcons]) +\nSUM(college-effectifs-niveau-sexe-lv[3emes_garcons])",
+      "type": "quantitative",
+      "derived": true,
+      "sourceIndicatorIds": [
+        "TRAJ1-I49",
+        "TRAJ1-I34",
+        "TRAJ1-I19",
+        "TRAJ1-I4"
+      ],
+      "applicableStateIds": [
+        "TRAJ1-S2",
+        "TRAJ1-S3",
+        "TRAJ1-S4",
+        "TRAJ1-S5"
+      ],
+      "sourceFieldReferences": [
+        {
+          "table": "college-effectifs-niveau-sexe-lv",
+          "field": "6emes_garcons"
+        },
+        {
+          "table": "college-effectifs-niveau-sexe-lv",
+          "field": "5emes_garcons"
+        },
+        {
+          "table": "college-effectifs-niveau-sexe-lv",
+          "field": "4emes_garcons"
+        },
+        {
+          "table": "college-effectifs-niveau-sexe-lv",
+          "field": "3emes_garcons"
+        }
+      ],
+      "finestReachableSpatialLevel": "commune",
+      "finestReachableTemporalLevel": "year",
+      "availableSpatialLevels": [
+        "academie",
+        "arrondissement_departemental",
+        "canton",
+        "commune",
+        "departement",
+        "epci",
+        "region"
+      ],
+      "availableTemporalLevels": [
+        "year"
+      ],
+      "evaluationMode": "contextual",
+      "creationSource": "window2",
+      "persistenceStatus": "saved",
+      "thematicScope": [
+        "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+        "Well-being > Current Well-being > Education & Skills > Skills & learning",
+        "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills"
+      ],
+      "lineage": [
+        {
+          "candidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+          "table": "college_effectifs_niveau_sexe_lv",
+          "attribute": "6emes_garcons"
+        },
+        {
+          "candidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+          "table": "college_effectifs_niveau_sexe_lv",
+          "attribute": "5emes_garcons"
+        },
+        {
+          "candidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+          "table": "college_effectifs_niveau_sexe_lv",
+          "attribute": "4emes_garcons"
+        },
+        {
+          "candidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+          "table": "college_effectifs_niveau_sexe_lv",
+          "attribute": "3emes_garcons"
+        }
+      ]
+    }
+  ],
+  "spatialScope": [
+    {
+      "spatialScopeLevel": "departement",
+      "spatialValue": [
+        "40"
+      ]
+    }
+  ],
+  "temporalScope": [
+    {
+      "timePeriods": [
+        {
+          "startTime": "2018",
+          "endTime": "2018"
+        }
+      ],
+      "temporalScopeLevel": "year",
+      "timeInterval": {
+        "unit": "year",
+        "value": 1
+      }
+    },
+    {
+      "timePeriods": [
+        {
+          "startTime": "2019",
+          "endTime": "2019"
+        }
+      ],
+      "temporalScopeLevel": "year",
+      "timeInterval": {
+        "unit": "year",
+        "value": 1
+      }
+    },
+    {
+      "timePeriods": [
+        {
+          "startTime": "2020",
+          "endTime": "2020"
+        }
+      ],
+      "temporalScopeLevel": "year",
+      "timeInterval": {
+        "unit": "year",
+        "value": 1
+      }
+    },
+    {
+      "timePeriods": [
+        {
+          "startTime": "2021",
+          "endTime": "2021"
+        }
+      ],
+      "temporalScopeLevel": "year",
+      "timeInterval": {
+        "unit": "year",
+        "value": 1
+      }
+    },
+    {
+      "timePeriods": [
+        {
+          "startTime": "2022",
+          "endTime": "2022"
+        }
+      ],
+      "temporalScopeLevel": "year",
+      "timeInterval": {
+        "unit": "year",
+        "value": 1
+      }
+    }
+  ],
+  "themes": [
+    {
+      "themeName": "Education & Skills",
+      "themeDescription": "Well-being / Current Well-being / Education & Skills",
+      "subThemes": []
+    },
+    {
+      "themeName": "Human Capital",
+      "themeDescription": "Well-being / Resources for Future Well-being / Human Capital",
+      "subThemes": []
+    }
+  ],
+  "thematicScope": [
+    {
+      "themeName": "Education & Skills",
+      "themeDescription": "Well-being / Current Well-being / Education & Skills",
+      "subThemes": []
+    },
+    {
+      "themeName": "Human Capital",
+      "themeDescription": "Well-being / Resources for Future Well-being / Human Capital",
+      "subThemes": []
+    }
+  ],
+  "status": "analytical",
+  "creationTime": "2026-09-18T23:09:03.534760+00:00",
+  "storageModel": "galaxy_schema",
+  "analyticalObjects": {
+    "dim_spatial": "well-being-and-age-friendliness/analytical/TRAJ1/dim_spatial.parquet",
+    "dim_temporal": "well-being-and-age-friendliness/analytical/TRAJ1/dim_temporal.parquet",
+    "dim_thematic": "well-being-and-age-friendliness/analytical/TRAJ1/dim_thematic.parquet",
+    "fact_1_CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165": "well-being-and-age-friendliness/analytical/TRAJ1/fact_1_CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165.parquet",
+    "fact_2_CDS_POP1B_POPULATION_PAR_SEXE_ET_AGE_EFA4A2305BFD": "well-being-and-age-friendliness/analytical/TRAJ1/fact_2_CDS_POP1B_POPULATION_PAR_SEXE_ET_AGE_EFA4A2305BFD.parquet",
+    "bridge_candidate_state": "well-being-and-age-friendliness/analytical/TRAJ1/bridge_candidate_state.parquet"
+  },
+  "checksums": {
+    "dim_spatial": "f45d357ce4bd15917e4dc173c97fd294147b70591885c1e5608b6978e37342c0",
+    "dim_temporal": "656d6b15ae50fe2783bc061f2678b005e437400fdab23eb5698c415eb41358ce",
+    "dim_thematic": "1940afb41ea4c6a3b0db233f98903101594dcf5a6c6cc0e92a118661ea347c0f",
+    "fact_1_CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165": "2ba3f0d6d35036e367ce937b22dce1b87eefeac2aae367a1eca354af88910b88",
+    "fact_2_CDS_POP1B_POPULATION_PAR_SEXE_ET_AGE_EFA4A2305BFD": "835e53040e6f690d5a7f5bb92cb25ddf283ba09779a7dc52e96f989c41cb34f0",
+    "bridge_candidate_state": "8fbce85c5510a3ed084a629afc46c4cb97fe02fe8b6d96390cfa052e882b6fbd"
+  },
+  "candidateSelections": [
+    {
+      "candidateId": "CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165",
+      "candidateName": "Effectifs d'élèves en collège",
+      "formulaTableName": "college_effectifs_niveau_sexe_lv",
+      "formulaTableAliases": [
+        "college_effectifs_niveau_sexe_lv",
+        "college-effectifs-niveau-sexe-lv"
+      ],
+      "attributePropertyMap": {
+        "Rentrée scolaire": {
+          "dataName": "Rentrée scolaire",
+          "dataDescription": "School year (year of the rentrée scolaire / start of the school year).",
+          "dataType": "integer",
+          "temporalLevel": "year"
+        },
+        "Code région académique": {
+          "dataName": "Code région académique",
+          "dataDescription": "Numeric code identifying the educational region/academic region.",
+          "dataType": "integer",
+          "spatialLevel": "academie"
+        },
+        "Code région Insee": {
+          "dataName": "Code région Insee",
+          "dataDescription": "INSEE code for the region (administrative geographic code).",
+          "dataType": "integer",
+          "spatialLevel": "region"
+        },
+        "Région académique": {
+          "dataName": "Région académique",
+          "dataDescription": "Name of the academic/educational region.",
+          "dataType": "text",
+          "spatialLevel": "region"
+        },
+        "Code académie": {
+          "dataName": "Code académie",
+          "dataDescription": "Numeric code identifying the académie (education administration area).",
+          "dataType": "integer",
+          "spatialLevel": "academie"
+        },
+        "Académie": {
+          "dataName": "Académie",
+          "dataDescription": "Name of the académie (education administration area).",
+          "dataType": "text",
+          "spatialLevel": "academie"
+        },
+        "Code département": {
+          "dataName": "Code département",
+          "dataDescription": "Numeric code identifying the department (administrative department code).",
+          "dataType": "integer",
+          "spatialLevel": "departement"
+        },
+        "Département": {
+          "dataName": "Département",
+          "dataDescription": "Name of the department (administrative department).",
+          "dataType": "text",
+          "spatialLevel": "departement"
+        },
+        "Code commune": {
+          "dataName": "Code commune",
+          "dataDescription": "Numeric INSEE code identifying the commune (municipality).",
+          "dataType": "integer",
+          "spatialLevel": "commune"
+        },
+        "Commune": {
+          "dataName": "Commune",
+          "dataDescription": "Name of the commune (municipality) where the establishment is located.",
+          "dataType": "text",
+          "spatialLevel": "commune"
+        },
+        "UAI": {
+          "dataName": "UAI",
+          "dataDescription": "Unique administrative identifier (UAI) of the school establishment.",
+          "dataType": "text",
+          "granularity": null,
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Skills & learning",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Skills & learning"
+          }
+        },
+        "Dénomination principale": {
+          "dataName": "Dénomination principale",
+          "dataDescription": "Main designation/type of the educational establishment (e.g. COLLEGE, LYCEE).",
+          "dataType": "text",
+          "granularity": null,
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Skills & learning",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Skills & learning"
+          }
+        },
+        "Patronyme": {
+          "dataName": "Patronyme",
+          "dataDescription": "Proper name of the establishment (school name).",
+          "dataType": "text",
+          "granularity": null,
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Skills & learning",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Skills & learning"
+          }
+        },
+        "Secteur": {
+          "dataName": "Secteur",
+          "dataDescription": "Sector of the establishment (e.g. PUBLIC or PRIVE).",
+          "dataType": "text",
+          "granularity": null,
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Skills & learning",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Skills & learning"
+          }
+        },
+        "REP": {
+          "dataName": [
+            "REP"
+          ],
+          "dataDescription": "Flag indicating whether the school is in a priority education network (REP).",
+          "dataType": "integer",
+          "indicatorType": "Qualitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Skills & learning",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Skills & learning"
+          }
+        },
+        "REP +": {
+          "dataName": [
+            "REP +"
+          ],
+          "dataDescription": "Flag indicating whether the school is in a REP+ (higher-priority) network.",
+          "dataType": "integer",
+          "indicatorType": "Qualitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Skills & learning",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Skills & learning"
+          }
+        },
+        "nombre_eleves_total": {
+          "dataName": [
+            "nombre_eleves_total"
+          ],
+          "dataDescription": "Total number of pupils enrolled at the establishment.",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills",
+            "themeDescription": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills"
+          }
+        },
+        "Nombre d'élèves total hors Segpa hors ULIS": {
+          "dataName": [
+            "Nombre d'élèves total hors Segpa hors ULIS"
+          ],
+          "dataDescription": "Total number of pupils excluding Segpa and ULIS units.",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills",
+            "themeDescription": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills"
+          }
+        },
+        "Nombre d'élèves total Segpa": {
+          "dataName": [
+            "Nombre d'élèves total Segpa"
+          ],
+          "dataDescription": "Number of pupils enrolled in Segpa (special adapted classes).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills",
+            "themeDescription": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills"
+          }
+        },
+        "Nombre d'élèves total ULIS": {
+          "dataName": [
+            "Nombre d'élèves total ULIS"
+          ],
+          "dataDescription": "Number of pupils enrolled in ULIS (units for inclusive schooling).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills",
+            "themeDescription": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills"
+          }
+        },
+        "6èmes total": {
+          "dataName": [
+            "6èmes total"
+          ],
+          "dataDescription": "Total number of students in 6th grade (sixième) at the establishment.",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills",
+            "themeDescription": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills"
+          }
+        },
+        "6èmes hors Segpa hors ULIS": {
+          "dataName": [
+            "6èmes hors Segpa hors ULIS"
+          ],
+          "dataDescription": "Number of 6th grade students excluding Segpa and ULIS.",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills",
+            "themeDescription": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills"
+          }
+        },
+        "6èmes Segpa": {
+          "dataName": [
+            "6èmes Segpa"
+          ],
+          "dataDescription": "Number of 6th grade students in Segpa.",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills",
+            "themeDescription": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills"
+          }
+        },
+        "6èmes ULIS": {
+          "dataName": [
+            "6èmes ULIS"
+          ],
+          "dataDescription": "Number of 6th grade students in ULIS units.",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills",
+            "themeDescription": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills"
+          }
+        },
+        "6eme_filles": {
+          "dataName": [
+            "6eme_filles"
+          ],
+          "dataDescription": "Number of female students in 6th grade.",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills",
+            "themeDescription": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills"
+          }
+        },
+        "6emes_garcons": {
+          "dataName": [
+            "6emes_garcons"
+          ],
+          "dataDescription": "Number of male students in 6th grade.",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills",
+            "themeDescription": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills"
+          }
+        },
+        "6èmes LV1 allemand": {
+          "dataName": [
+            "6èmes LV1 allemand"
+          ],
+          "dataDescription": "Number of 6th grade students whose first modern language (LV1) is German.",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills",
+            "themeDescription": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills"
+          }
+        },
+        "6èmes LV1 anglais": {
+          "dataName": [
+            "6èmes LV1 anglais"
+          ],
+          "dataDescription": "Number of 6th grade students whose first modern language (LV1) is English.",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills",
+            "themeDescription": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills"
+          }
+        },
+        "6èmes LV1 espagnol": {
+          "dataName": [
+            "6èmes LV1 espagnol"
+          ],
+          "dataDescription": "Number of 6th grade students whose first modern language (LV1) is Spanish.",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills",
+            "themeDescription": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills"
+          }
+        },
+        "6èmes LV1 autres langues": {
+          "dataName": [
+            "6èmes LV1 autres langues"
+          ],
+          "dataDescription": "Number of 6th grade students whose first modern language (LV1) is another language (other than listed).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills",
+            "themeDescription": "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills"
+          }
+        },
+        "6èmes LV2 allemand": {
+          "dataName": [
+            "6èmes LV2 allemand"
+          ],
+          "dataDescription": "Number of 6ème (grade 6 / first year of collège) students enrolled in German as the second modern language (LV2).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "6èmes LV2 anglais": {
+          "dataName": [
+            "6èmes LV2 anglais"
+          ],
+          "dataDescription": "Number of 6ème (grade 6) students enrolled in English as the second modern language (LV2).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "6èmes LV2 espagnol": {
+          "dataName": [
+            "6èmes LV2 espagnol"
+          ],
+          "dataDescription": "Number of 6ème (grade 6) students enrolled in Spanish as the second modern language (LV2).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "6èmes LV2 italien": {
+          "dataName": [
+            "6èmes LV2 italien"
+          ],
+          "dataDescription": "Number of 6ème (grade 6) students enrolled in Italian as the second modern language (LV2).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "6ème LV2 autres langues": {
+          "dataName": [
+            "6ème LV2 autres langues"
+          ],
+          "dataDescription": "Number of 6ème (grade 6) students enrolled in other languages as the second modern language (LV2).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "5èmes total": {
+          "dataName": [
+            "5èmes total"
+          ],
+          "dataDescription": "Total number of 5ème (grade 7) students in the collège.",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "5èmes hors Segpa hors ULIS": {
+          "dataName": [
+            "5èmes hors Segpa hors ULIS"
+          ],
+          "dataDescription": "Number of 5ème students excluding those in Segpa and ULIS special streams.",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "5èmes Segpa": {
+          "dataName": [
+            "5èmes Segpa"
+          ],
+          "dataDescription": "Number of 5ème students enrolled in Segpa (special adapted general and vocational education) classes.",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "5èmes ULIS": {
+          "dataName": [
+            "5èmes ULIS"
+          ],
+          "dataDescription": "Number of 5ème students enrolled in ULIS (inclusive schooling units for pupils with disabilities).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "5eme_filles": {
+          "dataName": [
+            "5eme_filles"
+          ],
+          "dataDescription": "Number of female students in 5ème (grade 7).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "5emes_garcons": {
+          "dataName": [
+            "5emes_garcons"
+          ],
+          "dataDescription": "Number of male students in 5ème (grade 7).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "5èmes LV1 allemand": {
+          "dataName": [
+            "5èmes LV1 allemand"
+          ],
+          "dataDescription": "Number of 5ème students for whom German is the first modern language (LV1).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "5èmes LV1 anglais": {
+          "dataName": [
+            "5èmes LV1 anglais"
+          ],
+          "dataDescription": "Number of 5ème students for whom English is the first modern language (LV1).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "5èmes LV1 espagnol": {
+          "dataName": [
+            "5èmes LV1 espagnol"
+          ],
+          "dataDescription": "Number of 5ème students for whom Spanish is the first modern language (LV1).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "5èmes LV1 autres langues": {
+          "dataName": [
+            "5èmes LV1 autres langues"
+          ],
+          "dataDescription": "Number of 5ème students for whom other languages are the first modern language (LV1).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "5èmes LV2 allemand": {
+          "dataName": [
+            "5èmes LV2 allemand"
+          ],
+          "dataDescription": "Number of 5ème students enrolled in German as the second modern language (LV2).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "5èmes LV2 anglais": {
+          "dataName": [
+            "5èmes LV2 anglais"
+          ],
+          "dataDescription": "Number of 5ème students enrolled in English as the second modern language (LV2).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "5èmes LV2 espagnol": {
+          "dataName": [
+            "5èmes LV2 espagnol"
+          ],
+          "dataDescription": "Number of 5ème students enrolled in Spanish as the second modern language (LV2).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "5èmes LV2 italien": {
+          "dataName": [
+            "5èmes LV2 italien"
+          ],
+          "dataDescription": "Number of 5ème students enrolled in Italian as the second modern language (LV2).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "5èmes LV2 autres langues": {
+          "dataName": [
+            "5èmes LV2 autres langues"
+          ],
+          "dataDescription": "Number of 5ème students enrolled in other languages as the second modern language (LV2).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "4èmes total": {
+          "dataName": [
+            "4èmes total"
+          ],
+          "dataDescription": "Total number of 4ème (grade 8) students in the collège.",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "4èmes hors Segpa hors ULIS": {
+          "dataName": [
+            "4èmes hors Segpa hors ULIS"
+          ],
+          "dataDescription": "Number of 4ème students excluding those in Segpa and ULIS special streams.",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "4èmes Segpa": {
+          "dataName": [
+            "4èmes Segpa"
+          ],
+          "dataDescription": "Number of 4ème students enrolled in Segpa (special adapted general and vocational education) classes.",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "4èmes ULIS": {
+          "dataName": [
+            "4èmes ULIS"
+          ],
+          "dataDescription": "Number of 4ème students enrolled in ULIS (inclusive schooling units for pupils with disabilities).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "4eme_filles": {
+          "dataName": [
+            "4eme_filles"
+          ],
+          "dataDescription": "Number of female students in 4ème (grade 8).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "4emes_garcons": {
+          "dataName": [
+            "4emes_garcons"
+          ],
+          "dataDescription": "Number of male students in 4ème (grade 8).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "4èmes LV1 allemand": {
+          "dataName": [
+            "4èmes LV1 allemand"
+          ],
+          "dataDescription": "Number of 4ème students for whom German is the first modern language (LV1).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "4èmes LV1 anglais": {
+          "dataName": [
+            "4èmes LV1 anglais"
+          ],
+          "dataDescription": "Number of 4ème students for whom English is the first modern language (LV1).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "4èmes LV1 espagnol": {
+          "dataName": [
+            "4èmes LV1 espagnol"
+          ],
+          "dataDescription": "Number of 4ème students for whom Spanish is the first modern language (LV1).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "4èmes LV1 autres langues": {
+          "dataName": [
+            "4èmes LV1 autres langues"
+          ],
+          "dataDescription": "Number of 4ème students for whom other languages are the first modern language (LV1).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "4èmes LV2 allemand": {
+          "dataName": [
+            "4èmes LV2 allemand"
+          ],
+          "dataDescription": "Count of 4ème students having German as their second foreign language (LV2).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "4èmes LV2 anglais": {
+          "dataName": [
+            "4èmes LV2 anglais"
+          ],
+          "dataDescription": "Count of 4ème students having English as their second foreign language (LV2).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "4èmes LV2 espagnol": {
+          "dataName": [
+            "4èmes LV2 espagnol"
+          ],
+          "dataDescription": "Count of 4ème students having Spanish as their second foreign language (LV2).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "4èmes LV2 italien": {
+          "dataName": [
+            "4èmes LV2 italien"
+          ],
+          "dataDescription": "Count of 4ème students having Italian as their second foreign language (LV2).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "4èmes LV2 autres langues": {
+          "dataName": [
+            "4èmes LV2 autres langues"
+          ],
+          "dataDescription": "Count of 4ème students having other languages as their second foreign language (LV2).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "3èmes total": {
+          "dataName": [
+            "3èmes total"
+          ],
+          "dataDescription": "Total number of students in 3ème (all categories combined).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "3èmes hors Segpa hors ULIS": {
+          "dataName": [
+            "3èmes hors Segpa hors ULIS"
+          ],
+          "dataDescription": "Number of 3ème students excluding SEGPA and ULIS special education groups.",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "3èmes Segpa": {
+          "dataName": [
+            "3èmes Segpa"
+          ],
+          "dataDescription": "Number of 3ème students enrolled in SEGPA (adapted general and vocational schooling).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "3èmes ULIS": {
+          "dataName": [
+            "3èmes ULIS"
+          ],
+          "dataDescription": "Number of 3ème students enrolled in ULIS (inclusive education units for students with disabilities).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "3eme_filles": {
+          "dataName": [
+            "3eme_filles"
+          ],
+          "dataDescription": "Number of female students in 3ème.",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "3emes_garcons": {
+          "dataName": [
+            "3emes_garcons"
+          ],
+          "dataDescription": "Number of male students in 3ème.",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "3èmes LV1 allemand": {
+          "dataName": [
+            "3èmes LV1 allemand"
+          ],
+          "dataDescription": "Count of 3ème students having German as their first foreign language (LV1).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "3èmes LV1 anglais": {
+          "dataName": [
+            "3èmes LV1 anglais"
+          ],
+          "dataDescription": "Count of 3ème students having English as their first foreign language (LV1).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "3èmes LV1 espagnol": {
+          "dataName": [
+            "3èmes LV1 espagnol"
+          ],
+          "dataDescription": "Count of 3ème students having Spanish as their first foreign language (LV1).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "3èmes LV1 autres langues": {
+          "dataName": [
+            "3èmes LV1 autres langues"
+          ],
+          "dataDescription": "Count of 3ème students having other languages as their first foreign language (LV1).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "3èmes LV2 allemand": {
+          "dataName": [
+            "3èmes LV2 allemand"
+          ],
+          "dataDescription": "Count of 3ème students having German as their second foreign language (LV2).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "3èmes LV2 anglais": {
+          "dataName": [
+            "3èmes LV2 anglais"
+          ],
+          "dataDescription": "Count of 3ème students having English as their second foreign language (LV2).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "3èmes LV2 espagnol": {
+          "dataName": [
+            "3èmes LV2 espagnol"
+          ],
+          "dataDescription": "Count of 3ème students having Spanish as their second foreign language (LV2).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "3èmes LV2 italien": {
+          "dataName": [
+            "3èmes LV2 italien"
+          ],
+          "dataDescription": "Count of 3ème students having Italian as their second foreign language (LV2).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "3èmes LV2 autres langues": {
+          "dataName": [
+            "3èmes LV2 autres langues"
+          ],
+          "dataDescription": "Count of 3ème students having other languages as their second foreign language (LV2).",
+          "dataType": "integer",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        },
+        "num_ligne": {
+          "dataName": "num_ligne",
+          "dataDescription": "Internal row identifier (line number) for the dataset record.",
+          "dataType": "integer",
+          "granularity": null,
+          "theme": {
+            "themeName": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+            "themeDescription": "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling"
+          }
+        }
+      },
+      "dimensionColumns": [
+        "Académie",
+        "Code académie",
+        "Code commune",
+        "Code département",
+        "Code région Insee",
+        "Code région académique",
+        "Commune",
+        "Département",
+        "Région académique",
+        "Rentrée scolaire"
+      ],
+      "spatialParentMaps": {
+        "departement": {
+          "40001": "40",
+          "40002": "40",
+          "40004": "40",
+          "40046": "40",
+          "40065": "40",
+          "40088": "40",
+          "40102": "40",
+          "40110": "40",
+          "40117": "40",
+          "40119": "40",
+          "40133": "40",
+          "40134": "40",
+          "40135": "40",
+          "40155": "40",
+          "40184": "40",
+          "40192": "40",
+          "40194": "40",
+          "40197": "40",
+          "40201": "40",
+          "40217": "40",
+          "40224": "40",
+          "40233": "40",
+          "40243": "40",
+          "40245": "40",
+          "40261": "40",
+          "40273": "40",
+          "40279": "40",
+          "40281": "40",
+          "40282": "40",
+          "40283": "40",
+          "40284": "40",
+          "40310": "40",
+          "40312": "40",
+          "40313": "40",
+          "40331": "40"
+        },
+        "academie": {
+          "40001": "04",
+          "40002": "04",
+          "40004": "04",
+          "40046": "04",
+          "40065": "04",
+          "40088": "04",
+          "40102": "04",
+          "40110": "04",
+          "40117": "04",
+          "40119": "04",
+          "40133": "04",
+          "40134": "04",
+          "40135": "04",
+          "40155": "04",
+          "40184": "04",
+          "40192": "04",
+          "40194": "04",
+          "40197": "04",
+          "40201": "04",
+          "40217": "04",
+          "40224": "04",
+          "40233": "04",
+          "40243": "04",
+          "40245": "04",
+          "40261": "04",
+          "40273": "04",
+          "40279": "04",
+          "40281": "04",
+          "40282": "04",
+          "40283": "04",
+          "40284": "04",
+          "40310": "04",
+          "40312": "04",
+          "40313": "04",
+          "40331": "04"
+        },
+        "region": {
+          "40001": "75",
+          "40002": "75",
+          "40004": "75",
+          "40046": "75",
+          "40065": "75",
+          "40088": "75",
+          "40102": "75",
+          "40110": "75",
+          "40117": "75",
+          "40119": "75",
+          "40133": "75",
+          "40134": "75",
+          "40135": "75",
+          "40155": "75",
+          "40184": "75",
+          "40192": "75",
+          "40194": "75",
+          "40197": "75",
+          "40201": "75",
+          "40217": "75",
+          "40224": "75",
+          "40233": "75",
+          "40243": "75",
+          "40245": "75",
+          "40261": "75",
+          "40273": "75",
+          "40279": "75",
+          "40281": "75",
+          "40282": "75",
+          "40283": "75",
+          "40284": "75",
+          "40310": "75",
+          "40312": "75",
+          "40313": "75",
+          "40331": "75"
+        },
+        "arrondissement_departemental": {
+          "40001": "402",
+          "40002": "401",
+          "40004": "401",
+          "40046": "402",
+          "40065": "401",
+          "40088": "401",
+          "40102": "402",
+          "40110": "402",
+          "40117": "402",
+          "40119": "402",
+          "40133": "401",
+          "40134": "402",
+          "40135": "402",
+          "40155": "401",
+          "40184": "402",
+          "40192": "402",
+          "40194": "401",
+          "40197": "402",
+          "40201": "401",
+          "40217": "402",
+          "40224": "401",
+          "40233": "401",
+          "40243": "401",
+          "40245": "402",
+          "40261": "401",
+          "40273": "401",
+          "40279": "401",
+          "40281": "402",
+          "40282": "402",
+          "40283": "401",
+          "40284": "401",
+          "40310": "401",
+          "40312": "401",
+          "40313": "401",
+          "40331": "402"
+        },
+        "epci": {
+          "40001": "200030435",
+          "40002": "244000881",
+          "40004": "244000865",
+          "40046": "244000873",
+          "40065": "244000865",
+          "40088": "244000675",
+          "40102": "200035541",
+          "40110": "200069649",
+          "40117": "244000824",
+          "40119": "200069649",
+          "40133": "244000865",
+          "40134": "200069656",
+          "40135": "200069656",
+          "40155": "244000857",
+          "40184": "244000543",
+          "40192": "244000808",
+          "40194": "200069631",
+          "40197": "244000691",
+          "40201": "200069631",
+          "40217": "244000873",
+          "40224": "200069417",
+          "40233": "200069417",
+          "40243": "244000766",
+          "40245": "200035541",
+          "40261": "244000865",
+          "40273": "244000659",
+          "40279": "244000675",
+          "40281": "244000808",
+          "40282": "200069649",
+          "40283": "244000675",
+          "40284": "244000865",
+          "40310": "244000865",
+          "40312": "244000659",
+          "40313": "244000766",
+          "40331": "244000774"
+        },
+        "canton": {
+          "40001": "4001",
+          "40002": "4004",
+          "40004": "4009",
+          "40046": "4007",
+          "40065": "4014",
+          "40088": "4098",
+          "40102": "4008",
+          "40110": "4002",
+          "40117": "4001",
+          "40119": "4002",
+          "40133": "4014",
+          "40134": "4008",
+          "40135": "4008",
+          "40155": "4003",
+          "40184": "4003",
+          "40192": "4099",
+          "40194": "4004",
+          "40197": "4013",
+          "40201": "4004",
+          "40217": "4007",
+          "40224": "4012",
+          "40233": "4012",
+          "40243": "4013",
+          "40245": "4008",
+          "40261": "4009",
+          "40273": "4015",
+          "40279": "4005",
+          "40281": "4011",
+          "40282": "4002",
+          "40283": "4005",
+          "40284": "4014",
+          "40310": "4009",
+          "40312": "4015",
+          "40313": "4013",
+          "40331": "4001"
+        }
+      },
+      "selectedColumns": [
+        "Rentrée scolaire",
+        "Code région académique",
+        "Code région Insee",
+        "Région académique",
+        "Code académie",
+        "Académie",
+        "Code département",
+        "Département",
+        "Code commune",
+        "Commune",
+        "UAI",
+        "Dénomination principale",
+        "Patronyme",
+        "Secteur",
+        "REP",
+        "REP +",
+        "nombre_eleves_total",
+        "Nombre d'élèves total hors Segpa hors ULIS",
+        "Nombre d'élèves total Segpa",
+        "Nombre d'élèves total ULIS",
+        "6èmes total",
+        "6èmes hors Segpa hors ULIS",
+        "6èmes Segpa",
+        "6èmes ULIS",
+        "6eme_filles",
+        "6emes_garcons",
+        "6èmes LV1 allemand",
+        "6èmes LV1 anglais",
+        "6èmes LV1 espagnol",
+        "6èmes LV1 autres langues",
+        "6èmes LV2 allemand",
+        "6èmes LV2 anglais",
+        "6èmes LV2 espagnol",
+        "6èmes LV2 italien",
+        "6ème LV2 autres langues",
+        "5èmes total",
+        "5èmes hors Segpa hors ULIS",
+        "5èmes Segpa",
+        "5èmes ULIS",
+        "5eme_filles",
+        "5emes_garcons",
+        "5èmes LV1 allemand",
+        "5èmes LV1 anglais",
+        "5èmes LV1 espagnol",
+        "5èmes LV1 autres langues",
+        "5èmes LV2 allemand",
+        "5èmes LV2 anglais",
+        "5èmes LV2 espagnol",
+        "5èmes LV2 italien",
+        "5èmes LV2 autres langues",
+        "4èmes total",
+        "4èmes hors Segpa hors ULIS",
+        "4èmes Segpa",
+        "4èmes ULIS",
+        "4eme_filles",
+        "4emes_garcons",
+        "4èmes LV1 allemand",
+        "4èmes LV1 anglais",
+        "4èmes LV1 espagnol",
+        "4èmes LV1 autres langues",
+        "4èmes LV2 allemand",
+        "4èmes LV2 anglais",
+        "4èmes LV2 espagnol",
+        "4èmes LV2 italien",
+        "4èmes LV2 autres langues",
+        "3èmes total",
+        "3èmes hors Segpa hors ULIS",
+        "3èmes Segpa",
+        "3èmes ULIS",
+        "3eme_filles",
+        "3emes_garcons",
+        "3èmes LV1 allemand",
+        "3èmes LV1 anglais",
+        "3èmes LV1 espagnol",
+        "3èmes LV1 autres langues",
+        "3èmes LV2 allemand",
+        "3èmes LV2 anglais",
+        "3èmes LV2 espagnol",
+        "3èmes LV2 italien",
+        "3èmes LV2 autres langues",
+        "num_ligne"
+      ],
+      "selectedIndicators": [
+        "3eme_filles",
+        "3emes_garcons",
+        "3èmes LV1 allemand",
+        "3èmes LV1 anglais",
+        "3èmes LV1 autres langues",
+        "3èmes LV1 espagnol",
+        "3èmes LV2 allemand",
+        "3èmes LV2 anglais",
+        "3èmes LV2 autres langues",
+        "3èmes LV2 espagnol",
+        "3èmes LV2 italien",
+        "3èmes Segpa",
+        "3èmes ULIS",
+        "3èmes hors Segpa hors ULIS",
+        "3èmes total",
+        "4eme_filles",
+        "4emes_garcons",
+        "4èmes LV1 allemand",
+        "4èmes LV1 anglais",
+        "4èmes LV1 autres langues",
+        "4èmes LV1 espagnol",
+        "4èmes LV2 allemand",
+        "4èmes LV2 anglais",
+        "4èmes LV2 autres langues",
+        "4èmes LV2 espagnol",
+        "4èmes LV2 italien",
+        "4èmes Segpa",
+        "4èmes ULIS",
+        "4èmes hors Segpa hors ULIS",
+        "4èmes total",
+        "5eme_filles",
+        "5emes_garcons",
+        "5èmes LV1 allemand",
+        "5èmes LV1 anglais",
+        "5èmes LV1 autres langues",
+        "5èmes LV1 espagnol",
+        "5èmes LV2 allemand",
+        "5èmes LV2 anglais",
+        "5èmes LV2 autres langues",
+        "5èmes LV2 espagnol",
+        "5èmes LV2 italien",
+        "5èmes Segpa",
+        "5èmes ULIS",
+        "5èmes hors Segpa hors ULIS",
+        "5èmes total",
+        "6eme_filles",
+        "6emes_garcons",
+        "6ème LV2 autres langues",
+        "6èmes LV1 allemand",
+        "6èmes LV1 anglais",
+        "6èmes LV1 autres langues",
+        "6èmes LV1 espagnol",
+        "6èmes LV2 allemand",
+        "6èmes LV2 anglais",
+        "6èmes LV2 espagnol",
+        "6èmes LV2 italien",
+        "6èmes Segpa",
+        "6èmes ULIS",
+        "6èmes hors Segpa hors ULIS",
+        "6èmes total",
+        "Nombre d'élèves total Segpa",
+        "Nombre d'élèves total ULIS",
+        "Nombre d'élèves total hors Segpa hors ULIS",
+        "REP",
+        "REP +",
+        "nombre_eleves_total"
+      ],
+      "indicatorAggregationMap": {
+        "3eme_filles": "sum",
+        "3emes_garcons": "sum",
+        "3èmes LV1 allemand": "sum",
+        "3èmes LV1 anglais": "sum",
+        "3èmes LV1 autres langues": "sum",
+        "3èmes LV1 espagnol": "sum",
+        "3èmes LV2 allemand": "sum",
+        "3èmes LV2 anglais": "sum",
+        "3èmes LV2 autres langues": "sum",
+        "3èmes LV2 espagnol": "sum",
+        "3èmes LV2 italien": "sum",
+        "3èmes Segpa": "sum",
+        "3èmes ULIS": "sum",
+        "3èmes hors Segpa hors ULIS": "sum",
+        "3èmes total": "sum",
+        "4eme_filles": "sum",
+        "4emes_garcons": "sum",
+        "4èmes LV1 allemand": "sum",
+        "4èmes LV1 anglais": "sum",
+        "4èmes LV1 autres langues": "sum",
+        "4èmes LV1 espagnol": "sum",
+        "4èmes LV2 allemand": "sum",
+        "4èmes LV2 anglais": "sum",
+        "4èmes LV2 autres langues": "sum",
+        "4èmes LV2 espagnol": "sum",
+        "4èmes LV2 italien": "sum",
+        "4èmes Segpa": "sum",
+        "4èmes ULIS": "sum",
+        "4èmes hors Segpa hors ULIS": "sum",
+        "4èmes total": "sum",
+        "5eme_filles": "sum",
+        "5emes_garcons": "sum",
+        "5èmes LV1 allemand": "sum",
+        "5èmes LV1 anglais": "sum",
+        "5èmes LV1 autres langues": "sum",
+        "5èmes LV1 espagnol": "sum",
+        "5èmes LV2 allemand": "sum",
+        "5èmes LV2 anglais": "sum",
+        "5èmes LV2 autres langues": "sum",
+        "5èmes LV2 espagnol": "sum",
+        "5èmes LV2 italien": "sum",
+        "5èmes Segpa": "sum",
+        "5èmes ULIS": "sum",
+        "5èmes hors Segpa hors ULIS": "sum",
+        "5èmes total": "sum",
+        "6eme_filles": "sum",
+        "6emes_garcons": "sum",
+        "6ème LV2 autres langues": "sum",
+        "6èmes LV1 allemand": "sum",
+        "6èmes LV1 anglais": "sum",
+        "6èmes LV1 autres langues": "sum",
+        "6èmes LV1 espagnol": "sum",
+        "6èmes LV2 allemand": "sum",
+        "6èmes LV2 anglais": "sum",
+        "6èmes LV2 espagnol": "sum",
+        "6èmes LV2 italien": "sum",
+        "6èmes Segpa": "sum",
+        "6èmes ULIS": "sum",
+        "6èmes hors Segpa hors ULIS": "sum",
+        "6èmes total": "sum",
+        "Nombre d'élèves total Segpa": "sum",
+        "Nombre d'élèves total ULIS": "sum",
+        "Nombre d'élèves total hors Segpa hors ULIS": "sum",
+        "REP": "sum",
+        "REP +": "sum",
+        "nombre_eleves_total": "sum"
+      },
+      "selectedComplementaryInformation": [
+        "Dénomination principale",
+        "Patronyme",
+        "Secteur",
+        "UAI",
+        "num_ligne"
+      ],
+      "spatialGranularity": "commune",
+      "temporalGranularity": "year",
+      "thematicScope": [
+        "Well-being > Current Well-being > Education & Skills > Educational outcomes > Attainment > Years of schooling",
+        "Well-being > Current Well-being > Education & Skills > Skills & learning",
+        "Well-being > Resources for Future Well-being > Human Capital > Education & skills stock > Foundational skills"
+      ],
+      "applicableStateIds": [
+        "TRAJ1-S2",
+        "TRAJ1-S3",
+        "TRAJ1-S4",
+        "TRAJ1-S5"
+      ]
+    },
+    {
+      "candidateId": "CDS_POP1B_POPULATION_PAR_SEXE_ET_AGE_EFA4A2305BFD",
+      "candidateName": "POP1B - Population par sexe et âge",
+      "formulaTableName": "population_par_age_sexe",
+      "formulaTableAliases": [
+        "population_par_age_sexe"
+      ],
+      "attributePropertyMap": {
+        "CODGEO": {
+          "dataName": "CODGEO",
+          "dataDescription": "Geographic identifier code for the commune (INSEE commune code).",
+          "dataType": "integer",
+          "spatialLevel": "commune"
+        },
+        "AGED100": {
+          "dataName": "AGED100",
+          "dataDescription": "Age of individuals in years (detailed age, with a 100+ class when applicable).",
+          "dataType": "integer",
+          "granularity": null,
+          "theme": {
+            "themeName": "Well-being > Resources for Future Well-being > Human Capital > Health stock > Longevity",
+            "themeDescription": "Well-being > Resources for Future Well-being > Human Capital > Health stock > Longevity"
+          }
+        },
+        "NB": {
+          "dataName": [
+            "NB"
+          ],
+          "dataDescription": "Population count (number of people) for the given geographic unit, sex and age.",
+          "dataType": "double",
+          "indicatorType": "Quantitative",
+          "theme": {
+            "themeName": "Well-being > Resources for Future Well-being > Human Capital > Health stock > Longevity",
+            "themeDescription": "Well-being > Resources for Future Well-being > Human Capital > Health stock > Longevity"
+          }
+        },
+        "Year": {
+          "dataName": "Year",
+          "dataDescription": "Reference year of the census data.",
+          "dataType": "integer",
+          "temporalLevel": "year"
+        }
+      },
+      "dimensionColumns": [
+        "CODGEO",
+        "Year"
+      ],
+      "spatialParentMaps": {
+        "departement": {
+          "40001": "40",
+          "40002": "40",
+          "40003": "40",
+          "40004": "40",
+          "40005": "40",
+          "40006": "40",
+          "40007": "40",
+          "40008": "40",
+          "40011": "40",
+          "40012": "40",
+          "40013": "40",
+          "40014": "40",
+          "40015": "40",
+          "40016": "40",
+          "40017": "40",
+          "40018": "40",
+          "40019": "40",
+          "40020": "40",
+          "40021": "40",
+          "40022": "40",
+          "40023": "40",
+          "40024": "40",
+          "40025": "40",
+          "40026": "40",
+          "40027": "40",
+          "40028": "40",
+          "40029": "40",
+          "40030": "40",
+          "40031": "40",
+          "40032": "40",
+          "40033": "40",
+          "40034": "40",
+          "40035": "40",
+          "40036": "40",
+          "40037": "40",
+          "40038": "40",
+          "40039": "40",
+          "40040": "40",
+          "40041": "40",
+          "40042": "40",
+          "40043": "40",
+          "40044": "40",
+          "40046": "40",
+          "40047": "40",
+          "40049": "40",
+          "40050": "40",
+          "40051": "40",
+          "40052": "40",
+          "40053": "40",
+          "40054": "40",
+          "40055": "40",
+          "40056": "40",
+          "40057": "40",
+          "40058": "40",
+          "40059": "40",
+          "40060": "40",
+          "40061": "40",
+          "40062": "40",
+          "40063": "40",
+          "40064": "40",
+          "40065": "40",
+          "40066": "40",
+          "40067": "40",
+          "40068": "40",
+          "40069": "40",
+          "40070": "40",
+          "40071": "40",
+          "40072": "40",
+          "40073": "40",
+          "40074": "40",
+          "40075": "40",
+          "40076": "40",
+          "40077": "40",
+          "40078": "40",
+          "40079": "40",
+          "40080": "40",
+          "40081": "40",
+          "40082": "40",
+          "40083": "40",
+          "40084": "40",
+          "40085": "40",
+          "40086": "40",
+          "40087": "40",
+          "40088": "40",
+          "40089": "40",
+          "40090": "40",
+          "40091": "40",
+          "40092": "40",
+          "40093": "40",
+          "40094": "40",
+          "40095": "40",
+          "40096": "40",
+          "40097": "40",
+          "40098": "40",
+          "40099": "40",
+          "40100": "40",
+          "40101": "40",
+          "40102": "40",
+          "40103": "40",
+          "40104": "40",
+          "40105": "40",
+          "40106": "40",
+          "40108": "40",
+          "40109": "40",
+          "40110": "40",
+          "40111": "40",
+          "40112": "40",
+          "40113": "40",
+          "40114": "40",
+          "40115": "40",
+          "40116": "40",
+          "40117": "40",
+          "40118": "40",
+          "40119": "40",
+          "40120": "40",
+          "40121": "40",
+          "40122": "40",
+          "40123": "40",
+          "40124": "40",
+          "40125": "40",
+          "40126": "40",
+          "40127": "40",
+          "40128": "40",
+          "40129": "40",
+          "40130": "40",
+          "40131": "40",
+          "40132": "40",
+          "40133": "40",
+          "40134": "40",
+          "40135": "40",
+          "40136": "40",
+          "40137": "40",
+          "40138": "40",
+          "40139": "40",
+          "40140": "40",
+          "40141": "40",
+          "40142": "40",
+          "40143": "40",
+          "40144": "40",
+          "40145": "40",
+          "40146": "40",
+          "40147": "40",
+          "40148": "40",
+          "40149": "40",
+          "40150": "40",
+          "40151": "40",
+          "40152": "40",
+          "40153": "40",
+          "40154": "40",
+          "40155": "40",
+          "40156": "40",
+          "40157": "40",
+          "40158": "40",
+          "40159": "40",
+          "40160": "40",
+          "40161": "40",
+          "40162": "40",
+          "40163": "40",
+          "40164": "40",
+          "40165": "40",
+          "40166": "40",
+          "40167": "40",
+          "40168": "40",
+          "40169": "40",
+          "40170": "40",
+          "40171": "40",
+          "40172": "40",
+          "40173": "40",
+          "40174": "40",
+          "40175": "40",
+          "40176": "40",
+          "40177": "40",
+          "40178": "40",
+          "40179": "40",
+          "40180": "40",
+          "40181": "40",
+          "40182": "40",
+          "40183": "40",
+          "40184": "40",
+          "40185": "40",
+          "40186": "40",
+          "40187": "40",
+          "40188": "40",
+          "40189": "40",
+          "40190": "40",
+          "40191": "40",
+          "40192": "40",
+          "40193": "40",
+          "40194": "40",
+          "40195": "40",
+          "40196": "40",
+          "40197": "40",
+          "40198": "40",
+          "40199": "40",
+          "40200": "40",
+          "40201": "40",
+          "40202": "40",
+          "40203": "40",
+          "40204": "40",
+          "40205": "40",
+          "40206": "40",
+          "40207": "40",
+          "40208": "40",
+          "40209": "40",
+          "40210": "40",
+          "40211": "40",
+          "40212": "40",
+          "40213": "40",
+          "40214": "40",
+          "40215": "40",
+          "40216": "40",
+          "40217": "40",
+          "40218": "40",
+          "40219": "40",
+          "40220": "40",
+          "40221": "40",
+          "40222": "40",
+          "40223": "40",
+          "40224": "40",
+          "40225": "40",
+          "40226": "40",
+          "40227": "40",
+          "40228": "40",
+          "40229": "40",
+          "40230": "40",
+          "40231": "40",
+          "40232": "40",
+          "40233": "40",
+          "40234": "40",
+          "40235": "40",
+          "40236": "40",
+          "40237": "40",
+          "40238": "40",
+          "40239": "40",
+          "40240": "40",
+          "40242": "40",
+          "40243": "40",
+          "40244": "40",
+          "40245": "40",
+          "40246": "40",
+          "40247": "40",
+          "40248": "40",
+          "40249": "40",
+          "40250": "40",
+          "40251": "40",
+          "40252": "40",
+          "40253": "40",
+          "40254": "40",
+          "40255": "40",
+          "40256": "40",
+          "40257": "40",
+          "40258": "40",
+          "40259": "40",
+          "40260": "40",
+          "40261": "40",
+          "40262": "40",
+          "40263": "40",
+          "40264": "40",
+          "40265": "40",
+          "40266": "40",
+          "40267": "40",
+          "40268": "40",
+          "40269": "40",
+          "40270": "40",
+          "40271": "40",
+          "40272": "40",
+          "40273": "40",
+          "40274": "40",
+          "40275": "40",
+          "40276": "40",
+          "40277": "40",
+          "40278": "40",
+          "40279": "40",
+          "40280": "40",
+          "40281": "40",
+          "40282": "40",
+          "40283": "40",
+          "40284": "40",
+          "40285": "40",
+          "40286": "40",
+          "40287": "40",
+          "40288": "40",
+          "40289": "40",
+          "40290": "40",
+          "40291": "40",
+          "40292": "40",
+          "40293": "40",
+          "40294": "40",
+          "40295": "40",
+          "40296": "40",
+          "40297": "40",
+          "40298": "40",
+          "40299": "40",
+          "40300": "40",
+          "40301": "40",
+          "40303": "40",
+          "40304": "40",
+          "40305": "40",
+          "40306": "40",
+          "40307": "40",
+          "40308": "40",
+          "40309": "40",
+          "40310": "40",
+          "40311": "40",
+          "40312": "40",
+          "40313": "40",
+          "40314": "40",
+          "40315": "40",
+          "40316": "40",
+          "40317": "40",
+          "40318": "40",
+          "40319": "40",
+          "40320": "40",
+          "40321": "40",
+          "40322": "40",
+          "40323": "40",
+          "40324": "40",
+          "40325": "40",
+          "40326": "40",
+          "40327": "40",
+          "40328": "40",
+          "40329": "40",
+          "40330": "40",
+          "40331": "40",
+          "40332": "40",
+          "40333": "40",
+          "40334": "40"
+        },
+        "academie": {
+          "40001": "04",
+          "40002": "04",
+          "40003": "04",
+          "40004": "04",
+          "40005": "04",
+          "40006": "04",
+          "40007": "04",
+          "40008": "04",
+          "40011": "04",
+          "40012": "04",
+          "40013": "04",
+          "40014": "04",
+          "40015": "04",
+          "40016": "04",
+          "40017": "04",
+          "40018": "04",
+          "40019": "04",
+          "40020": "04",
+          "40021": "04",
+          "40022": "04",
+          "40023": "04",
+          "40024": "04",
+          "40025": "04",
+          "40026": "04",
+          "40027": "04",
+          "40028": "04",
+          "40029": "04",
+          "40030": "04",
+          "40031": "04",
+          "40032": "04",
+          "40033": "04",
+          "40034": "04",
+          "40035": "04",
+          "40036": "04",
+          "40037": "04",
+          "40038": "04",
+          "40039": "04",
+          "40040": "04",
+          "40041": "04",
+          "40042": "04",
+          "40043": "04",
+          "40044": "04",
+          "40046": "04",
+          "40047": "04",
+          "40049": "04",
+          "40050": "04",
+          "40051": "04",
+          "40052": "04",
+          "40053": "04",
+          "40054": "04",
+          "40055": "04",
+          "40056": "04",
+          "40057": "04",
+          "40058": "04",
+          "40059": "04",
+          "40060": "04",
+          "40061": "04",
+          "40062": "04",
+          "40063": "04",
+          "40064": "04",
+          "40065": "04",
+          "40066": "04",
+          "40067": "04",
+          "40068": "04",
+          "40069": "04",
+          "40070": "04",
+          "40071": "04",
+          "40072": "04",
+          "40073": "04",
+          "40074": "04",
+          "40075": "04",
+          "40076": "04",
+          "40077": "04",
+          "40078": "04",
+          "40079": "04",
+          "40080": "04",
+          "40081": "04",
+          "40082": "04",
+          "40083": "04",
+          "40084": "04",
+          "40085": "04",
+          "40086": "04",
+          "40087": "04",
+          "40088": "04",
+          "40089": "04",
+          "40090": "04",
+          "40091": "04",
+          "40092": "04",
+          "40093": "04",
+          "40094": "04",
+          "40095": "04",
+          "40096": "04",
+          "40097": "04",
+          "40098": "04",
+          "40099": "04",
+          "40100": "04",
+          "40101": "04",
+          "40102": "04",
+          "40103": "04",
+          "40104": "04",
+          "40105": "04",
+          "40106": "04",
+          "40108": "04",
+          "40109": "04",
+          "40110": "04",
+          "40111": "04",
+          "40112": "04",
+          "40113": "04",
+          "40114": "04",
+          "40115": "04",
+          "40116": "04",
+          "40117": "04",
+          "40118": "04",
+          "40119": "04",
+          "40120": "04",
+          "40121": "04",
+          "40122": "04",
+          "40123": "04",
+          "40124": "04",
+          "40125": "04",
+          "40126": "04",
+          "40127": "04",
+          "40128": "04",
+          "40129": "04",
+          "40130": "04",
+          "40131": "04",
+          "40132": "04",
+          "40133": "04",
+          "40134": "04",
+          "40135": "04",
+          "40136": "04",
+          "40137": "04",
+          "40138": "04",
+          "40139": "04",
+          "40140": "04",
+          "40141": "04",
+          "40142": "04",
+          "40143": "04",
+          "40144": "04",
+          "40145": "04",
+          "40146": "04",
+          "40147": "04",
+          "40148": "04",
+          "40149": "04",
+          "40150": "04",
+          "40151": "04",
+          "40152": "04",
+          "40153": "04",
+          "40154": "04",
+          "40155": "04",
+          "40156": "04",
+          "40157": "04",
+          "40158": "04",
+          "40159": "04",
+          "40160": "04",
+          "40161": "04",
+          "40162": "04",
+          "40163": "04",
+          "40164": "04",
+          "40165": "04",
+          "40166": "04",
+          "40167": "04",
+          "40168": "04",
+          "40169": "04",
+          "40170": "04",
+          "40171": "04",
+          "40172": "04",
+          "40173": "04",
+          "40174": "04",
+          "40175": "04",
+          "40176": "04",
+          "40177": "04",
+          "40178": "04",
+          "40179": "04",
+          "40180": "04",
+          "40181": "04",
+          "40182": "04",
+          "40183": "04",
+          "40184": "04",
+          "40185": "04",
+          "40186": "04",
+          "40187": "04",
+          "40188": "04",
+          "40189": "04",
+          "40190": "04",
+          "40191": "04",
+          "40192": "04",
+          "40193": "04",
+          "40194": "04",
+          "40195": "04",
+          "40196": "04",
+          "40197": "04",
+          "40198": "04",
+          "40199": "04",
+          "40200": "04",
+          "40201": "04",
+          "40202": "04",
+          "40203": "04",
+          "40204": "04",
+          "40205": "04",
+          "40206": "04",
+          "40207": "04",
+          "40208": "04",
+          "40209": "04",
+          "40210": "04",
+          "40211": "04",
+          "40212": "04",
+          "40213": "04",
+          "40214": "04",
+          "40215": "04",
+          "40216": "04",
+          "40217": "04",
+          "40218": "04",
+          "40219": "04",
+          "40220": "04",
+          "40221": "04",
+          "40222": "04",
+          "40223": "04",
+          "40224": "04",
+          "40225": "04",
+          "40226": "04",
+          "40227": "04",
+          "40228": "04",
+          "40229": "04",
+          "40230": "04",
+          "40231": "04",
+          "40232": "04",
+          "40233": "04",
+          "40234": "04",
+          "40235": "04",
+          "40236": "04",
+          "40237": "04",
+          "40238": "04",
+          "40239": "04",
+          "40240": "04",
+          "40242": "04",
+          "40243": "04",
+          "40244": "04",
+          "40245": "04",
+          "40246": "04",
+          "40247": "04",
+          "40248": "04",
+          "40249": "04",
+          "40250": "04",
+          "40251": "04",
+          "40252": "04",
+          "40253": "04",
+          "40254": "04",
+          "40255": "04",
+          "40256": "04",
+          "40257": "04",
+          "40258": "04",
+          "40259": "04",
+          "40260": "04",
+          "40261": "04",
+          "40262": "04",
+          "40263": "04",
+          "40264": "04",
+          "40265": "04",
+          "40266": "04",
+          "40267": "04",
+          "40268": "04",
+          "40269": "04",
+          "40270": "04",
+          "40271": "04",
+          "40272": "04",
+          "40273": "04",
+          "40274": "04",
+          "40275": "04",
+          "40276": "04",
+          "40277": "04",
+          "40278": "04",
+          "40279": "04",
+          "40280": "04",
+          "40281": "04",
+          "40282": "04",
+          "40283": "04",
+          "40284": "04",
+          "40285": "04",
+          "40286": "04",
+          "40287": "04",
+          "40288": "04",
+          "40289": "04",
+          "40290": "04",
+          "40291": "04",
+          "40292": "04",
+          "40293": "04",
+          "40294": "04",
+          "40295": "04",
+          "40296": "04",
+          "40297": "04",
+          "40298": "04",
+          "40299": "04",
+          "40300": "04",
+          "40301": "04",
+          "40303": "04",
+          "40304": "04",
+          "40305": "04",
+          "40306": "04",
+          "40307": "04",
+          "40308": "04",
+          "40309": "04",
+          "40310": "04",
+          "40311": "04",
+          "40312": "04",
+          "40313": "04",
+          "40314": "04",
+          "40315": "04",
+          "40316": "04",
+          "40317": "04",
+          "40318": "04",
+          "40319": "04",
+          "40320": "04",
+          "40321": "04",
+          "40322": "04",
+          "40323": "04",
+          "40324": "04",
+          "40325": "04",
+          "40326": "04",
+          "40327": "04",
+          "40328": "04",
+          "40329": "04",
+          "40330": "04",
+          "40331": "04",
+          "40332": "04",
+          "40333": "04",
+          "40334": "04"
+        },
+        "region": {
+          "40001": "75",
+          "40002": "75",
+          "40003": "75",
+          "40004": "75",
+          "40005": "75",
+          "40006": "75",
+          "40007": "75",
+          "40008": "75",
+          "40011": "75",
+          "40012": "75",
+          "40013": "75",
+          "40014": "75",
+          "40015": "75",
+          "40016": "75",
+          "40017": "75",
+          "40018": "75",
+          "40019": "75",
+          "40020": "75",
+          "40021": "75",
+          "40022": "75",
+          "40023": "75",
+          "40024": "75",
+          "40025": "75",
+          "40026": "75",
+          "40027": "75",
+          "40028": "75",
+          "40029": "75",
+          "40030": "75",
+          "40031": "75",
+          "40032": "75",
+          "40033": "75",
+          "40034": "75",
+          "40035": "75",
+          "40036": "75",
+          "40037": "75",
+          "40038": "75",
+          "40039": "75",
+          "40040": "75",
+          "40041": "75",
+          "40042": "75",
+          "40043": "75",
+          "40044": "75",
+          "40046": "75",
+          "40047": "75",
+          "40049": "75",
+          "40050": "75",
+          "40051": "75",
+          "40052": "75",
+          "40053": "75",
+          "40054": "75",
+          "40055": "75",
+          "40056": "75",
+          "40057": "75",
+          "40058": "75",
+          "40059": "75",
+          "40060": "75",
+          "40061": "75",
+          "40062": "75",
+          "40063": "75",
+          "40064": "75",
+          "40065": "75",
+          "40066": "75",
+          "40067": "75",
+          "40068": "75",
+          "40069": "75",
+          "40070": "75",
+          "40071": "75",
+          "40072": "75",
+          "40073": "75",
+          "40074": "75",
+          "40075": "75",
+          "40076": "75",
+          "40077": "75",
+          "40078": "75",
+          "40079": "75",
+          "40080": "75",
+          "40081": "75",
+          "40082": "75",
+          "40083": "75",
+          "40084": "75",
+          "40085": "75",
+          "40086": "75",
+          "40087": "75",
+          "40088": "75",
+          "40089": "75",
+          "40090": "75",
+          "40091": "75",
+          "40092": "75",
+          "40093": "75",
+          "40094": "75",
+          "40095": "75",
+          "40096": "75",
+          "40097": "75",
+          "40098": "75",
+          "40099": "75",
+          "40100": "75",
+          "40101": "75",
+          "40102": "75",
+          "40103": "75",
+          "40104": "75",
+          "40105": "75",
+          "40106": "75",
+          "40108": "75",
+          "40109": "75",
+          "40110": "75",
+          "40111": "75",
+          "40112": "75",
+          "40113": "75",
+          "40114": "75",
+          "40115": "75",
+          "40116": "75",
+          "40117": "75",
+          "40118": "75",
+          "40119": "75",
+          "40120": "75",
+          "40121": "75",
+          "40122": "75",
+          "40123": "75",
+          "40124": "75",
+          "40125": "75",
+          "40126": "75",
+          "40127": "75",
+          "40128": "75",
+          "40129": "75",
+          "40130": "75",
+          "40131": "75",
+          "40132": "75",
+          "40133": "75",
+          "40134": "75",
+          "40135": "75",
+          "40136": "75",
+          "40137": "75",
+          "40138": "75",
+          "40139": "75",
+          "40140": "75",
+          "40141": "75",
+          "40142": "75",
+          "40143": "75",
+          "40144": "75",
+          "40145": "75",
+          "40146": "75",
+          "40147": "75",
+          "40148": "75",
+          "40149": "75",
+          "40150": "75",
+          "40151": "75",
+          "40152": "75",
+          "40153": "75",
+          "40154": "75",
+          "40155": "75",
+          "40156": "75",
+          "40157": "75",
+          "40158": "75",
+          "40159": "75",
+          "40160": "75",
+          "40161": "75",
+          "40162": "75",
+          "40163": "75",
+          "40164": "75",
+          "40165": "75",
+          "40166": "75",
+          "40167": "75",
+          "40168": "75",
+          "40169": "75",
+          "40170": "75",
+          "40171": "75",
+          "40172": "75",
+          "40173": "75",
+          "40174": "75",
+          "40175": "75",
+          "40176": "75",
+          "40177": "75",
+          "40178": "75",
+          "40179": "75",
+          "40180": "75",
+          "40181": "75",
+          "40182": "75",
+          "40183": "75",
+          "40184": "75",
+          "40185": "75",
+          "40186": "75",
+          "40187": "75",
+          "40188": "75",
+          "40189": "75",
+          "40190": "75",
+          "40191": "75",
+          "40192": "75",
+          "40193": "75",
+          "40194": "75",
+          "40195": "75",
+          "40196": "75",
+          "40197": "75",
+          "40198": "75",
+          "40199": "75",
+          "40200": "75",
+          "40201": "75",
+          "40202": "75",
+          "40203": "75",
+          "40204": "75",
+          "40205": "75",
+          "40206": "75",
+          "40207": "75",
+          "40208": "75",
+          "40209": "75",
+          "40210": "75",
+          "40211": "75",
+          "40212": "75",
+          "40213": "75",
+          "40214": "75",
+          "40215": "75",
+          "40216": "75",
+          "40217": "75",
+          "40218": "75",
+          "40219": "75",
+          "40220": "75",
+          "40221": "75",
+          "40222": "75",
+          "40223": "75",
+          "40224": "75",
+          "40225": "75",
+          "40226": "75",
+          "40227": "75",
+          "40228": "75",
+          "40229": "75",
+          "40230": "75",
+          "40231": "75",
+          "40232": "75",
+          "40233": "75",
+          "40234": "75",
+          "40235": "75",
+          "40236": "75",
+          "40237": "75",
+          "40238": "75",
+          "40239": "75",
+          "40240": "75",
+          "40242": "75",
+          "40243": "75",
+          "40244": "75",
+          "40245": "75",
+          "40246": "75",
+          "40247": "75",
+          "40248": "75",
+          "40249": "75",
+          "40250": "75",
+          "40251": "75",
+          "40252": "75",
+          "40253": "75",
+          "40254": "75",
+          "40255": "75",
+          "40256": "75",
+          "40257": "75",
+          "40258": "75",
+          "40259": "75",
+          "40260": "75",
+          "40261": "75",
+          "40262": "75",
+          "40263": "75",
+          "40264": "75",
+          "40265": "75",
+          "40266": "75",
+          "40267": "75",
+          "40268": "75",
+          "40269": "75",
+          "40270": "75",
+          "40271": "75",
+          "40272": "75",
+          "40273": "75",
+          "40274": "75",
+          "40275": "75",
+          "40276": "75",
+          "40277": "75",
+          "40278": "75",
+          "40279": "75",
+          "40280": "75",
+          "40281": "75",
+          "40282": "75",
+          "40283": "75",
+          "40284": "75",
+          "40285": "75",
+          "40286": "75",
+          "40287": "75",
+          "40288": "75",
+          "40289": "75",
+          "40290": "75",
+          "40291": "75",
+          "40292": "75",
+          "40293": "75",
+          "40294": "75",
+          "40295": "75",
+          "40296": "75",
+          "40297": "75",
+          "40298": "75",
+          "40299": "75",
+          "40300": "75",
+          "40301": "75",
+          "40303": "75",
+          "40304": "75",
+          "40305": "75",
+          "40306": "75",
+          "40307": "75",
+          "40308": "75",
+          "40309": "75",
+          "40310": "75",
+          "40311": "75",
+          "40312": "75",
+          "40313": "75",
+          "40314": "75",
+          "40315": "75",
+          "40316": "75",
+          "40317": "75",
+          "40318": "75",
+          "40319": "75",
+          "40320": "75",
+          "40321": "75",
+          "40322": "75",
+          "40323": "75",
+          "40324": "75",
+          "40325": "75",
+          "40326": "75",
+          "40327": "75",
+          "40328": "75",
+          "40329": "75",
+          "40330": "75",
+          "40331": "75",
+          "40332": "75",
+          "40333": "75",
+          "40334": "75"
+        },
+        "arrondissement_departemental": {
+          "40001": "402",
+          "40002": "401",
+          "40003": "401",
+          "40004": "401",
+          "40005": "402",
+          "40006": "402",
+          "40007": "401",
+          "40008": "402",
+          "40011": "401",
+          "40012": "402",
+          "40013": "402",
+          "40014": "402",
+          "40015": "402",
+          "40016": "402",
+          "40017": "402",
+          "40018": "401",
+          "40019": "402",
+          "40020": "402",
+          "40021": "401",
+          "40022": "402",
+          "40023": "401",
+          "40024": "402",
+          "40025": "402",
+          "40026": "402",
+          "40027": "401",
+          "40028": "401",
+          "40029": "402",
+          "40030": "402",
+          "40031": "401",
+          "40032": "402",
+          "40033": "402",
+          "40034": "401",
+          "40035": "401",
+          "40036": "401",
+          "40037": "402",
+          "40038": "401",
+          "40039": "402",
+          "40040": "401",
+          "40041": "401",
+          "40042": "401",
+          "40043": "402",
+          "40044": "401",
+          "40046": "402",
+          "40047": "401",
+          "40049": "402",
+          "40050": "402",
+          "40051": "402",
+          "40052": "402",
+          "40053": "402",
+          "40054": "401",
+          "40055": "402",
+          "40056": "402",
+          "40057": "402",
+          "40058": "402",
+          "40059": "401",
+          "40060": "402",
+          "40061": "402",
+          "40062": "402",
+          "40063": "401",
+          "40064": "402",
+          "40065": "401",
+          "40066": "401",
+          "40067": "401",
+          "40068": "401",
+          "40069": "401",
+          "40070": "402",
+          "40071": "401",
+          "40072": "402",
+          "40073": "402",
+          "40074": "401",
+          "40075": "401",
+          "40076": "402",
+          "40077": "401",
+          "40078": "401",
+          "40079": "402",
+          "40080": "402",
+          "40081": "402",
+          "40082": "402",
+          "40083": "402",
+          "40084": "401",
+          "40085": "402",
+          "40086": "402",
+          "40087": "402",
+          "40088": "401",
+          "40089": "401",
+          "40090": "401",
+          "40091": "402",
+          "40092": "402",
+          "40093": "402",
+          "40094": "402",
+          "40095": "401",
+          "40096": "402",
+          "40097": "402",
+          "40098": "402",
+          "40099": "402",
+          "40100": "402",
+          "40101": "401",
+          "40102": "402",
+          "40103": "402",
+          "40104": "401",
+          "40105": "402",
+          "40106": "401",
+          "40108": "402",
+          "40109": "401",
+          "40110": "402",
+          "40111": "402",
+          "40112": "401",
+          "40113": "401",
+          "40114": "401",
+          "40115": "401",
+          "40116": "401",
+          "40117": "402",
+          "40118": "401",
+          "40119": "402",
+          "40120": "401",
+          "40121": "401",
+          "40122": "402",
+          "40123": "401",
+          "40124": "402",
+          "40125": "401",
+          "40126": "401",
+          "40127": "402",
+          "40128": "402",
+          "40129": "401",
+          "40130": "402",
+          "40131": "402",
+          "40132": "401",
+          "40133": "401",
+          "40134": "402",
+          "40135": "402",
+          "40136": "402",
+          "40137": "402",
+          "40138": "402",
+          "40139": "402",
+          "40140": "402",
+          "40141": "401",
+          "40142": "401",
+          "40143": "401",
+          "40144": "401",
+          "40145": "402",
+          "40146": "402",
+          "40147": "401",
+          "40148": "402",
+          "40149": "402",
+          "40150": "401",
+          "40151": "401",
+          "40152": "402",
+          "40153": "401",
+          "40154": "401",
+          "40155": "401",
+          "40156": "402",
+          "40157": "401",
+          "40158": "402",
+          "40159": "401",
+          "40160": "401",
+          "40161": "402",
+          "40162": "402",
+          "40163": "402",
+          "40164": "402",
+          "40165": "402",
+          "40166": "402",
+          "40167": "402",
+          "40168": "401",
+          "40169": "402",
+          "40170": "402",
+          "40171": "402",
+          "40172": "402",
+          "40173": "401",
+          "40174": "402",
+          "40175": "402",
+          "40176": "402",
+          "40177": "401",
+          "40178": "402",
+          "40179": "401",
+          "40180": "401",
+          "40181": "401",
+          "40182": "402",
+          "40183": "401",
+          "40184": "402",
+          "40185": "402",
+          "40186": "401",
+          "40187": "401",
+          "40188": "402",
+          "40189": "402",
+          "40190": "402",
+          "40191": "402",
+          "40192": "402",
+          "40193": "402",
+          "40194": "401",
+          "40195": "402",
+          "40196": "402",
+          "40197": "402",
+          "40198": "402",
+          "40199": "401",
+          "40200": "402",
+          "40201": "401",
+          "40202": "401",
+          "40203": "401",
+          "40204": "401",
+          "40205": "401",
+          "40206": "401",
+          "40207": "401",
+          "40208": "401",
+          "40209": "401",
+          "40210": "402",
+          "40211": "401",
+          "40212": "401",
+          "40213": "401",
+          "40214": "401",
+          "40215": "402",
+          "40216": "401",
+          "40217": "402",
+          "40218": "402",
+          "40219": "402",
+          "40220": "402",
+          "40221": "402",
+          "40222": "401",
+          "40223": "402",
+          "40224": "401",
+          "40225": "402",
+          "40226": "402",
+          "40227": "402",
+          "40228": "401",
+          "40229": "402",
+          "40230": "401",
+          "40231": "401",
+          "40232": "402",
+          "40233": "401",
+          "40234": "402",
+          "40235": "401",
+          "40236": "401",
+          "40237": "401",
+          "40238": "402",
+          "40239": "402",
+          "40240": "402",
+          "40242": "402",
+          "40243": "401",
+          "40244": "401",
+          "40245": "402",
+          "40246": "402",
+          "40247": "402",
+          "40248": "401",
+          "40249": "401",
+          "40250": "402",
+          "40251": "401",
+          "40252": "402",
+          "40253": "402",
+          "40254": "401",
+          "40255": "402",
+          "40256": "401",
+          "40257": "402",
+          "40258": "402",
+          "40259": "402",
+          "40260": "401",
+          "40261": "401",
+          "40262": "402",
+          "40263": "401",
+          "40264": "401",
+          "40265": "402",
+          "40266": "401",
+          "40267": "402",
+          "40268": "401",
+          "40269": "401",
+          "40270": "402",
+          "40271": "401",
+          "40272": "401",
+          "40273": "401",
+          "40274": "402",
+          "40275": "402",
+          "40276": "401",
+          "40277": "401",
+          "40278": "402",
+          "40279": "401",
+          "40280": "402",
+          "40281": "402",
+          "40282": "402",
+          "40283": "401",
+          "40284": "401",
+          "40285": "401",
+          "40286": "402",
+          "40287": "402",
+          "40288": "402",
+          "40289": "402",
+          "40290": "402",
+          "40291": "401",
+          "40292": "401",
+          "40293": "401",
+          "40294": "401",
+          "40295": "402",
+          "40296": "401",
+          "40297": "402",
+          "40298": "402",
+          "40299": "402",
+          "40300": "401",
+          "40301": "401",
+          "40303": "402",
+          "40304": "401",
+          "40305": "402",
+          "40306": "401",
+          "40307": "402",
+          "40308": "401",
+          "40309": "401",
+          "40310": "401",
+          "40311": "401",
+          "40312": "401",
+          "40313": "401",
+          "40314": "401",
+          "40315": "401",
+          "40316": "401",
+          "40317": "401",
+          "40318": "401",
+          "40319": "402",
+          "40320": "402",
+          "40321": "402",
+          "40322": "401",
+          "40323": "402",
+          "40324": "401",
+          "40325": "402",
+          "40326": "401",
+          "40327": "402",
+          "40328": "401",
+          "40329": "402",
+          "40330": "401",
+          "40331": "402",
+          "40332": "402",
+          "40333": "402",
+          "40334": "401"
+        },
+        "epci": {
+          "40001": "200030435",
+          "40002": "244000881",
+          "40003": "244000675",
+          "40004": "244000865",
+          "40005": "200069649",
+          "40006": "244000691",
+          "40007": "244000881",
+          "40008": "200069656",
+          "40011": "244000881",
+          "40012": "244000824",
+          "40013": "244000774",
+          "40014": "200035541",
+          "40015": "200035541",
+          "40016": "200069649",
+          "40017": "200069649",
+          "40018": "244000766",
+          "40019": "244000543",
+          "40020": "200069649",
+          "40021": "244000865",
+          "40022": "200030435",
+          "40023": "200069631",
+          "40024": "200069649",
+          "40025": "244000824",
+          "40026": "200069649",
+          "40027": "244000881",
+          "40028": "244000881",
+          "40029": "200069649",
+          "40030": "200035541",
+          "40031": "244000766",
+          "40032": "200069656",
+          "40033": "200069656",
+          "40034": "200069417",
+          "40035": "244000675",
+          "40036": "244000865",
+          "40037": "244000808",
+          "40038": "200069631",
+          "40039": "200035541",
+          "40040": "244000766",
+          "40041": "244000881",
+          "40042": "244000659",
+          "40043": "244000543",
+          "40044": "244000659",
+          "40046": "244000873",
+          "40047": "244000881",
+          "40049": "244000824",
+          "40050": "244000808",
+          "40051": "244000808",
+          "40052": "244000774",
+          "40053": "200035541",
+          "40054": "244000881",
+          "40055": "244000808",
+          "40056": "200069656",
+          "40057": "200030435",
+          "40058": "200035541",
+          "40059": "200069417",
+          "40060": "200069656",
+          "40061": "244000808",
+          "40062": "244000808",
+          "40063": "244000675",
+          "40064": "200069656",
+          "40065": "244000865",
+          "40066": "244000766",
+          "40067": "244000766",
+          "40068": "200069631",
+          "40069": "244000881",
+          "40070": "244000824",
+          "40071": "244000881",
+          "40072": "200069649",
+          "40073": "200069649",
+          "40074": "244000881",
+          "40075": "244000857",
+          "40076": "200069649",
+          "40077": "200069417",
+          "40078": "200069631",
+          "40079": "200069649",
+          "40080": "244000824",
+          "40081": "200069656",
+          "40082": "200030435",
+          "40083": "200069649",
+          "40084": "200069631",
+          "40085": "200069656",
+          "40086": "200069649",
+          "40087": "200035541",
+          "40088": "244000675",
+          "40089": "200069631",
+          "40090": "244000881",
+          "40091": "200030435",
+          "40092": "200069649",
+          "40093": "200035541",
+          "40094": "200069656",
+          "40095": "200069417",
+          "40096": "200035541",
+          "40097": "200030435",
+          "40098": "200069649",
+          "40099": "200069649",
+          "40100": "244000774",
+          "40101": "200069417",
+          "40102": "200035541",
+          "40103": "244000808",
+          "40104": "200069631",
+          "40105": "200069656",
+          "40106": "200069631",
+          "40108": "244000873",
+          "40109": "244000881",
+          "40110": "200069649",
+          "40111": "244000808",
+          "40112": "200069631",
+          "40113": "200069631",
+          "40114": "244000675",
+          "40115": "200069631",
+          "40116": "244000766",
+          "40117": "244000824",
+          "40118": "200069417",
+          "40119": "200069649",
+          "40120": "200069417",
+          "40121": "200069631",
+          "40122": "200069649",
+          "40123": "244000675",
+          "40124": "200035541",
+          "40125": "244000675",
+          "40126": "200069631",
+          "40127": "244000774",
+          "40128": "200069649",
+          "40129": "244000865",
+          "40130": "200069649",
+          "40131": "200035541",
+          "40132": "200069417",
+          "40133": "244000865",
+          "40134": "200069656",
+          "40135": "200069656",
+          "40136": "200069649",
+          "40137": "244000774",
+          "40138": "200069649",
+          "40139": "244000808",
+          "40140": "200035541",
+          "40141": "200069631",
+          "40142": "244000766",
+          "40143": "244000766",
+          "40144": "200069631",
+          "40145": "244000824",
+          "40146": "200030435",
+          "40147": "200069631",
+          "40148": "200069649",
+          "40149": "200035541",
+          "40150": "244000857",
+          "40151": "244000766",
+          "40152": "244000691",
+          "40153": "244000766",
+          "40154": "244000857",
+          "40155": "244000857",
+          "40156": "200069656",
+          "40157": "244000857",
+          "40158": "200035541",
+          "40159": "200069631",
+          "40160": "200069631",
+          "40161": "200035541",
+          "40162": "244000808",
+          "40163": "244000873",
+          "40164": "200035541",
+          "40165": "200069656",
+          "40166": "244000824",
+          "40167": "200069656",
+          "40168": "244000865",
+          "40169": "200035541",
+          "40170": "200069656",
+          "40171": "200069656",
+          "40172": "200069649",
+          "40173": "244000881",
+          "40174": "200069649",
+          "40175": "244000824",
+          "40176": "200035541",
+          "40177": "200069631",
+          "40178": "244000808",
+          "40179": "244000675",
+          "40180": "244000766",
+          "40181": "244000865",
+          "40182": "244000543",
+          "40183": "200069417",
+          "40184": "244000543",
+          "40185": "200069649",
+          "40186": "200069417",
+          "40187": "244000865",
+          "40188": "200069649",
+          "40189": "200069649",
+          "40190": "200069649",
+          "40191": "200069649",
+          "40192": "244000808",
+          "40193": "244000774",
+          "40194": "200069631",
+          "40195": "200069649",
+          "40196": "200069649",
+          "40197": "244000691",
+          "40198": "200069649",
+          "40199": "200069417",
+          "40200": "200069656",
+          "40201": "200069631",
+          "40202": "244000675",
+          "40203": "244000881",
+          "40204": "200069631",
+          "40205": "200069631",
+          "40206": "200069417",
+          "40207": "244000675",
+          "40208": "200069631",
+          "40209": "244000659",
+          "40210": "244000691",
+          "40211": "200069417",
+          "40212": "200069417",
+          "40213": "244000865",
+          "40214": "200069417",
+          "40215": "244000691",
+          "40216": "200069631",
+          "40217": "244000873",
+          "40218": "200035541",
+          "40219": "200069649",
+          "40220": "200069649",
+          "40221": "244000774",
+          "40222": "200069417",
+          "40223": "200069649",
+          "40224": "200069417",
+          "40225": "200069649",
+          "40226": "200069649",
+          "40227": "200069656",
+          "40228": "244000881",
+          "40229": "244000543",
+          "40230": "244000766",
+          "40231": "200069417",
+          "40232": "200069649",
+          "40233": "200069417",
+          "40234": "244000808",
+          "40235": "200069631",
+          "40236": "200069631",
+          "40237": "200069631",
+          "40238": "244000774",
+          "40239": "200069649",
+          "40240": "200030435",
+          "40242": "200035541",
+          "40243": "244000766",
+          "40244": "244000675",
+          "40245": "200035541",
+          "40246": "200069656",
+          "40247": "200030435",
+          "40248": "244000659",
+          "40249": "200069631",
+          "40250": "244000808",
+          "40251": "244000659",
+          "40252": "200069649",
+          "40253": "200069649",
+          "40254": "200069417",
+          "40255": "244000774",
+          "40256": "200069417",
+          "40257": "244000873",
+          "40258": "244000774",
+          "40259": "244000774",
+          "40260": "200069631",
+          "40261": "244000865",
+          "40262": "200035541",
+          "40263": "200069631",
+          "40264": "244000865",
+          "40265": "200035541",
+          "40266": "244000857",
+          "40267": "200035541",
+          "40268": "244000659",
+          "40269": "200069417",
+          "40270": "200030435",
+          "40271": "244000865",
+          "40272": "244000865",
+          "40273": "244000659",
+          "40274": "244000808",
+          "40275": "244000824",
+          "40276": "244000857",
+          "40277": "244000675",
+          "40278": "244000543",
+          "40279": "244000675",
+          "40280": "244000808",
+          "40281": "244000808",
+          "40282": "200069649",
+          "40283": "244000675",
+          "40284": "244000865",
+          "40285": "244000766",
+          "40286": "200069649",
+          "40287": "244000873",
+          "40288": "200035541",
+          "40289": "200069649",
+          "40290": "200030435",
+          "40291": "244000865",
+          "40292": "244000865",
+          "40293": "244000865",
+          "40294": "244000675",
+          "40295": "200069656",
+          "40296": "244000865",
+          "40297": "200069656",
+          "40298": "200069649",
+          "40299": "200069649",
+          "40300": "244000675",
+          "40301": "244000675",
+          "40303": "200069656",
+          "40304": "244000865",
+          "40305": "200069649",
+          "40306": "200069417",
+          "40307": "200069656",
+          "40308": "200069631",
+          "40309": "244000766",
+          "40310": "244000865",
+          "40311": "244000857",
+          "40312": "244000659",
+          "40313": "244000766",
+          "40314": "244000675",
+          "40315": "244000675",
+          "40316": "200069417",
+          "40317": "244000865",
+          "40318": "200069631",
+          "40319": "200069656",
+          "40320": "244000808",
+          "40321": "200069649",
+          "40322": "244000857",
+          "40323": "200069656",
+          "40324": "200069631",
+          "40325": "200030435",
+          "40326": "244000857",
+          "40327": "200035541",
+          "40328": "244000865",
+          "40329": "244000824",
+          "40330": "244000766",
+          "40331": "244000774",
+          "40332": "244000873",
+          "40333": "244000691",
+          "40334": "244000675"
+        },
+        "canton": {
+          "40001": "4001",
+          "40002": "4004",
+          "40003": "4005",
+          "40004": "4009",
+          "40005": "4002",
+          "40006": "4013",
+          "40007": "4004",
+          "40008": "4008",
+          "40011": "4004",
+          "40012": "4001",
+          "40013": "4001",
+          "40014": "4008",
+          "40015": "4008",
+          "40016": "4002",
+          "40017": "4002",
+          "40018": "4013",
+          "40019": "4003",
+          "40020": "4002",
+          "40021": "4009",
+          "40022": "4001",
+          "40023": "4004",
+          "40024": "4002",
+          "40025": "4001",
+          "40026": "4002",
+          "40027": "4004",
+          "40028": "4004",
+          "40029": "4002",
+          "40030": "4008",
+          "40031": "4013",
+          "40032": "4007",
+          "40033": "4008",
+          "40034": "4012",
+          "40035": "4006",
+          "40036": "4014",
+          "40037": "4011",
+          "40038": "4004",
+          "40039": "4008",
+          "40040": "4013",
+          "40041": "4004",
+          "40042": "4015",
+          "40043": "4003",
+          "40044": "4015",
+          "40046": "4007",
+          "40047": "4004",
+          "40049": "4001",
+          "40050": "4010",
+          "40051": "4011",
+          "40052": "4001",
+          "40053": "4008",
+          "40054": "4004",
+          "40055": "4011",
+          "40056": "4008",
+          "40057": "4001",
+          "40058": "4008",
+          "40059": "4012",
+          "40060": "4008",
+          "40061": "4011",
+          "40062": "4010",
+          "40063": "4006",
+          "40064": "4008",
+          "40065": "4014",
+          "40066": "4013",
+          "40067": "4013",
+          "40068": "4004",
+          "40069": "4004",
+          "40070": "4001",
+          "40071": "4004",
+          "40072": "4002",
+          "40073": "4002",
+          "40074": "4004",
+          "40075": "4003",
+          "40076": "4002",
+          "40077": "4012",
+          "40078": "4004",
+          "40079": "4002",
+          "40080": "4001",
+          "40081": "4008",
+          "40082": "4001",
+          "40083": "4002",
+          "40084": "4004",
+          "40085": "4008",
+          "40086": "4002",
+          "40087": "4008",
+          "40088": "4098",
+          "40089": "4004",
+          "40090": "4004",
+          "40091": "4001",
+          "40092": "4002",
+          "40093": "4008",
+          "40094": "4008",
+          "40095": "4012",
+          "40096": "4008",
+          "40097": "4001",
+          "40098": "4002",
+          "40099": "4002",
+          "40100": "4001",
+          "40101": "4012",
+          "40102": "4008",
+          "40103": "4010",
+          "40104": "4004",
+          "40105": "4008",
+          "40106": "4004",
+          "40108": "4007",
+          "40109": "4004",
+          "40110": "4002",
+          "40111": "4010",
+          "40112": "4004",
+          "40113": "4004",
+          "40114": "4005",
+          "40115": "4004",
+          "40116": "4013",
+          "40117": "4001",
+          "40118": "4012",
+          "40119": "4002",
+          "40120": "4012",
+          "40121": "4004",
+          "40122": "4002",
+          "40123": "4005",
+          "40124": "4008",
+          "40125": "4006",
+          "40126": "4004",
+          "40127": "4001",
+          "40128": "4002",
+          "40129": "4014",
+          "40130": "4002",
+          "40131": "4008",
+          "40132": "4012",
+          "40133": "4014",
+          "40134": "4008",
+          "40135": "4008",
+          "40136": "4002",
+          "40137": "4001",
+          "40138": "4002",
+          "40139": "4011",
+          "40140": "4008",
+          "40141": "4004",
+          "40142": "4013",
+          "40143": "4013",
+          "40144": "4004",
+          "40145": "4001",
+          "40146": "4001",
+          "40147": "4004",
+          "40148": "4002",
+          "40149": "4008",
+          "40150": "4003",
+          "40151": "4013",
+          "40152": "4013",
+          "40153": "4013",
+          "40154": "4003",
+          "40155": "4003",
+          "40156": "4007",
+          "40157": "4003",
+          "40158": "4008",
+          "40159": "4004",
+          "40160": "4004",
+          "40161": "4008",
+          "40162": "4010",
+          "40163": "4007",
+          "40164": "4008",
+          "40165": "4008",
+          "40166": "4001",
+          "40167": "4008",
+          "40168": "4009",
+          "40169": "4008",
+          "40170": "4008",
+          "40171": "4007",
+          "40172": "4002",
+          "40173": "4004",
+          "40174": "4002",
+          "40175": "4001",
+          "40176": "4008",
+          "40177": "4004",
+          "40178": "4011",
+          "40179": "4005",
+          "40180": "4013",
+          "40181": "4009",
+          "40182": "4003",
+          "40183": "4012",
+          "40184": "4003",
+          "40185": "4002",
+          "40186": "4012",
+          "40187": "4009",
+          "40188": "4002",
+          "40189": "4002",
+          "40190": "4002",
+          "40191": "4002",
+          "40192": "4099",
+          "40193": "4001",
+          "40194": "4004",
+          "40195": "4002",
+          "40196": "4002",
+          "40197": "4013",
+          "40198": "4002",
+          "40199": "4012",
+          "40200": "4007",
+          "40201": "4004",
+          "40202": "4006",
+          "40203": "4004",
+          "40204": "4004",
+          "40205": "4004",
+          "40206": "4012",
+          "40207": "4006",
+          "40208": "4004",
+          "40209": "4015",
+          "40210": "4013",
+          "40211": "4012",
+          "40212": "4012",
+          "40213": "4014",
+          "40214": "4012",
+          "40215": "4013",
+          "40216": "4004",
+          "40217": "4007",
+          "40218": "4008",
+          "40219": "4002",
+          "40220": "4002",
+          "40221": "4001",
+          "40222": "4012",
+          "40223": "4002",
+          "40224": "4012",
+          "40225": "4002",
+          "40226": "4002",
+          "40227": "4007",
+          "40228": "4004",
+          "40229": "4003",
+          "40230": "4013",
+          "40231": "4012",
+          "40232": "4002",
+          "40233": "4012",
+          "40234": "4010",
+          "40235": "4004",
+          "40236": "4004",
+          "40237": "4004",
+          "40238": "4001",
+          "40239": "4002",
+          "40240": "4001",
+          "40242": "4008",
+          "40243": "4013",
+          "40244": "4005",
+          "40245": "4008",
+          "40246": "4008",
+          "40247": "4001",
+          "40248": "4015",
+          "40249": "4004",
+          "40250": "4010",
+          "40251": "4015",
+          "40252": "4002",
+          "40253": "4002",
+          "40254": "4012",
+          "40255": "4001",
+          "40256": "4012",
+          "40257": "4007",
+          "40258": "4001",
+          "40259": "4001",
+          "40260": "4004",
+          "40261": "4009",
+          "40262": "4008",
+          "40263": "4004",
+          "40264": "4014",
+          "40265": "4008",
+          "40266": "4003",
+          "40267": "4008",
+          "40268": "4015",
+          "40269": "4012",
+          "40270": "4001",
+          "40271": "4014",
+          "40272": "4014",
+          "40273": "4015",
+          "40274": "4010",
+          "40275": "4001",
+          "40276": "4003",
+          "40277": "4006",
+          "40278": "4003",
+          "40279": "4005",
+          "40280": "4011",
+          "40281": "4011",
+          "40282": "4002",
+          "40283": "4005",
+          "40284": "4014",
+          "40285": "4013",
+          "40286": "4002",
+          "40287": "4007",
+          "40288": "4008",
+          "40289": "4002",
+          "40290": "4001",
+          "40291": "4014",
+          "40292": "4014",
+          "40293": "4009",
+          "40294": "4006",
+          "40295": "4007",
+          "40296": "4009",
+          "40297": "4008",
+          "40298": "4002",
+          "40299": "4002",
+          "40300": "4006",
+          "40301": "4005",
+          "40303": "4008",
+          "40304": "4009",
+          "40305": "4002",
+          "40306": "4012",
+          "40307": "4008",
+          "40308": "4004",
+          "40309": "4013",
+          "40310": "4009",
+          "40311": "4003",
+          "40312": "4015",
+          "40313": "4013",
+          "40314": "4005",
+          "40315": "4005",
+          "40316": "4012",
+          "40317": "4009",
+          "40318": "4004",
+          "40319": "4008",
+          "40320": "4010",
+          "40321": "4002",
+          "40322": "4003",
+          "40323": "4008",
+          "40324": "4004",
+          "40325": "4001",
+          "40326": "4003",
+          "40327": "4008",
+          "40328": "4009",
+          "40329": "4001",
+          "40330": "4013",
+          "40331": "4001",
+          "40332": "4007",
+          "40333": "4013",
+          "40334": "4006"
+        }
+      },
+      "selectedColumns": [
+        "CODGEO",
+        "AGED100",
+        "NB",
+        "Year"
+      ],
+      "selectedIndicators": [
+        "NB"
+      ],
+      "indicatorAggregationMap": {
+        "NB": "sum"
+      },
+      "selectedComplementaryInformation": [
+        "AGED100"
+      ],
+      "spatialGranularity": "commune",
+      "temporalGranularity": "year",
+      "thematicScope": [
+        "Well-being > Resources for Future Well-being > Human Capital > Health stock > Longevity",
+        "Well-being > Resources for Future Well-being > Social Capital > Inclusion & cohesion > Gender equality"
+      ],
+      "applicableStateIds": [
+        "TRAJ1-S1",
+        "TRAJ1-S2",
+        "TRAJ1-S3",
+        "TRAJ1-S4",
+        "TRAJ1-S5"
+      ]
+    }
+  ],
+  "metadataPath": "well-being-and-age-friendliness/governance/metadata/analytical/TRAJ1.metadata.json",
+  "performancePath": "well-being-and-age-friendliness/governance/perf/analytical/TRAJ1.perf.json"
+}

@@ -1,0 +1,17 @@
+.git
+.github
+.idea
+.test-runtime
+node_modules
+**/node_modules
+**/test-results
+**/public/assets
+analytical
+TRAJ1
+ref
+environment-visualisation-main
+metadata-usage-datalake
+*.zip
+*.xlsx
+*.metadata.json
+!demo-data/**

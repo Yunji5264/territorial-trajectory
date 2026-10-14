@@ -6,13 +6,16 @@ import {code} from './model.mjs';
 import {expandHierarchy} from './spatial.mjs';
 
 const cli=fileURLToPath(new URL('../../trajectory construction/calculated_indicator_cli.py',import.meta.url));
+const workspaceRoot=fileURLToPath(new URL('../../',import.meta.url));
 const encode=value=>JSON.stringify(value,(_,v)=>typeof v==='bigint'?String(v):v);
 export class CalculatedIndicatorService {
  constructor(root,repository,{python=process.env.TRAJECTORY_PYTHON}={}){
-  this.root=root;this.repository=repository;this.python=python||path.join(root,'.test-runtime','python','python.exe');this.temporary=new Map();this.saving=new Map();
+  // The data root may be the bundled demo package; the local Python runtime is
+  // a workspace tool and deliberately stays outside that public data package.
+  this.root=root;this.repository=repository;this.python=python||path.join(workspaceRoot,'.test-runtime','python','python.exe');this.temporary=new Map();this.saving=new Map();
  }
  async execute(request){
-  try{await fs.access(this.python);}catch{if(!process.env.TRAJECTORY_PYTHON)this.python='python';}
+  try{await fs.access(this.python);}catch{if(!process.env.TRAJECTORY_PYTHON)this.python=process.platform==='win32'?'python':'python3';}
   const input=encode(request);
   return new Promise((resolve,reject)=>{
    const child=spawn(this.python,['-s',cli],{windowsHide:true,cwd:path.dirname(cli)});let output='',error='',inputError=null;

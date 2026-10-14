@@ -1,0 +1,133 @@
+{
+  "catalogVersion": 2,
+  "generatedAt": "2026-09-18T22:34:43.691618+00:00",
+  "deploymentProfile": "TRAJ1 public demo",
+  "analytical": {
+    "trajectoryCount": 1,
+    "trajectories": [
+      {
+        "trajID": "TRAJ1",
+        "type": "natural",
+        "datasetZone": "analytical",
+        "storageModel": "galaxy_schema",
+        "metadataPath": "well-being-and-age-friendliness/governance/metadata/analytical/TRAJ1.metadata.json",
+        "performancePath": "well-being-and-age-friendliness/governance/perf/analytical/TRAJ1.perf.json",
+        "perfPath": "well-being-and-age-friendliness/governance/perf/analytical/TRAJ1.perf.json",
+        "analyticalObjects": {
+          "dim_spatial": "well-being-and-age-friendliness/analytical/TRAJ1/dim_spatial.parquet",
+          "dim_temporal": "well-being-and-age-friendliness/analytical/TRAJ1/dim_temporal.parquet",
+          "dim_thematic": "well-being-and-age-friendliness/analytical/TRAJ1/dim_thematic.parquet",
+          "fact_1_CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165": "well-being-and-age-friendliness/analytical/TRAJ1/fact_1_CDS_EFFECTIFS_D_ELEVES_EN_COLLEGE_D6DE09BC7165.parquet",
+          "fact_2_CDS_POP1B_POPULATION_PAR_SEXE_ET_AGE_EFA4A2305BFD": "well-being-and-age-friendliness/analytical/TRAJ1/fact_2_CDS_POP1B_POPULATION_PAR_SEXE_ET_AGE_EFA4A2305BFD.parquet",
+          "bridge_candidate_state": "well-being-and-age-friendliness/analytical/TRAJ1/bridge_candidate_state.parquet"
+        },
+        "generatedAt": "2026-09-18T23:09:03.534760+00:00",
+        "calculatedIndicatorIds": [
+          "TRAJ1-I2",
+          "TRAJ1-I69",
+          "TRAJ1-I70",
+          "TRAJ1-I71"
+        ],
+        "spatialScope": [
+          {
+            "spatialScopeLevel": "departement",
+            "spatialValue": [
+              "40"
+            ]
+          }
+        ],
+        "temporalScope": [
+          {
+            "timePeriods": [
+              {
+                "startTime": "2018",
+                "endTime": "2018"
+              }
+            ],
+            "temporalScopeLevel": "year",
+            "timeInterval": {
+              "unit": "year",
+              "value": 1
+            }
+          },
+          {
+            "timePeriods": [
+              {
+                "startTime": "2019",
+                "endTime": "2019"
+              }
+            ],
+            "temporalScopeLevel": "year",
+            "timeInterval": {
+              "unit": "year",
+              "value": 1
+            }
+          },
+          {
+            "timePeriods": [
+              {
+                "startTime": "2020",
+                "endTime": "2020"
+              }
+            ],
+            "temporalScopeLevel": "year",
+            "timeInterval": {
+              "unit": "year",
+              "value": 1
+            }
+          },
+          {
+            "timePeriods": [
+              {
+                "startTime": "2021",
+                "endTime": "2021"
+              }
+            ],
+            "temporalScopeLevel": "year",
+            "timeInterval": {
+              "unit": "year",
+              "value": 1
+            }
+          },
+          {
+            "timePeriods": [
+              {
+                "startTime": "2022",
+                "endTime": "2022"
+              }
+            ],
+            "temporalScopeLevel": "year",
+            "timeInterval": {
+              "unit": "year",
+              "value": 1
+            }
+          }
+        ],
+        "themes": [
+          {
+            "themeName": "Education & Skills",
+            "themeDescription": "Well-being / Current Well-being / Education & Skills",
+            "subThemes": []
+          },
+          {
+            "themeName": "Human Capital",
+            "themeDescription": "Well-being / Resources for Future Well-being / Human Capital",
+            "subThemes": []
+          }
+        ],
+        "thematicScope": [
+          {
+            "themeName": "Education & Skills",
+            "themeDescription": "Well-being / Current Well-being / Education & Skills",
+            "subThemes": []
+          },
+          {
+            "themeName": "Human Capital",
+            "themeDescription": "Well-being / Resources for Future Well-being / Human Capital",
+            "subThemes": []
+          }
+        ]
+      }
+    ]
+  }
+}

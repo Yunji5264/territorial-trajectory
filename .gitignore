@@ -17,6 +17,11 @@
 
 # But keep this one file
 !/metadata-usage-datalake/metadata_usage.py
+!/.dockerignore
+!/Dockerfile
+!/render.yaml
+!/demo-data/
+!/demo-data/**
 # Python cache
 **/__pycache__/
 **/*.pyc

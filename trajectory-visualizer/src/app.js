@@ -64,7 +64,12 @@ async function ensureMeasure(id,index=app.index,scopeView=false,visual=app.mainV
  const metric=state.metrics.find(m=>m.indicatorID===id);if(!metric)return;
  const groups=result.groups.map(g=>({...g,name:temporalLevel!==state.scope.temporalScope.temporalScopeLevel?`${g.name} · ${g.temporalValue}`:g.name}));
  const values={value:result.value,groups,granularity:{spatialGranularity:result.spatialLevel,temporalGranularity:result.temporalLevel},aggregation:'contextual',warning:null,provenance:'Evaluated in current view context'};
- const evaluated={...metric,...values};evaluated.comparisonKey=comparisonKey({stateScope:state.scope},evaluated);if(scopeView)return evaluated;Object.assign(metric,values,{comparisonKey:evaluated.comparisonKey});return metric;
+ const evaluated={...metric,...values};evaluated.comparisonKey=comparisonKey({stateScope:state.scope},evaluated);
+ if(!scopeView)Object.assign(metric,values,{comparisonKey:evaluated.comparisonKey});
+ // Keep the legacy state cache warm, but return this request's own snapshot.
+ // While a KPI awaits its preceding state, the main visual can evaluate the
+ // same indicator at another grain and replace the cached comparison key.
+ return evaluated;
 }
 async function evaluateIndicator(id,index=app.index,{scopeView=false,visual=app.mainVisual}={}){
  if(!id)return null;

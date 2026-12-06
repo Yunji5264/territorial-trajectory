@@ -20,10 +20,18 @@ const year=async(index,expectedValue,expectedDelta)=>{
 try{
  await page.goto(base);
  await check(page.locator('#status')).toContainText('TRAJ1 loaded');
+ // Reproduce concurrent evaluations of the SAME indicator: the main ranking
+ // uses communes while the KPI and Synthetic summary use the department.
+ await page.locator('.chart-panel .chart-heading').click();
+ await page.locator('#view-level').selectOption('commune');
+ await check(page.locator('#chart-subtitle')).toContainText('commune');
  await year(2,/19[\s\u202f]760/,'+279,9 (+1.4%)');
  await year(3,/19[\s\u202f]983,6/,'+223,6 (+1.1%)');
  await year(1,/19[\s\u202f]480,1/,'+33,9 (+0.2%)');
  await year(2,/19[\s\u202f]760/,'+279,9 (+1.4%)');
+ await check(page.locator('#chart-subtitle')).toContainText('commune');
+ await check(page.locator('#kpis [data-indicator-id="TRAJ1-I69"] .metric-delta')).toContainText('+0,002 (+0.2%)');
+ await check(page.locator('.synthetic-summary[data-indicator-id="TRAJ1-I2"] .playback-marker')).toHaveAttribute('data-state-index','2');
 
  await page.locator('#add-visualization-sidebar').click();
  await page.getByRole('button',{name:'Map visualization'}).click();
@@ -39,8 +47,10 @@ try{
  await page.locator('#spatial-selection-clear').click();
  await check(kpi.locator('.metric-value')).toHaveText(/19[\s\u202f]983,6/);
  await check(kpi.locator('.metric-delta')).toContainText('+223,6 (+1.1%)');
+ await year(0,/19[\s\u202f]446,2/,'First state');
+ await check(kpi.locator('.metric-delta')).toHaveAttribute('data-direction','neutral');
  expect(errors).toEqual([]);
  expect(evaluations.some(request=>request.state===1)).toBe(true);
  expect(evaluations.some(request=>request.state===2)).toBe(true);
- console.log('Calculated KPI regression browser check passed: 2019–2021 playback and Dax spatial selection.');
+ console.log('Calculated KPI regression browser check passed: concurrent commune ranking/department KPI, 2019–2021 playback, Synthetic marker, Dax selection and no delta for the first state.');
 }finally{await browser.close();}
